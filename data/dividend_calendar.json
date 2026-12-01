@@ -1,5 +1,5 @@
 {
- "count": 28,
+ "count": 41,
  "by_code": {
   "00400A": {
    "ex_date": "20261208",
@@ -8,9 +8,65 @@
    "cash_dividend": null,
    "stock_dividend_pct": 0.0
   },
+  "00401A": {
+   "ex_date": "20261214",
+   "name": "主動摩根台灣鑫收",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
   "00406A": {
    "ex_date": "20261202",
    "name": "主動中信台灣收益",
+   "type": "息",
+   "cash_dividend": 0.138,
+   "stock_dividend_pct": 0.0
+  },
+  "00713": {
+   "ex_date": "20261221",
+   "name": "元大台灣高息低波",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00730": {
+   "ex_date": "20261216",
+   "name": "富邦臺灣優質高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00881": {
+   "ex_date": "20261216",
+   "name": "國泰台灣科技龍頭",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00900": {
+   "ex_date": "20261216",
+   "name": "富邦特選高股息30",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00918": {
+   "ex_date": "20261218",
+   "name": "大華優利高填息30",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00919": {
+   "ex_date": "20261216",
+   "name": "群益台灣精選高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00921": {
+   "ex_date": "20261216",
+   "name": "兆豐龍頭等權重",
    "type": "息",
    "cash_dividend": null,
    "stock_dividend_pct": 0.0
@@ -29,6 +85,20 @@
    "cash_dividend": null,
    "stock_dividend_pct": 0.0
   },
+  "00943": {
+   "ex_date": "20261216",
+   "name": "兆豐電子高息等權",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00944": {
+   "ex_date": "20261216",
+   "name": "野村趨勢動能高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
   "00946": {
    "ex_date": "20261203",
    "name": "群益科技高息成長",
@@ -43,11 +113,25 @@
    "cash_dividend": null,
    "stock_dividend_pct": 0.0
   },
-  "009817": {
-   "ex_date": "20261126",
-   "name": "國泰日本不動產",
+  "00972": {
+   "ex_date": "20261216",
+   "name": "野村日本動能高息",
    "type": "息",
-   "cash_dividend": 0.33,
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "009802": {
+   "ex_date": "20261216",
+   "name": "富邦旗艦50",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "009809": {
+   "ex_date": "20261216",
+   "name": "富邦淨零ESG50",
+   "type": "息",
+   "cash_dividend": null,
    "stock_dividend_pct": 0.0
   },
   "00984D": {
@@ -60,6 +144,13 @@
   "00985B": {
    "ex_date": "20261203",
    "name": "群益ESG投等債0-5",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  "00999A": {
+   "ex_date": "20261216",
+   "name": "主動野村臺灣高息",
    "type": "息",
    "cash_dividend": null,
    "stock_dividend_pct": 0.0
@@ -141,13 +232,6 @@
    "cash_dividend": 0.199892,
    "stock_dividend_pct": 0.0
   },
-  "3706": {
-   "ex_date": "20261127",
-   "name": "神達",
-   "type": "權",
-   "cash_dividend": 0.0,
-   "stock_dividend_pct": 0.0
-  },
   "4414": {
    "ex_date": "20261208",
    "name": "如興",
@@ -196,6 +280,13 @@
    "type": "息",
    "cash_dividend": 0.141372,
    "stock_dividend_pct": 0.0
+  },
+  "8070": {
+   "ex_date": "20261217",
+   "name": "長華*",
+   "type": "息",
+   "cash_dividend": 0.8,
+   "stock_dividend_pct": 0.0
   }
  },
  "by_date": {
@@ -205,8 +296,31 @@
    "4912",
    "6277"
   ],
+  "20261214": [
+   "00401A"
+  ],
   "20261202": [
    "00406A"
+  ],
+  "20261221": [
+   "00713",
+   "1817"
+  ],
+  "20261216": [
+   "00730",
+   "00881",
+   "00900",
+   "00919",
+   "00921",
+   "00943",
+   "00944",
+   "00972",
+   "009802",
+   "009809",
+   "00999A"
+  ],
+  "20261218": [
+   "00918"
   ],
   "20261201": [
    "00939",
@@ -225,17 +339,12 @@
    "020038",
    "1437"
   ],
-  "20261126": [
-   "009817"
-  ],
   "20261217": [
-   "01010T"
+   "01010T",
+   "8070"
   ],
   "20261230": [
    "1707"
-  ],
-  "20261221": [
-   "1817"
   ],
   "20261211": [
    "2236",
@@ -251,20 +360,9 @@
   ],
   "20261207": [
    "2646"
-  ],
-  "20261127": [
-   "3706"
   ]
  },
  "upcoming_30d": [
-  {
-   "code": "2543",
-   "ex_date": "20261130",
-   "name": "皇昌",
-   "type": "息",
-   "cash_dividend": 0.5,
-   "stock_dividend_pct": 0.0
-  },
   {
    "code": "00939",
    "ex_date": "20261201",
@@ -286,7 +384,7 @@
    "ex_date": "20261202",
    "name": "主動中信台灣收益",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 0.138,
    "stock_dividend_pct": 0.0
   },
   {
@@ -442,11 +540,131 @@
    "stock_dividend_pct": 0.0
   },
   {
+   "code": "00401A",
+   "ex_date": "20261214",
+   "name": "主動摩根台灣鑫收",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00730",
+   "ex_date": "20261216",
+   "name": "富邦臺灣優質高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00881",
+   "ex_date": "20261216",
+   "name": "國泰台灣科技龍頭",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00900",
+   "ex_date": "20261216",
+   "name": "富邦特選高股息30",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00919",
+   "ex_date": "20261216",
+   "name": "群益台灣精選高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00921",
+   "ex_date": "20261216",
+   "name": "兆豐龍頭等權重",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00943",
+   "ex_date": "20261216",
+   "name": "兆豐電子高息等權",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00944",
+   "ex_date": "20261216",
+   "name": "野村趨勢動能高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00972",
+   "ex_date": "20261216",
+   "name": "野村日本動能高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "009802",
+   "ex_date": "20261216",
+   "name": "富邦旗艦50",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "009809",
+   "ex_date": "20261216",
+   "name": "富邦淨零ESG50",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00999A",
+   "ex_date": "20261216",
+   "name": "主動野村臺灣高息",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
    "code": "01010T",
    "ex_date": "20261217",
    "name": "京城樂富R1",
    "type": "息",
    "cash_dividend": 0.090146,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "8070",
+   "ex_date": "20261217",
+   "name": "長華*",
+   "type": "息",
+   "cash_dividend": 0.8,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00918",
+   "ex_date": "20261218",
+   "name": "大華優利高填息30",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00713",
+   "ex_date": "20261221",
+   "name": "元大台灣高息低波",
+   "type": "息",
+   "cash_dividend": null,
    "stock_dividend_pct": 0.0
   },
   {
@@ -456,8 +674,16 @@
    "type": "息",
    "cash_dividend": 1.8,
    "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "1707",
+   "ex_date": "20261230",
+   "name": "葡萄王",
+   "type": "息",
+   "cash_dividend": 1.9,
+   "stock_dividend_pct": 0.0
   }
  ],
- "fetched_at": "2026-11-28T07:56:57.747803+08:00",
+ "fetched_at": "2026-12-01T12:31:01.274542+08:00",
  "source": "https://www.twse.com.tw/exchangeReport/TWT48U?response=json"
 }
