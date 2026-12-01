@@ -1,6 +1,6 @@
 {
  "trade_date": "20261130",
- "updated_at": "2026-12-01T12:30:15.868423+08:00",
+ "updated_at": "2026-12-01T13:30:55.383024+08:00",
  "margin_rankings": {
   "top_margin_buy": [
    {
@@ -4987,282 +4987,282 @@
   "method": "market_estimate_30d_avg_close",
   "caveat": "市場估算非個人帳戶 — 個人實際維持率需查券商系統 (整戶計算+真實成本)",
   "counts": {
-   "healthy": 1071,
-   "watch": 629,
-   "high_risk": 59,
-   "margin_call": 20,
+   "healthy": 1111,
+   "watch": 611,
+   "high_risk": 45,
+   "margin_call": 12,
    "insufficient_data": 459
   },
   "high_risk_stocks": [
    {
     "code": "00662",
     "name": "富邦NASDAQ",
-    "ratio": 41.3,
+    "ratio": 42.9,
     "risk_level": "margin_call",
     "margin_balance": 12112,
     "today_close": 22.82,
-    "estimated_cost": 92.04
+    "estimated_cost": 88.56
    },
    {
     "code": "2726",
     "name": "雅茗-KY",
-    "ratio": 95.4,
+    "ratio": 97.8,
     "risk_level": "margin_call",
     "margin_balance": 140,
     "today_close": 3.52,
-    "estimated_cost": 6.15
+    "estimated_cost": 6.0
    },
    {
     "code": "4542",
     "name": "科嶠",
-    "ratio": 106.5,
+    "ratio": 108.6,
     "risk_level": "margin_call",
     "margin_balance": 3393,
     "today_close": 169.0,
-    "estimated_cost": 264.52
+    "estimated_cost": 259.3
    },
    {
     "code": "4577",
     "name": "達航科技",
-    "ratio": 108.9,
+    "ratio": 109.4,
     "risk_level": "margin_call",
     "margin_balance": 1374,
     "today_close": 70.9,
-    "estimated_cost": 108.54
+    "estimated_cost": 107.97
    },
    {
     "code": "4722",
     "name": "國精化",
-    "ratio": 110.2,
+    "ratio": 113.0,
     "risk_level": "margin_call",
     "margin_balance": 2865,
     "today_close": 97.0,
-    "estimated_cost": 146.75
+    "estimated_cost": 143.1
    },
    {
     "code": "3532",
     "name": "台勝科",
-    "ratio": 111.2,
+    "ratio": 113.7,
     "risk_level": "margin_call",
     "margin_balance": 3108,
     "today_close": 200.5,
-    "estimated_cost": 300.53
+    "estimated_cost": 293.88
    },
    {
     "code": "5464",
     "name": "霖宏",
-    "ratio": 112.9,
+    "ratio": 116.0,
     "risk_level": "margin_call",
     "margin_balance": 1718,
     "today_close": 33.55,
-    "estimated_cost": 49.53
+    "estimated_cost": 48.19
    },
    {
     "code": "2072",
     "name": "世紀能源",
-    "ratio": 113.7,
+    "ratio": 116.1,
     "risk_level": "margin_call",
     "margin_balance": 414,
     "today_close": 72.5,
-    "estimated_cost": 106.31
+    "estimated_cost": 104.09
    },
    {
     "code": "4764",
     "name": "雙鍵",
-    "ratio": 113.9,
+    "ratio": 116.8,
     "risk_level": "margin_call",
     "margin_balance": 1976,
     "today_close": 93.6,
-    "estimated_cost": 137.02
-   },
-   {
-    "code": "3026",
-    "name": "禾伸堂",
-    "ratio": 115.9,
-    "risk_level": "margin_call",
-    "margin_balance": 5935,
-    "today_close": 388.0,
-    "estimated_cost": 557.87
+    "estimated_cost": 133.51
    },
    {
     "code": "3287",
     "name": "廣寰科",
-    "ratio": 117.6,
+    "ratio": 118.7,
     "risk_level": "margin_call",
     "margin_balance": 1707,
     "today_close": 42.45,
-    "estimated_cost": 60.15
+    "estimated_cost": 59.61
+   },
+   {
+    "code": "3026",
+    "name": "禾伸堂",
+    "ratio": 118.9,
+    "risk_level": "margin_call",
+    "margin_balance": 5935,
+    "today_close": 388.0,
+    "estimated_cost": 543.77
    },
    {
     "code": "8932",
     "name": "智通*",
-    "ratio": 117.8,
+    "ratio": 119.9,
     "risk_level": "margin_call",
     "margin_balance": 38928,
     "today_close": 53.1,
-    "estimated_cost": 75.1
+    "estimated_cost": 73.82
    },
    {
     "code": "7740",
     "name": "熙特爾-創",
-    "ratio": 117.8,
-    "risk_level": "margin_call",
+    "ratio": 120.6,
+    "risk_level": "high_risk",
     "margin_balance": 3246,
     "today_close": 66.3,
-    "estimated_cost": 93.83
+    "estimated_cost": 91.64
    },
    {
     "code": "3455",
     "name": "由田",
-    "ratio": 118.0,
-    "risk_level": "margin_call",
+    "ratio": 120.7,
+    "risk_level": "high_risk",
     "margin_balance": 3114,
     "today_close": 139.0,
-    "estimated_cost": 196.27
-   },
-   {
-    "code": "3605",
-    "name": "宏致",
-    "ratio": 118.6,
-    "risk_level": "margin_call",
-    "margin_balance": 8757,
-    "today_close": 95.4,
-    "estimated_cost": 134.09
+    "estimated_cost": 191.93
    },
    {
     "code": "6994",
     "name": "富威電力",
-    "ratio": 118.8,
-    "risk_level": "margin_call",
+    "ratio": 120.8,
+    "risk_level": "high_risk",
     "margin_balance": 2676,
     "today_close": 15.75,
-    "estimated_cost": 22.09
-   },
-   {
-    "code": "1795",
-    "name": "美時",
-    "ratio": 119.4,
-    "risk_level": "margin_call",
-    "margin_balance": 5434,
-    "today_close": 106.5,
-    "estimated_cost": 148.71
-   },
-   {
-    "code": "9958",
-    "name": "世紀鋼",
-    "ratio": 119.4,
-    "risk_level": "margin_call",
-    "margin_balance": 6169,
-    "today_close": 54.1,
-    "estimated_cost": 75.54
-   },
-   {
-    "code": "3363",
-    "name": "上詮",
-    "ratio": 119.7,
-    "risk_level": "margin_call",
-    "margin_balance": 5586,
-    "today_close": 286.5,
-    "estimated_cost": 399.05
+    "estimated_cost": 21.73
    },
    {
     "code": "3354",
     "name": "律勝",
-    "ratio": 120.0,
+    "ratio": 120.9,
     "risk_level": "high_risk",
     "margin_balance": 856,
     "today_close": 29.1,
-    "estimated_cost": 40.41
+    "estimated_cost": 40.12
+   },
+   {
+    "code": "3605",
+    "name": "宏致",
+    "ratio": 121.0,
+    "risk_level": "high_risk",
+    "margin_balance": 8757,
+    "today_close": 95.4,
+    "estimated_cost": 131.43
+   },
+   {
+    "code": "1795",
+    "name": "美時",
+    "ratio": 121.4,
+    "risk_level": "high_risk",
+    "margin_balance": 5434,
+    "today_close": 106.5,
+    "estimated_cost": 146.18
+   },
+   {
+    "code": "9958",
+    "name": "世紀鋼",
+    "ratio": 121.4,
+    "risk_level": "high_risk",
+    "margin_balance": 6169,
+    "today_close": 54.1,
+    "estimated_cost": 74.28
+   },
+   {
+    "code": "3363",
+    "name": "上詮",
+    "ratio": 122.0,
+    "risk_level": "high_risk",
+    "margin_balance": 5586,
+    "today_close": 286.5,
+    "estimated_cost": 391.27
    },
    {
     "code": "8042",
     "name": "金山電",
-    "ratio": 120.0,
+    "ratio": 122.2,
     "risk_level": "high_risk",
     "margin_balance": 4151,
     "today_close": 85.0,
-    "estimated_cost": 118.04
-   },
-   {
-    "code": "3376",
-    "name": "新日興",
-    "ratio": 120.0,
-    "risk_level": "margin_call",
-    "margin_balance": 8092,
-    "today_close": 89.5,
-    "estimated_cost": 124.32
-   },
-   {
-    "code": "6173",
-    "name": "信昌電",
-    "ratio": 120.6,
-    "risk_level": "high_risk",
-    "margin_balance": 3645,
-    "today_close": 157.5,
-    "estimated_cost": 217.7
-   },
-   {
-    "code": "2467",
-    "name": "志聖",
-    "ratio": 120.6,
-    "risk_level": "high_risk",
-    "margin_balance": 1218,
-    "today_close": 262.0,
-    "estimated_cost": 362.12
-   },
-   {
-    "code": "4747",
-    "name": "強生*",
-    "ratio": 120.7,
-    "risk_level": "high_risk",
-    "margin_balance": 522,
-    "today_close": 13.45,
-    "estimated_cost": 18.58
+    "estimated_cost": 115.94
    },
    {
     "code": "2243",
     "name": "宏旭-KY",
-    "ratio": 121.1,
+    "ratio": 122.3,
     "risk_level": "high_risk",
     "margin_balance": 1703,
     "today_close": 33.3,
-    "estimated_cost": 45.84
+    "estimated_cost": 45.39
    },
    {
-    "code": "5386",
-    "name": "青雲",
-    "ratio": 121.5,
+    "code": "4747",
+    "name": "強生*",
+    "ratio": 122.8,
     "risk_level": "high_risk",
-    "margin_balance": 1159,
-    "today_close": 141.0,
-    "estimated_cost": 193.37
+    "margin_balance": 522,
+    "today_close": 13.45,
+    "estimated_cost": 18.25
    },
    {
-    "code": "3483",
-    "name": "力致",
-    "ratio": 121.7,
+    "code": "3376",
+    "name": "新日興",
+    "ratio": 122.9,
     "risk_level": "high_risk",
-    "margin_balance": 4733,
-    "today_close": 53.1,
-    "estimated_cost": 72.7
+    "margin_balance": 8092,
+    "today_close": 89.5,
+    "estimated_cost": 121.42
+   },
+   {
+    "code": "6173",
+    "name": "信昌電",
+    "ratio": 123.1,
+    "risk_level": "high_risk",
+    "margin_balance": 3645,
+    "today_close": 157.5,
+    "estimated_cost": 213.22
    },
    {
     "code": "6620",
     "name": "漢達",
-    "ratio": 121.9,
+    "ratio": 123.5,
     "risk_level": "high_risk",
     "margin_balance": 7827,
     "today_close": 84.0,
-    "estimated_cost": 114.88
+    "estimated_cost": 113.33
    },
    {
-    "code": "6204",
-    "name": "艾華",
-    "ratio": 122.8,
+    "code": "3483",
+    "name": "力致",
+    "ratio": 123.6,
     "risk_level": "high_risk",
-    "margin_balance": 641,
-    "today_close": 63.8,
-    "estimated_cost": 86.56
+    "margin_balance": 4733,
+    "today_close": 53.1,
+    "estimated_cost": 71.59
+   },
+   {
+    "code": "5386",
+    "name": "青雲",
+    "ratio": 123.8,
+    "risk_level": "high_risk",
+    "margin_balance": 1159,
+    "today_close": 141.0,
+    "estimated_cost": 189.8
+   },
+   {
+    "code": "2467",
+    "name": "志聖",
+    "ratio": 124.3,
+    "risk_level": "high_risk",
+    "margin_balance": 1218,
+    "today_close": 262.0,
+    "estimated_cost": 351.18
+   },
+   {
+    "code": "4716",
+    "name": "大立",
+    "ratio": 124.8,
+    "risk_level": "high_risk",
+    "margin_balance": 8159,
+    "today_close": 13.0,
+    "estimated_cost": 17.36
    }
   ],
   "thresholds": {
