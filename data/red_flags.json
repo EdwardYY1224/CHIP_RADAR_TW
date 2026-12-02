@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-02T20:49:48.268948+08:00",
+  "generated_at": "2026-12-02T21:28:21.283278+08:00",
   "trade_date": "20261202",
   "pump_suspicion": [
+    {
+      "stock_code": "6213",
+      "stock_name": "聯茂",
+      "branch_code": "9100",
+      "branch_name": "群益金鼎證券",
+      "master": "張濬安(航海王)",
+      "buy_lot": 511,
+      "sell_lot": 387,
+      "buy_amt_wan": 26359,
+      "daytrade_ratio": 0.76,
+      "amt_vs_median_x": 3.0,
+      "rule": "A_pump",
+      "severity": "medium",
+      "reasoning": "當沖比 76% (> 70%) + 漲停 + 買金額 26,359 萬 (中位數 8,682 萬 × 3.0)"
+    },
     {
       "stock_code": "6213",
       "stock_name": "聯茂",
@@ -12,10 +27,10 @@
       "sell_lot": 1851,
       "buy_amt_wan": 127518,
       "daytrade_ratio": 0.76,
-      "amt_vs_median_x": 13.3,
+      "amt_vs_median_x": 14.7,
       "rule": "A_pump",
       "severity": "medium",
-      "reasoning": "當沖比 76% (> 70%) + 漲停 + 買金額 127,518 萬 (中位數 9,614 萬 × 13.3)"
+      "reasoning": "當沖比 76% (> 70%) + 漲停 + 買金額 127,518 萬 (中位數 8,682 萬 × 14.7)"
     },
     {
       "stock_code": "3443",
@@ -117,10 +132,10 @@
       "sell_lot": 2953,
       "buy_amt_wan": 178519,
       "daytrade_ratio": 0.85,
-      "amt_vs_median_x": 18.6,
+      "amt_vs_median_x": 20.6,
       "rule": "A_pump",
       "severity": "high",
-      "reasoning": "當沖比 85% (> 70%) + 漲停 + 買金額 178,519 萬 (中位數 9,614 萬 × 18.6)"
+      "reasoning": "當沖比 85% (> 70%) + 漲停 + 買金額 178,519 萬 (中位數 8,682 萬 × 20.6)"
     },
     {
       "stock_code": "2313",
@@ -758,10 +773,10 @@
     }
   ],
   "summary": {
-    "pump_count": 11,
+    "pump_count": 12,
     "wash_count": 30,
     "distribution_count": 5,
-    "total": 46
+    "total": 47
   },
   "disclaimer": "本模組僅標嫌疑 flag, 非定罪. 結果不代表實際違法行為 (合法策略也可能觸發). 任何後續行動由用戶自負."
 }
