@@ -1,218 +1,6 @@
 {
   "trigger_days": [
     {
-      "date": "20260901",
-      "next_date": "20260902",
-      "q5_direction": "偏多",
-      "q5_confidence": 95,
-      "taifex_change": 1.78,
-      "vol_spike_masters": [
-        "Tradow",
-        "巨人傑",
-        "張濬安(航海王)",
-        "陳律師"
-      ],
-      "quad_picks": [
-        {
-          "code": "2408",
-          "name": "南亞科",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": 0.0,
-          "hit": false,
-          "leader_pct": 0.152,
-          "excess_return": -1.78,
-          "failure_reasons": [
-            "flat close (隔日收 = 今日收, 真實現象)"
-          ]
-        },
-        {
-          "code": "2344",
-          "name": "華邦電",
-          "matched_masters": [
-            "Tradow",
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": 1.7,
-          "hit": true,
-          "leader_pct": 0.159,
-          "excess_return": -0.08,
-          "failure_reasons": []
-        },
-        {
-          "code": "6770",
-          "name": "力積電",
-          "matched_masters": [
-            "Tradow",
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -0.56,
-          "hit": false,
-          "leader_pct": 0.188,
-          "excess_return": -2.34,
-          "failure_reasons": [
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "3450",
-          "name": "聯鈞",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -3.68,
-          "hit": false,
-          "leader_pct": 0.405,
-          "excess_return": -5.46,
-          "failure_reasons": [
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "1303",
-          "name": "南亞",
-          "matched_masters": [
-            "Tradow",
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": 1.28,
-          "hit": true,
-          "leader_pct": 0.239,
-          "excess_return": -0.5,
-          "failure_reasons": []
-        },
-        {
-          "code": "6446",
-          "name": "藥華藥",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -0.38,
-          "hit": false,
-          "leader_pct": 0.513,
-          "excess_return": -2.16,
-          "failure_reasons": [
-            "假共識 (領頭獨佔 ≥50%)",
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "3006",
-          "name": "晶豪科",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": 1.08,
-          "hit": true,
-          "leader_pct": 0.325,
-          "excess_return": -0.7,
-          "failure_reasons": []
-        },
-        {
-          "code": "8299",
-          "name": "群聯",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -2.82,
-          "hit": false,
-          "leader_pct": 0.317,
-          "excess_return": -4.6,
-          "failure_reasons": [
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "1312",
-          "name": "國喬",
-          "matched_masters": [
-            "Tradow",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -2.56,
-          "hit": false,
-          "leader_pct": 0.241,
-          "excess_return": -4.34,
-          "failure_reasons": [
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "8358",
-          "name": "金居",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -4.37,
-          "hit": false,
-          "leader_pct": 0.241,
-          "excess_return": -6.15,
-          "failure_reasons": [
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "2368",
-          "name": "金像電",
-          "matched_masters": [
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -4.08,
-          "hit": false,
-          "leader_pct": 0.616,
-          "excess_return": -5.86,
-          "failure_reasons": [
-            "假共識 (領頭獨佔 ≥50%)",
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        },
-        {
-          "code": "8046",
-          "name": "南電",
-          "matched_masters": [
-            "Tradow",
-            "巨人傑",
-            "張濬安(航海王)",
-            "陳律師"
-          ],
-          "next_change_pct": -2.04,
-          "hit": false,
-          "leader_pct": 0.572,
-          "excess_return": -3.82,
-          "failure_reasons": [
-            "假共識 (領頭獨佔 ≥50%)",
-            "個股弱勢 (跑輸大盤 >2pp)"
-          ]
-        }
-      ],
-      "n": 12,
-      "hits": 3,
-      "hit_rate": 0.25,
-      "mean_change": -1.37
-    },
-    {
       "date": "20260922",
       "next_date": "20260923",
       "q5_direction": "偏多",
@@ -1243,26 +1031,100 @@
       "hits": 14,
       "hit_rate": 0.9333,
       "mean_change": 6.38
+    },
+    {
+      "date": "20261130",
+      "next_date": "20261202",
+      "q5_direction": "偏多",
+      "q5_confidence": 63.1,
+      "taifex_change": 1.02,
+      "vol_spike_masters": [
+        "迷你哥/松山哥"
+      ],
+      "quad_picks": [
+        {
+          "code": "8046",
+          "name": "南電",
+          "matched_masters": [
+            "迷你哥/松山哥"
+          ],
+          "next_change_pct": -1.87,
+          "hit": false,
+          "leader_pct": 0.172,
+          "excess_return": -2.89,
+          "failure_reasons": [
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "matched_masters": [
+            "迷你哥/松山哥"
+          ],
+          "next_change_pct": -3.43,
+          "hit": false,
+          "leader_pct": 0.593,
+          "excess_return": -4.45,
+          "failure_reasons": [
+            "假共識 (領頭獨佔 ≥50%)",
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        },
+        {
+          "code": "6274",
+          "name": "台燿",
+          "matched_masters": [
+            "迷你哥/松山哥"
+          ],
+          "next_change_pct": -2.0,
+          "hit": false,
+          "leader_pct": 0.387,
+          "excess_return": -3.02,
+          "failure_reasons": [
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "matched_masters": [
+            "迷你哥/松山哥"
+          ],
+          "next_change_pct": -1.54,
+          "hit": false,
+          "leader_pct": 0.563,
+          "excess_return": -2.56,
+          "failure_reasons": [
+            "假共識 (領頭獨佔 ≥50%)",
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        }
+      ],
+      "n": 4,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "mean_change": -2.21
     }
   ],
   "rolling_30d": {
-    "trigger_days": 3,
-    "n": 33,
+    "trigger_days": 4,
+    "n": 37,
     "hits": 23,
-    "hit_rate": 0.697,
-    "mean_change": 2.89
+    "hit_rate": 0.6216,
+    "mean_change": 2.33
   },
   "rolling_all": {
     "trigger_days": 8,
-    "n": 81,
-    "hits": 48,
-    "hit_rate": 0.5926,
-    "mean_change": 1.5
+    "n": 73,
+    "hits": 45,
+    "hit_rate": 0.6164,
+    "mean_change": 1.77
   },
   "vs_expected": {
     "expected_hit_rate": 0.789,
-    "actual_hit_rate": 0.5926,
-    "delta_pp": -19.6
+    "actual_hit_rate": 0.6164,
+    "delta_pp": -17.3
   },
-  "updated_at": "2026-12-01T06:40:45.778522"
+  "updated_at": "2026-12-02T12:09:32.846548"
 }
