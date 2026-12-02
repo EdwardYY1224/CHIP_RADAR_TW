@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:07:52.916433+08:00",
+  "updated_at": "2026-12-02T20:55:35.103151+08:00",
   "count": 60,
   "history": [
     {
@@ -3367,7 +3367,7 @@
     },
     {
       "date": "20261202",
-      "score": 46,
+      "score": 50,
       "signals": [
         {
           "name": "外資現貨",
@@ -3394,12 +3394,18 @@
           "value": 35
         },
         {
+          "name": "融資熱度",
+          "score": 15,
+          "level": "bull",
+          "value": 1.27
+        },
+        {
           "name": "法人共識",
           "score": 15,
           "level": "bull",
           "value": {
             "foreign_net": 4008,
-            "trust_net": 167500
+            "trust_net": 167335
           }
         },
         {
