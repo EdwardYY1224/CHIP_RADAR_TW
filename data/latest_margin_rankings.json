@@ -1,6 +1,6 @@
 {
  "trade_date": "20261203",
- "updated_at": "2026-12-04T00:06:56.400176+08:00",
+ "updated_at": "2026-12-04T01:03:50.990787+08:00",
  "margin_rankings": {
   "top_margin_buy": [
    {
@@ -4984,9 +4984,9 @@
   "method": "market_estimate_30d_avg_close",
   "caveat": "市場估算非個人帳戶 — 個人實際維持率需查券商系統 (整戶計算+真實成本)",
   "counts": {
-   "healthy": 997,
-   "watch": 225,
-   "high_risk": 8,
+   "healthy": 1032,
+   "watch": 195,
+   "high_risk": 3,
    "margin_call": 2,
    "insufficient_data": 1008
   },
@@ -4994,92 +4994,47 @@
    {
     "code": "00662",
     "name": "富邦NASDAQ",
-    "ratio": 45.5,
+    "ratio": 47.4,
     "risk_level": "margin_call",
     "margin_balance": 11474,
     "today_close": 23.25,
-    "estimated_cost": 85.09
+    "estimated_cost": 81.68
    },
    {
     "code": "2726",
     "name": "雅茗-KY",
-    "ratio": 116.3,
+    "ratio": 119.0,
     "risk_level": "margin_call",
     "margin_balance": 129,
     "today_close": 4.09,
-    "estimated_cost": 5.86
+    "estimated_cost": 5.73
    },
    {
     "code": "8932",
     "name": "智通*",
-    "ratio": 122.6,
+    "ratio": 124.6,
     "risk_level": "high_risk",
     "margin_balance": 39458,
     "today_close": 53.4,
-    "estimated_cost": 72.62
-   },
-   {
-    "code": "4542",
-    "name": "科嶠",
-    "ratio": 127.0,
-    "risk_level": "high_risk",
-    "margin_balance": 3283,
-    "today_close": 193.0,
-    "estimated_cost": 253.22
+    "estimated_cost": 71.45
    },
    {
     "code": "4747",
     "name": "強生*",
-    "ratio": 127.0,
+    "ratio": 129.3,
     "risk_level": "high_risk",
     "margin_balance": 508,
     "today_close": 13.65,
-    "estimated_cost": 17.92
+    "estimated_cost": 17.6
    },
    {
     "code": "3287",
     "name": "廣寰科",
-    "ratio": 127.9,
+    "ratio": 129.4,
     "risk_level": "high_risk",
     "margin_balance": 1878,
     "today_close": 45.4,
-    "estimated_cost": 59.14
-   },
-   {
-    "code": "6620",
-    "name": "漢達",
-    "ratio": 128.1,
-    "risk_level": "high_risk",
-    "margin_balance": 8060,
-    "today_close": 85.6,
-    "estimated_cost": 111.4
-   },
-   {
-    "code": "7740",
-    "name": "熙特爾-創",
-    "ratio": 128.9,
-    "risk_level": "high_risk",
-    "margin_balance": 3297,
-    "today_close": 69.3,
-    "estimated_cost": 89.63
-   },
-   {
-    "code": "4716",
-    "name": "大立",
-    "ratio": 129.0,
-    "risk_level": "high_risk",
-    "margin_balance": 7134,
-    "today_close": 13.3,
-    "estimated_cost": 17.18
-   },
-   {
-    "code": "3532",
-    "name": "台勝科",
-    "ratio": 129.3,
-    "risk_level": "high_risk",
-    "margin_balance": 3034,
-    "today_close": 223.0,
-    "estimated_cost": 287.43
+    "estimated_cost": 58.47
    }
   ],
   "thresholds": {
