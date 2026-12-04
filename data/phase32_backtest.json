@@ -1,38 +1,38 @@
 {
   "summary": {
     "baseline": {
-      "n": 654,
-      "hits": 290,
-      "hit_rate": 0.4434250764525994,
-      "mean_change": -0.32178899082568785,
-      "median_change": -0.38,
+      "n": 649,
+      "hits": 280,
+      "hit_rate": 0.43143297380585516,
+      "mean_change": -0.41644067796610185,
+      "median_change": -0.46,
       "days": 59,
       "desc": "全部共識股 (對照)"
     },
     "e_anomaly_only": {
-      "n": 646,
-      "hits": 290,
-      "hit_rate": 0.44891640866873067,
-      "mean_change": -0.22080495356037128,
-      "median_change": -0.33,
+      "n": 641,
+      "hits": 280,
+      "hit_rate": 0.43681747269890797,
+      "mean_change": -0.3158502340093604,
+      "median_change": -0.42,
       "days": 59,
       "desc": "共識 ∩ ≥1 master 異常 (vol_spike OR new_stocks)"
     },
     "e_volume_spike_only": {
-      "n": 174,
-      "hits": 95,
-      "hit_rate": 0.5459770114942529,
-      "mean_change": 0.5551724137931034,
-      "median_change": 0.56,
-      "days": 19,
+      "n": 183,
+      "hits": 96,
+      "hit_rate": 0.5245901639344263,
+      "mean_change": 0.37322404371584705,
+      "median_change": 0.33,
+      "days": 20,
       "desc": "共識 ∩ ≥1 master volume_spike"
     },
     "e_new_stocks_only": {
-      "n": 645,
-      "hits": 289,
-      "hit_rate": 0.448062015503876,
-      "mean_change": -0.23658914728682148,
-      "median_change": -0.35,
+      "n": 640,
+      "hits": 279,
+      "hit_rate": 0.4359375,
+      "mean_change": -0.33190625,
+      "median_change": -0.42,
       "days": 59,
       "desc": "共識 ∩ ≥1 master new_stocks"
     },
@@ -68,16 +68,6 @@
     "e_vol_spike_q5_bull"
   ],
   "per_day": [
-    {
-      "date": "20260903",
-      "next": "20260904",
-      "cons": 14,
-      "next_avail": 14,
-      "q5": "偏空",
-      "vol_spike_masters": 0,
-      "new_stocks_masters": 12,
-      "e_hits": 11
-    },
     {
       "date": "20260904",
       "next": "20260907",
@@ -657,9 +647,19 @@
       "vol_spike_masters": 0,
       "new_stocks_masters": 9,
       "e_hits": 11
+    },
+    {
+      "date": "20261203",
+      "next": "20261204",
+      "cons": 9,
+      "next_avail": 9,
+      "q5": "中性",
+      "vol_spike_masters": 1,
+      "new_stocks_masters": 10,
+      "e_hits": 1
     }
   ],
-  "updated_at": "2026-12-03T17:48:24.896063",
+  "updated_at": "2026-12-04T21:43:07.608067",
   "window_days": 59,
   "thresholds": {
     "anomaly_sigma": 2.0,

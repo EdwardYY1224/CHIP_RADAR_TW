@@ -1,25 +1,13 @@
 {
-  "date": "20261203",
-  "generated_at": "2026-12-03T17:47:17.328668",
+  "date": "20261204",
+  "generated_at": "2026-12-04T21:42:02.122961",
   "generator": "signal_engine v3.29 MVP (Phase A backtest based)",
-  "headline": "中性 信心43.5% (低信心) · 3 檔個股關注",
+  "headline": "偏多 信心77.9% (高信心) · 3 檔個股關注",
   "market_direction": {
-    "direction": "中性",
-    "confidence_pct": 43.5,
-    "net_weight": -0.065,
+    "direction": "偏多",
+    "confidence_pct": 77.9,
+    "net_weight": 0.279,
     "contributing": [
-      {
-        "name": "外資現貨",
-        "level": "extreme-bull",
-        "weight": 0.202,
-        "sign": "bull"
-      },
-      {
-        "name": "P/C Ratio",
-        "level": "bear",
-        "weight": -0.5,
-        "sign": "bear"
-      },
       {
         "name": "分點漲停",
         "level": "extreme-bull",
@@ -27,59 +15,61 @@
         "sign": "bull"
       },
       {
-        "name": "法人共識",
-        "level": "extreme-bull",
-        "weight": 0.15,
+        "name": "融資熱度",
+        "level": "bull",
+        "weight": 0.196,
         "sign": "bull"
       }
     ],
     "ignored": [
+      "外資現貨",
       "外資期貨",
-      "融資熱度",
+      "P/C Ratio",
+      "法人共識",
       "結算日壓力"
     ]
   },
   "top_focus_stocks": [
     {
       "rank": 1,
-      "code": "2308",
-      "name": "台達電",
+      "code": "3029",
+      "name": "零壹",
       "change_pct": 9.78,
       "tier": "consensus",
       "master_count": 0,
       "masters": [],
-      "total_buy_amt_K": 14737916,
-      "total_buy_amt_yi": 147.38,
+      "total_buy_amt_K": 1162065,
+      "total_buy_amt_yi": 11.62,
       "confidence_pct": 52,
-      "reason": "0 位 sniper 共識買 (), 漲幅 9.78%, 共淨買 147.38 億",
+      "reason": "0 位 sniper 共識買 (), 漲幅 9.78%, 共淨買 11.62 億",
       "action": "明早開盤關注強勢續攻,若沒開高可分批進場"
     },
     {
       "rank": 2,
-      "code": "2383",
-      "name": "台光電",
-      "change_pct": 9.93,
+      "code": "3529",
+      "name": "力旺",
+      "change_pct": 9.96,
       "tier": "consensus",
       "master_count": 0,
       "masters": [],
-      "total_buy_amt_K": 8407188,
-      "total_buy_amt_yi": 84.07,
+      "total_buy_amt_K": 371864,
+      "total_buy_amt_yi": 3.72,
       "confidence_pct": 52,
-      "reason": "0 位 sniper 共識買 (), 漲幅 9.93%, 共淨買 84.07 億",
+      "reason": "0 位 sniper 共識買 (), 漲幅 9.96%, 共淨買 3.72 億",
       "action": "明早開盤關注強勢續攻,若沒開高可分批進場"
     },
     {
       "rank": 3,
-      "code": "6223",
-      "name": "旺矽",
-      "change_pct": 10.0,
+      "code": "5490",
+      "name": "同亨",
+      "change_pct": 9.97,
       "tier": "consensus",
       "master_count": 0,
       "masters": [],
-      "total_buy_amt_K": 1598797,
-      "total_buy_amt_yi": 15.99,
+      "total_buy_amt_K": 66632,
+      "total_buy_amt_yi": 0.67,
       "confidence_pct": 52,
-      "reason": "0 位 sniper 共識買 (), 漲幅 10.0%, 共淨買 15.99 億",
+      "reason": "0 位 sniper 共識買 (), 漲幅 9.97%, 共淨買 0.67 億",
       "action": "明早開盤關注強勢續攻,若沒開高可分批進場"
     }
   ],
