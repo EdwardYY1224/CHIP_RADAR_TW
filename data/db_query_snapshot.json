@@ -240,7 +240,7 @@
     },
     {
      "name": "陳族元",
-     "total_buy_wan": 923534,
+     "total_buy_wan": 940382,
      "active_days": 1
     }
    ],
@@ -422,7 +422,7 @@
     {
      "name": "陳族元",
      "limit_up_hits": 8,
-     "lu_buy_wan": 42387
+     "lu_buy_wan": 42398
     },
     {
      "name": "林滄海",
@@ -492,14 +492,14 @@
     {
      "code": "2412",
      "name": "中華電",
-     "cum_net_wan": 124075,
+     "cum_net_wan": 123926,
      "distinct_traders": 32
     },
     {
      "code": "2454",
      "name": "聯發科",
      "cum_net_wan": 92218,
-     "distinct_traders": 43
+     "distinct_traders": 42
     },
     {
      "code": "3529",
@@ -511,7 +511,7 @@
      "code": "2345",
      "name": "智邦",
      "cum_net_wan": 71408,
-     "distinct_traders": 31
+     "distinct_traders": 32
     },
     {
      "code": "2382",
@@ -522,20 +522,20 @@
     {
      "code": "6488",
      "name": "環球晶",
-     "cum_net_wan": 66803,
+     "cum_net_wan": 65311,
      "distinct_traders": 21
     },
     {
      "code": "6245",
      "name": "立端",
-     "cum_net_wan": 56866,
-     "distinct_traders": 27
+     "cum_net_wan": 56674,
+     "distinct_traders": 28
     },
     {
      "code": "2059",
      "name": "川湖",
      "cum_net_wan": 52966,
-     "distinct_traders": 20
+     "distinct_traders": 19
     },
     {
      "code": "5274",
@@ -559,7 +559,7 @@
    "rows": [
     {
      "date": "20261207",
-     "row_count": 7330,
+     "row_count": 7371,
      "traders_active": 51,
      "branches_active": 77
     }
@@ -601,14 +601,14 @@
     {
      "master_a": "強森",
      "master_b": "陳族元",
-     "co_buy_count": 1086,
-     "distinct_stocks": 142
+     "co_buy_count": 1124,
+     "distinct_stocks": 146
     },
     {
      "master_a": "陳族元",
      "master_b": "張濬安(航海王)",
-     "co_buy_count": 930,
-     "distinct_stocks": 135
+     "co_buy_count": 966,
+     "distinct_stocks": 140
     },
     {
      "master_a": "強森",
@@ -661,8 +661,8 @@
     {
      "master_a": "林滄海",
      "master_b": "陳族元",
-     "co_buy_count": 626,
-     "distinct_stocks": 136
+     "co_buy_count": 650,
+     "distinct_stocks": 139
     },
     {
      "master_a": "張濬安(航海王)",
@@ -677,6 +677,12 @@
      "distinct_stocks": 107
     },
     {
+     "master_a": "陳族元",
+     "master_b": "陳律師",
+     "co_buy_count": 562,
+     "distinct_stocks": 108
+    },
+    {
      "master_a": "民哥",
      "master_b": "張濬安(航海王)",
      "co_buy_count": 554,
@@ -689,28 +695,22 @@
      "distinct_stocks": 105
     },
     {
-     "master_a": "陳族元",
-     "master_b": "陳律師",
-     "co_buy_count": 548,
-     "distinct_stocks": 107
-    },
-    {
      "master_a": "強森",
      "master_b": "竹科主力分點",
      "co_buy_count": 478,
      "distinct_stocks": 87
     },
     {
+     "master_a": "陳族元",
+     "master_b": "迷你哥/松山哥",
+     "co_buy_count": 472,
+     "distinct_stocks": 118
+    },
+    {
      "master_a": "強森",
      "master_b": "江士勳",
      "co_buy_count": 464,
      "distinct_stocks": 93
-    },
-    {
-     "master_a": "陳族元",
-     "master_b": "迷你哥/松山哥",
-     "co_buy_count": 452,
-     "distinct_stocks": 114
     }
    ],
    "row_count": 20,
@@ -942,8 +942,8 @@
     {
      "date": "20261207",
      "top_master": "陳族元",
-     "day_buy_wan": 923534,
-     "row_count": 400
+     "day_buy_wan": 940382,
+     "row_count": 416
     },
     {
      "date": "20261207",
@@ -1103,15 +1103,15 @@
     },
     {
      "date": "20261207",
-     "top_master": "永豐天母(老錢)",
-     "day_buy_wan": 45925,
-     "row_count": 76
-    },
-    {
-     "date": "20261207",
      "top_master": "統一南京(強勢未知)",
      "day_buy_wan": 45641,
      "row_count": 71
+    },
+    {
+     "date": "20261207",
+     "top_master": "永豐天母(老錢)",
+     "day_buy_wan": 45454,
+     "row_count": 91
     },
     {
      "date": "20261207",
@@ -1211,7 +1211,7 @@
     {
      "code": "2330",
      "stock_name": "台積電",
-     "distinct_masters": 49,
+     "distinct_masters": 50,
      "buy_wan": 3973273,
      "sell_wan": 4828785,
      "net_wan": -855512,
@@ -1248,45 +1248,36 @@
      "code": "00981A",
      "stock_name": "主動統一台股增長",
      "distinct_masters": 45,
-     "buy_wan": 353606,
-     "sell_wan": 560092,
-     "net_wan": -206486,
+     "buy_wan": 353599,
+     "sell_wan": 560074,
+     "net_wan": -206474,
      "days_active": 1
     },
     {
      "code": "00919",
      "stock_name": "群益台灣精選高息",
      "distinct_masters": 45,
-     "buy_wan": 102289,
-     "sell_wan": 347621,
-     "net_wan": -245332,
+     "buy_wan": 102702,
+     "sell_wan": 347616,
+     "net_wan": -244914,
      "days_active": 1
     },
     {
      "code": "1802",
      "stock_name": "台玻",
      "distinct_masters": 44,
-     "buy_wan": 131856,
-     "sell_wan": 282012,
-     "net_wan": -150156,
-     "days_active": 1
-    },
-    {
-     "code": "2454",
-     "stock_name": "聯發科",
-     "distinct_masters": 43,
-     "buy_wan": 1573750,
-     "sell_wan": 1481532,
-     "net_wan": 92218,
+     "buy_wan": 132374,
+     "sell_wan": 282889,
+     "net_wan": -150514,
      "days_active": 1
     },
     {
      "code": "6213",
      "stock_name": "聯茂",
      "distinct_masters": 42,
-     "buy_wan": 867512,
-     "sell_wan": 1101516,
-     "net_wan": -234003,
+     "buy_wan": 869941,
+     "sell_wan": 1102783,
+     "net_wan": -232842,
      "days_active": 1
     },
     {
@@ -1305,6 +1296,15 @@
      "buy_wan": 260747,
      "sell_wan": 385778,
      "net_wan": -125030,
+     "days_active": 1
+    },
+    {
+     "code": "2454",
+     "stock_name": "聯發科",
+     "distinct_masters": 42,
+     "buy_wan": 1573750,
+     "sell_wan": 1481532,
+     "net_wan": 92218,
      "days_active": 1
     },
     {
@@ -1344,21 +1344,21 @@
      "days_active": 1
     },
     {
-     "code": "2368",
-     "stock_name": "金像電",
-     "distinct_masters": 40,
-     "buy_wan": 299362,
-     "sell_wan": 282917,
-     "net_wan": 16445,
-     "days_active": 1
-    },
-    {
      "code": "3017",
      "stock_name": "奇鋐",
-     "distinct_masters": 39,
+     "distinct_masters": 40,
      "buy_wan": 335378,
      "sell_wan": 499795,
      "net_wan": -164417,
+     "days_active": 1
+    },
+    {
+     "code": "2368",
+     "stock_name": "金像電",
+     "distinct_masters": 39,
+     "buy_wan": 299362,
+     "sell_wan": 282917,
+     "net_wan": 16445,
      "days_active": 1
     },
     {
@@ -1423,8 +1423,8 @@
     {
      "master": "陳族元",
      "active_days": 1,
-     "avg_day_wan": 923534.0,
-     "total_wan": 923534
+     "avg_day_wan": 940382.0,
+     "total_wan": 940382
     },
     {
      "master": "陳律師",
@@ -1531,8 +1531,8 @@
     {
      "master": "永豐天母(老錢)",
      "active_days": 1,
-     "avg_day_wan": 45926.0,
-     "total_wan": 45925
+     "avg_day_wan": 45455.0,
+     "total_wan": 45454
     },
     {
      "master": "民哥",
