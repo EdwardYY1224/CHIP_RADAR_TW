@@ -1105,26 +1105,172 @@
       "hits": 0,
       "hit_rate": 0.0,
       "mean_change": -2.21
+    },
+    {
+      "date": "20261204",
+      "next_date": "20261207",
+      "q5_direction": "偏多",
+      "q5_confidence": 77.9,
+      "taifex_change": -5.07,
+      "vol_spike_masters": [
+        "竹科主力分點"
+      ],
+      "quad_picks": [
+        {
+          "code": "2383",
+          "name": "台光電",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -9.96,
+          "hit": false,
+          "leader_pct": 0.27,
+          "excess_return": -4.89,
+          "failure_reasons": [
+            "TAIEX 整盤跌",
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        },
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -6.83,
+          "hit": false,
+          "leader_pct": 0.165,
+          "excess_return": -1.76,
+          "failure_reasons": [
+            "TAIEX 整盤跌"
+          ]
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -5.31,
+          "hit": false,
+          "leader_pct": 0.443,
+          "excess_return": -0.24,
+          "failure_reasons": [
+            "TAIEX 整盤跌"
+          ]
+        },
+        {
+          "code": "2882",
+          "name": "國泰金",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -2.8,
+          "hit": false,
+          "leader_pct": 0.226,
+          "excess_return": 2.27,
+          "failure_reasons": [
+            "TAIEX 整盤跌"
+          ]
+        },
+        {
+          "code": "2409",
+          "name": "友達",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -5.58,
+          "hit": false,
+          "leader_pct": 0.194,
+          "excess_return": -0.51,
+          "failure_reasons": [
+            "TAIEX 整盤跌"
+          ]
+        },
+        {
+          "code": "8358",
+          "name": "金居",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -10.0,
+          "hit": false,
+          "leader_pct": 0.327,
+          "excess_return": -4.93,
+          "failure_reasons": [
+            "TAIEX 整盤跌",
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -3.25,
+          "hit": false,
+          "leader_pct": 0.418,
+          "excess_return": 1.82,
+          "failure_reasons": [
+            "TAIEX 整盤跌"
+          ]
+        },
+        {
+          "code": "6274",
+          "name": "台燿",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -9.9,
+          "hit": false,
+          "leader_pct": 0.356,
+          "excess_return": -4.83,
+          "failure_reasons": [
+            "TAIEX 整盤跌",
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        },
+        {
+          "code": "1815",
+          "name": "富喬",
+          "matched_masters": [
+            "竹科主力分點"
+          ],
+          "next_change_pct": -9.96,
+          "hit": false,
+          "leader_pct": 0.213,
+          "excess_return": -4.89,
+          "failure_reasons": [
+            "TAIEX 整盤跌",
+            "個股弱勢 (跑輸大盤 >2pp)"
+          ]
+        }
+      ],
+      "n": 9,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "mean_change": -7.07
     }
   ],
   "rolling_30d": {
-    "trigger_days": 4,
-    "n": 37,
+    "trigger_days": 5,
+    "n": 46,
     "hits": 23,
-    "hit_rate": 0.6216,
-    "mean_change": 2.33
+    "hit_rate": 0.5,
+    "mean_change": 0.5
   },
   "rolling_all": {
-    "trigger_days": 8,
-    "n": 73,
+    "trigger_days": 9,
+    "n": 82,
     "hits": 45,
-    "hit_rate": 0.6164,
-    "mean_change": 1.77
+    "hit_rate": 0.5488,
+    "mean_change": 0.8
   },
   "vs_expected": {
     "expected_hit_rate": 0.789,
-    "actual_hit_rate": 0.6164,
-    "delta_pp": -17.3
+    "actual_hit_rate": 0.5488,
+    "delta_pp": -24.0
   },
-  "updated_at": "2026-12-04T23:00:02.909212"
+  "updated_at": "2026-12-08T03:15:38.361061"
 }
