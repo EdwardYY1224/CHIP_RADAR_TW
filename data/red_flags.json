@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:27:14.357315+08:00",
+  "generated_at": "2026-12-11T16:06:02.883685+08:00",
   "trade_date": "20261210",
   "pump_suspicion": [
     {
@@ -16,66 +16,6 @@
       "rule": "A_pump",
       "severity": "high",
       "reasoning": "當沖比 91% (> 70%) + 漲停 + 買金額 8,322 萬 (中位數 1,648 萬 × 5.0)"
-    },
-    {
-      "stock_code": "3305",
-      "stock_name": "昇貿",
-      "branch_code": "9692",
-      "branch_name": "富邦-嘉義",
-      "master": "嘉義幫",
-      "buy_lot": 69,
-      "sell_lot": 54,
-      "buy_amt_wan": 752,
-      "daytrade_ratio": 0.78,
-      "amt_vs_median_x": 3.6,
-      "rule": "A_pump",
-      "severity": "medium",
-      "reasoning": "當沖比 78% (> 70%) + 漲停 + 買金額 752 萬 (中位數 210 萬 × 3.6)"
-    },
-    {
-      "stock_code": "7765",
-      "stock_name": "中華資安",
-      "branch_code": "980K",
-      "branch_name": "元大-竹科",
-      "master": "竹科強勢地緣",
-      "buy_lot": 193,
-      "sell_lot": 159,
-      "buy_amt_wan": 7984,
-      "daytrade_ratio": 0.82,
-      "amt_vs_median_x": 7.6,
-      "rule": "A_pump",
-      "severity": "medium",
-      "reasoning": "當沖比 82% (> 70%) + 漲停 + 買金額 7,984 萬 (中位數 1,050 萬 × 7.6)"
-    },
-    {
-      "stock_code": "3653",
-      "stock_name": "健策",
-      "branch_code": "9268",
-      "branch_name": "凱基-台北",
-      "master": "凱基台北(當沖高手聚集)",
-      "buy_lot": 75,
-      "sell_lot": 53,
-      "buy_amt_wan": 38124,
-      "daytrade_ratio": 0.71,
-      "amt_vs_median_x": 5.4,
-      "rule": "A_pump",
-      "severity": "medium",
-      "reasoning": "當沖比 71% (> 70%) + 漲停 + 買金額 38,124 萬 (中位數 7,107 萬 × 5.4)"
-    },
-    {
-      "stock_code": "1802",
-      "stock_name": "台玻",
-      "branch_code": "9268",
-      "branch_name": "凱基-台北",
-      "master": "凱基台北(當沖高手聚集)",
-      "buy_lot": 9756,
-      "sell_lot": 9144,
-      "buy_amt_wan": 63024,
-      "daytrade_ratio": 0.94,
-      "amt_vs_median_x": 4.4,
-      "rule": "A_pump",
-      "severity": "high",
-      "reasoning": "當沖比 94% (> 70%) + 漲停 + 買金額 63,024 萬 (中位數 14,455 萬 × 4.4)"
     }
   ],
   "wash_trade": [
@@ -154,15 +94,15 @@
       "buy_master": "國泰敦南(散戶混合)",
       "sell_branch_code": "9300",
       "sell_master": "陳族元",
-      "buy_lot": 269,
+      "buy_lot": 283,
       "sell_lot": 256,
       "buy_amt_wan": 56838,
       "sell_amt_wan": 54200,
-      "lot_match_ratio": 0.95,
+      "lot_match_ratio": 0.9,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "8888 買 269 張 vs 9300 賣 256 張 (匹配 95%)"
+      "reasoning": "8888 買 283 張 vs 9300 賣 256 張 (匹配 90%)"
     },
     {
       "stock_code": "2330",
@@ -171,32 +111,15 @@
       "buy_master": "國泰敦南(散戶混合)",
       "sell_branch_code": "8960",
       "sell_master": "匯豐 HSBC",
-      "buy_lot": 269,
+      "buy_lot": 283,
       "sell_lot": 319,
       "buy_amt_wan": 56838,
       "sell_amt_wan": 67522,
-      "lot_match_ratio": 0.84,
+      "lot_match_ratio": 0.89,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "8888 買 269 張 vs 8960 賣 319 張 (匹配 84%)"
-    },
-    {
-      "stock_code": "2330",
-      "stock_name": "台積電",
-      "buy_branch_code": "9268",
-      "buy_master": "凱基台北(當沖高手聚集)",
-      "sell_branch_code": "9200",
-      "sell_master": "凱基證券",
-      "buy_lot": 836,
-      "sell_lot": 614,
-      "buy_amt_wan": 176470,
-      "sell_amt_wan": 131962,
-      "lot_match_ratio": 0.73,
-      "same_master": false,
-      "rule": "B_wash",
-      "severity": "medium",
-      "reasoning": "9268 買 836 張 vs 9200 賣 614 張 (匹配 73%)"
+      "reasoning": "8888 買 283 張 vs 8960 賣 319 張 (匹配 89%)"
     },
     {
       "stock_code": "2330",
@@ -274,14 +197,14 @@
       "sell_branch_code": "9300",
       "sell_master": "陳族元",
       "buy_lot": 86,
-      "sell_lot": 70,
+      "sell_lot": 75,
       "buy_amt_wan": 2863,
       "sell_amt_wan": 2280,
-      "lot_match_ratio": 0.81,
+      "lot_match_ratio": 0.87,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9B25 買 86 張 vs 9300 賣 70 張 (匹配 81%)"
+      "reasoning": "9B25 買 86 張 vs 9300 賣 75 張 (匹配 87%)"
     },
     {
       "stock_code": "2408",
@@ -291,14 +214,14 @@
       "sell_branch_code": "8563",
       "sell_master": "大牌分析師",
       "buy_lot": 86,
-      "sell_lot": 63,
+      "sell_lot": 68,
       "buy_amt_wan": 2863,
       "sell_amt_wan": 2049,
-      "lot_match_ratio": 0.73,
+      "lot_match_ratio": 0.79,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9B25 買 86 張 vs 8563 賣 63 張 (匹配 73%)"
+      "reasoning": "9B25 買 86 張 vs 8563 賣 68 張 (匹配 79%)"
     },
     {
       "stock_code": "2408",
@@ -342,14 +265,14 @@
       "sell_branch_code": "1040",
       "sell_master": "臺銀證券",
       "buy_lot": 86,
-      "sell_lot": 75,
+      "sell_lot": 80,
       "buy_amt_wan": 2863,
       "sell_amt_wan": 2425,
-      "lot_match_ratio": 0.87,
+      "lot_match_ratio": 0.93,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9B25 買 86 張 vs 1040 賣 75 張 (匹配 87%)"
+      "reasoning": "9B25 買 86 張 vs 1040 賣 80 張 (匹配 93%)"
     },
     {
       "stock_code": "2408",
@@ -358,15 +281,15 @@
       "buy_master": "張濬安(航海王)",
       "sell_branch_code": "9666",
       "sell_master": "民哥",
-      "buy_lot": 127,
+      "buy_lot": 136,
       "sell_lot": 114,
       "buy_amt_wan": 4134,
       "sell_amt_wan": 3739,
-      "lot_match_ratio": 0.9,
+      "lot_match_ratio": 0.84,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "920F 買 127 張 vs 9666 賣 114 張 (匹配 90%)"
+      "reasoning": "920F 買 136 張 vs 9666 賣 114 張 (匹配 84%)"
     },
     {
       "stock_code": "2408",
@@ -375,15 +298,15 @@
       "buy_master": "張濬安(航海王)",
       "sell_branch_code": "9658",
       "sell_master": "林滄海",
-      "buy_lot": 127,
+      "buy_lot": 136,
       "sell_lot": 112,
       "buy_amt_wan": 4134,
       "sell_amt_wan": 3691,
-      "lot_match_ratio": 0.88,
+      "lot_match_ratio": 0.82,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "920F 買 127 張 vs 9658 賣 112 張 (匹配 88%)"
+      "reasoning": "920F 買 136 張 vs 9658 賣 112 張 (匹配 82%)"
     },
     {
       "stock_code": "2408",
@@ -427,14 +350,14 @@
       "sell_branch_code": "9300",
       "sell_master": "陳族元",
       "buy_lot": 82,
-      "sell_lot": 70,
+      "sell_lot": 75,
       "buy_amt_wan": 2764,
       "sell_amt_wan": 2280,
-      "lot_match_ratio": 0.85,
+      "lot_match_ratio": 0.91,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9B2r 買 82 張 vs 9300 賣 70 張 (匹配 85%)"
+      "reasoning": "9B2r 買 82 張 vs 9300 賣 75 張 (匹配 91%)"
     },
     {
       "stock_code": "2408",
@@ -444,14 +367,14 @@
       "sell_branch_code": "8563",
       "sell_master": "大牌分析師",
       "buy_lot": 82,
-      "sell_lot": 63,
+      "sell_lot": 68,
       "buy_amt_wan": 2764,
       "sell_amt_wan": 2049,
-      "lot_match_ratio": 0.77,
+      "lot_match_ratio": 0.83,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9B2r 買 82 張 vs 8563 賣 63 張 (匹配 77%)"
+      "reasoning": "9B2r 買 82 張 vs 8563 賣 68 張 (匹配 83%)"
     },
     {
       "stock_code": "2408",
@@ -495,14 +418,14 @@
       "sell_branch_code": "1040",
       "sell_master": "臺銀證券",
       "buy_lot": 82,
-      "sell_lot": 75,
+      "sell_lot": 80,
       "buy_amt_wan": 2764,
       "sell_amt_wan": 2425,
-      "lot_match_ratio": 0.91,
+      "lot_match_ratio": 0.98,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9B2r 買 82 張 vs 1040 賣 75 張 (匹配 91%)"
+      "reasoning": "9B2r 買 82 張 vs 1040 賣 80 張 (匹配 98%)"
     },
     {
       "stock_code": "2408",
@@ -575,22 +498,54 @@
     {
       "stock_code": "2408",
       "stock_name": "南亞科",
-      "buy_branch_code": "9A9G",
-      "buy_master": "永豐天母(老錢)",
-      "sell_branch_code": "9666",
-      "sell_master": "民哥",
-      "buy_lot": 89,
-      "sell_lot": 114,
-      "buy_amt_wan": 2924,
-      "sell_amt_wan": 3739,
-      "lot_match_ratio": 0.78,
+      "buy_branch_code": "1440",
+      "buy_master": "美林",
+      "sell_branch_code": "8888",
+      "sell_master": "國泰敦南(散戶混合)",
+      "buy_lot": 1350,
+      "sell_lot": 1018,
+      "buy_amt_wan": 44913,
+      "sell_amt_wan": 30853,
+      "lot_match_ratio": 0.75,
       "same_master": false,
       "rule": "B_wash",
       "severity": "medium",
-      "reasoning": "9A9G 買 89 張 vs 9666 賣 114 張 (匹配 78%)"
+      "reasoning": "1440 買 1350 張 vs 8888 賣 1018 張 (匹配 75%)"
+    },
+    {
+      "stock_code": "2408",
+      "stock_name": "南亞科",
+      "buy_branch_code": "1590",
+      "buy_master": "花旗環球",
+      "sell_branch_code": "9666",
+      "sell_master": "民哥",
+      "buy_lot": 98,
+      "sell_lot": 114,
+      "buy_amt_wan": 3240,
+      "sell_amt_wan": 3739,
+      "lot_match_ratio": 0.86,
+      "same_master": false,
+      "rule": "B_wash",
+      "severity": "medium",
+      "reasoning": "1590 買 98 張 vs 9666 賣 114 張 (匹配 86%)"
     }
   ],
   "distribution": [
+    {
+      "stock_code": "1802",
+      "stock_name": "台玻",
+      "branch_code": "9A9G",
+      "branch_name": "永豐金-天母",
+      "master": "永豐天母(老錢)",
+      "sell_lot": 1122,
+      "sell_amt_wan": 6973,
+      "avg_30d_sell_lot": 163.4,
+      "sell_vs_avg_x": 6.9,
+      "recent_5d_limit_up_count": 70,
+      "rule": "C_distribution",
+      "severity": "medium",
+      "reasoning": "當日賣 1,122 張 (30 天均 163 張 × 6.9) + 近 5 天漲停 70 次"
+    },
     {
       "stock_code": "3105",
       "stock_name": "穩懋",
@@ -608,10 +563,10 @@
     }
   ],
   "summary": {
-    "pump_count": 5,
+    "pump_count": 1,
     "wash_count": 30,
-    "distribution_count": 1,
-    "total": 36
+    "distribution_count": 2,
+    "total": 33
   },
   "disclaimer": "本模組僅標嫌疑 flag, 非定罪. 結果不代表實際違法行為 (合法策略也可能觸發). 任何後續行動由用戶自負."
 }
