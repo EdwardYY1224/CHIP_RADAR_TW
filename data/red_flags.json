@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:22:37.168820+08:00",
+  "generated_at": "2026-12-12T16:00:13.261323+08:00",
   "trade_date": "20261211",
   "pump_suspicion": [],
   "wash_trade": [
@@ -121,23 +121,6 @@
       "rule": "B_wash",
       "severity": "medium",
       "reasoning": "8880 買 2235 張 vs 700V 賣 2928 張 (匹配 76%)"
-    },
-    {
-      "stock_code": "0050",
-      "stock_name": "元大台灣50",
-      "buy_branch_code": "9A9g",
-      "buy_master": "陳族元",
-      "sell_branch_code": "700c",
-      "sell_master": "陳律師",
-      "buy_lot": 332,
-      "sell_lot": 272,
-      "buy_amt_wan": 2872,
-      "sell_amt_wan": 2343,
-      "lot_match_ratio": 0.82,
-      "same_master": false,
-      "rule": "B_wash",
-      "severity": "medium",
-      "reasoning": "9A9g 買 332 張 vs 700c 賣 272 張 (匹配 82%)"
     },
     {
       "stock_code": "0050",
@@ -512,6 +495,23 @@
       "rule": "B_wash",
       "severity": "medium",
       "reasoning": "9661 買 1078 張 vs 8450 賣 1155 張 (匹配 93%)"
+    },
+    {
+      "stock_code": "00919",
+      "stock_name": "群益台灣精選高息",
+      "buy_branch_code": "9A8F",
+      "buy_master": "布哥/n_nchang",
+      "sell_branch_code": "8450",
+      "sell_master": "陳律師",
+      "buy_lot": 824,
+      "sell_lot": 1155,
+      "buy_amt_wan": 2192,
+      "sell_amt_wan": 3078,
+      "lot_match_ratio": 0.71,
+      "same_master": false,
+      "rule": "B_wash",
+      "severity": "medium",
+      "reasoning": "9A8F 買 824 張 vs 8450 賣 1155 張 (匹配 71%)"
     }
   ],
   "distribution": [],
