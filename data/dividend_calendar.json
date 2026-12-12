@@ -1,5 +1,5 @@
 {
- "count": 58,
+ "count": 59,
  "by_code": {
   "00401A": {
    "ex_date": "20261214",
@@ -61,7 +61,7 @@
    "ex_date": "20261216",
    "name": "國泰台灣科技龍頭",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 1.35,
    "stock_dividend_pct": 0.0
   },
   "00896": {
@@ -138,7 +138,7 @@
    "ex_date": "20261215",
    "name": "台新永續高息中小",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 0.12,
    "stock_dividend_pct": 0.0
   },
   "00940": {
@@ -187,7 +187,7 @@
    "ex_date": "20261215",
    "name": "台新AI優息動能",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 0.02,
    "stock_dividend_pct": 0.0
   },
   "00963": {
@@ -379,6 +379,13 @@
    "cash_dividend": 0.0,
    "stock_dividend_pct": 0.0
   },
+  "6831": {
+   "ex_date": "20261230",
+   "name": "邁科",
+   "type": "權",
+   "cash_dividend": 0.0,
+   "stock_dividend_pct": 0.0
+  },
   "6924": {
    "ex_date": "20261222",
    "name": "榮惠-KY創",
@@ -478,6 +485,7 @@
   ],
   "20261230": [
    "1707",
+   "6831",
    "7631"
   ],
   "20261222": [
@@ -492,22 +500,6 @@
  },
  "upcoming_30d": [
   {
-   "code": "2236",
-   "ex_date": "20261211",
-   "name": "百達-KY",
-   "type": "權息",
-   "cash_dividend": 0.386678,
-   "stock_dividend_pct": 0.02416742
-  },
-  {
-   "code": "6994",
-   "ex_date": "20261211",
-   "name": "富威電力",
-   "type": "息",
-   "cash_dividend": 0.6067,
-   "stock_dividend_pct": 0.0
-  },
-  {
    "code": "00401A",
    "ex_date": "20261214",
    "name": "主動摩根台灣鑫收",
@@ -520,7 +512,7 @@
    "ex_date": "20261215",
    "name": "台新永續高息中小",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 0.12,
    "stock_dividend_pct": 0.0
   },
   {
@@ -528,7 +520,7 @@
    "ex_date": "20261215",
    "name": "台新AI優息動能",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 0.02,
    "stock_dividend_pct": 0.0
   },
   {
@@ -552,7 +544,7 @@
    "ex_date": "20261216",
    "name": "國泰台灣科技龍頭",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 1.35,
    "stock_dividend_pct": 0.0
   },
   {
@@ -916,6 +908,14 @@
    "stock_dividend_pct": 0.0
   },
   {
+   "code": "6831",
+   "ex_date": "20261230",
+   "name": "邁科",
+   "type": "權",
+   "cash_dividend": 0.0,
+   "stock_dividend_pct": 0.0
+  },
+  {
    "code": "7631",
    "ex_date": "20261230",
    "name": "聚賢研發-創",
@@ -924,6 +924,6 @@
    "stock_dividend_pct": 0.0
   }
  ],
- "fetched_at": "2026-12-11T14:49:24.541054+08:00",
+ "fetched_at": "2026-12-12T15:25:15.014830+08:00",
  "source": "https://www.twse.com.tw/exchangeReport/TWT48U?response=json"
 }
