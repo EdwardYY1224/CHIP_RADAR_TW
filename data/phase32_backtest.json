@@ -1,20 +1,20 @@
 {
   "summary": {
     "baseline": {
-      "n": 637,
-      "hits": 259,
-      "hit_rate": 0.4065934065934066,
-      "mean_change": -0.7367032967032967,
-      "median_change": -0.7,
+      "n": 639,
+      "hits": 258,
+      "hit_rate": 0.40375586854460094,
+      "mean_change": -0.6626917057902973,
+      "median_change": -0.48,
       "days": 59,
       "desc": "全部共識股 (對照)"
     },
     "e_anomaly_only": {
-      "n": 629,
-      "hits": 259,
-      "hit_rate": 0.4117647058823529,
-      "mean_change": -0.6382670906200317,
-      "median_change": -0.63,
+      "n": 631,
+      "hits": 258,
+      "hit_rate": 0.40887480190174325,
+      "mean_change": -0.5636291600633914,
+      "median_change": -0.47,
       "days": 59,
       "desc": "共識 ∩ ≥1 master 異常 (vol_spike OR new_stocks)"
     },
@@ -28,11 +28,11 @@
       "desc": "共識 ∩ ≥1 master volume_spike"
     },
     "e_new_stocks_only": {
-      "n": 628,
-      "hits": 258,
-      "hit_rate": 0.410828025477707,
-      "mean_change": -0.6551433121019107,
-      "median_change": -0.63,
+      "n": 630,
+      "hits": 257,
+      "hit_rate": 0.40793650793650793,
+      "mean_change": -0.5803333333333333,
+      "median_change": -0.47,
       "days": 59,
       "desc": "共識 ∩ ≥1 master new_stocks"
     },
@@ -66,16 +66,6 @@
   },
   "best": [],
   "per_day": [
-    {
-      "date": "20260910",
-      "next": "20260911",
-      "cons": 13,
-      "next_avail": 13,
-      "q5": "中性",
-      "vol_spike_masters": 0,
-      "new_stocks_masters": 11,
-      "e_hits": 1
-    },
     {
       "date": "20260911",
       "next": "20260914",
@@ -655,9 +645,19 @@
       "vol_spike_masters": 0,
       "new_stocks_masters": 8,
       "e_hits": 1
+    },
+    {
+      "date": "20261210",
+      "next": "20261211",
+      "cons": 15,
+      "next_avail": 15,
+      "q5": "中性",
+      "vol_spike_masters": 0,
+      "new_stocks_masters": 10,
+      "e_hits": 0
     }
   ],
-  "updated_at": "2026-12-11T08:11:02.277627",
+  "updated_at": "2026-12-12T06:46:38.482011",
   "window_days": 59,
   "thresholds": {
     "anomaly_sigma": 2.0,
