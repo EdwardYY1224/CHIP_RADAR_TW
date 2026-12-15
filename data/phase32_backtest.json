@@ -1,19 +1,19 @@
 {
   "summary": {
     "baseline": {
-      "n": 639,
-      "hits": 258,
-      "hit_rate": 0.40375586854460094,
-      "mean_change": -0.6626917057902973,
+      "n": 631,
+      "hits": 257,
+      "hit_rate": 0.40729001584786056,
+      "mean_change": -0.6763391442155307,
       "median_change": -0.48,
       "days": 59,
       "desc": "全部共識股 (對照)"
     },
     "e_anomaly_only": {
-      "n": 631,
-      "hits": 258,
-      "hit_rate": 0.40887480190174325,
-      "mean_change": -0.5636291600633914,
+      "n": 623,
+      "hits": 257,
+      "hit_rate": 0.41252006420545745,
+      "mean_change": -0.5761797752808987,
       "median_change": -0.47,
       "days": 59,
       "desc": "共識 ∩ ≥1 master 異常 (vol_spike OR new_stocks)"
@@ -28,10 +28,10 @@
       "desc": "共識 ∩ ≥1 master volume_spike"
     },
     "e_new_stocks_only": {
-      "n": 630,
-      "hits": 257,
-      "hit_rate": 0.40793650793650793,
-      "mean_change": -0.5803333333333333,
+      "n": 622,
+      "hits": 256,
+      "hit_rate": 0.4115755627009646,
+      "mean_change": -0.5931189710610931,
       "median_change": -0.47,
       "days": 59,
       "desc": "共識 ∩ ≥1 master new_stocks"
@@ -66,16 +66,6 @@
   },
   "best": [],
   "per_day": [
-    {
-      "date": "20260911",
-      "next": "20260914",
-      "cons": 15,
-      "next_avail": 15,
-      "q5": "中性",
-      "vol_spike_masters": 0,
-      "new_stocks_masters": 9,
-      "e_hits": 2
-    },
     {
       "date": "20260914",
       "next": "20260915",
@@ -655,9 +645,19 @@
       "vol_spike_masters": 0,
       "new_stocks_masters": 10,
       "e_hits": 0
+    },
+    {
+      "date": "20261211",
+      "next": "20261215",
+      "cons": 7,
+      "next_avail": 7,
+      "q5": "中性",
+      "vol_spike_masters": 0,
+      "new_stocks_masters": 4,
+      "e_hits": 1
     }
   ],
-  "updated_at": "2026-12-12T08:03:51.703316",
+  "updated_at": "2026-12-15T11:05:58.682116",
   "window_days": 59,
   "thresholds": {
     "anomaly_sigma": 2.0,

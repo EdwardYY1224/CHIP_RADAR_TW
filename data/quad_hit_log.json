@@ -1254,11 +1254,11 @@
     }
   ],
   "rolling_30d": {
-    "trigger_days": 5,
-    "n": 46,
-    "hits": 23,
-    "hit_rate": 0.5,
-    "mean_change": 0.5
+    "trigger_days": 4,
+    "n": 36,
+    "hits": 22,
+    "hit_rate": 0.6111,
+    "mean_change": 2.69
   },
   "rolling_all": {
     "trigger_days": 9,
@@ -1272,5 +1272,5 @@
     "actual_hit_rate": 0.5488,
     "delta_pp": -24.0
   },
-  "updated_at": "2026-12-12T08:04:28.092313"
+  "updated_at": "2026-12-15T11:06:33.073658"
 }
