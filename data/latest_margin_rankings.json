@@ -1,6 +1,6 @@
 {
  "trade_date": "20261215",
- "updated_at": "2026-12-16T14:47:49.925816+08:00",
+ "updated_at": "2026-12-16T15:24:39.973019+08:00",
  "margin_rankings": {
   "top_margin_buy": [
    {
@@ -4990,10 +4990,10 @@
   "method": "market_estimate_30d_avg_close",
   "caveat": "市場估算非個人帳戶 — 個人實際維持率需查券商系統 (整戶計算+真實成本)",
   "counts": {
-   "healthy": 1058,
-   "watch": 595,
-   "high_risk": 92,
-   "margin_call": 34,
+   "healthy": 1080,
+   "watch": 577,
+   "high_risk": 89,
+   "margin_call": 33,
    "insufficient_data": 473
   },
   "high_risk_stocks": [
@@ -5070,15 +5070,6 @@
     "estimated_cost": 331.3
    },
    {
-    "code": "3535",
-    "name": "晶彩科",
-    "ratio": 110.0,
-    "risk_level": "margin_call",
-    "margin_balance": 3004,
-    "today_close": 45.15,
-    "estimated_cost": 68.39
-   },
-   {
     "code": "3354",
     "name": "律勝",
     "ratio": 111.1,
@@ -5086,15 +5077,6 @@
     "margin_balance": 825,
     "today_close": 22.2,
     "estimated_cost": 33.3
-   },
-   {
-    "code": "4764",
-    "name": "雙鍵",
-    "ratio": 111.1,
-    "risk_level": "margin_call",
-    "margin_balance": 2089,
-    "today_close": 73.5,
-    "estimated_cost": 110.24
    },
    {
     "code": "6274",
@@ -5124,13 +5106,22 @@
     "estimated_cost": 54.49
    },
    {
-    "code": "6756",
-    "name": "威鋒電子",
-    "ratio": 112.8,
+    "code": "3535",
+    "name": "晶彩科",
+    "ratio": 113.3,
     "risk_level": "margin_call",
-    "margin_balance": 751,
-    "today_close": 70.0,
-    "estimated_cost": 103.4
+    "margin_balance": 3004,
+    "today_close": 45.15,
+    "estimated_cost": 66.44
+   },
+   {
+    "code": "4764",
+    "name": "雙鍵",
+    "ratio": 114.0,
+    "risk_level": "margin_call",
+    "margin_balance": 2089,
+    "today_close": 73.5,
+    "estimated_cost": 107.44
    },
    {
     "code": "6209",
@@ -5151,13 +5142,13 @@
     "estimated_cost": 38.2
    },
    {
-    "code": "6994",
-    "name": "富威電力",
-    "ratio": 114.3,
+    "code": "6756",
+    "name": "威鋒電子",
+    "ratio": 114.7,
     "risk_level": "margin_call",
-    "margin_balance": 2701,
-    "today_close": 12.8,
-    "estimated_cost": 18.66
+    "margin_balance": 751,
+    "today_close": 70.0,
+    "estimated_cost": 101.69
    },
    {
     "code": "8021",
@@ -5205,6 +5196,15 @@
     "estimated_cost": 452.32
    },
    {
+    "code": "6994",
+    "name": "富威電力",
+    "ratio": 116.8,
+    "risk_level": "margin_call",
+    "margin_balance": 2701,
+    "today_close": 12.8,
+    "estimated_cost": 18.26
+   },
+   {
     "code": "6531",
     "name": "愛普*",
     "ratio": 117.0,
@@ -5232,24 +5232,6 @@
     "estimated_cost": 113.36
    },
    {
-    "code": "2434",
-    "name": "統懋",
-    "ratio": 117.7,
-    "risk_level": "margin_call",
-    "margin_balance": 537,
-    "today_close": 29.7,
-    "estimated_cost": 42.07
-   },
-   {
-    "code": "9928",
-    "name": "中視",
-    "ratio": 117.8,
-    "risk_level": "margin_call",
-    "margin_balance": 179,
-    "today_close": 10.95,
-    "estimated_cost": 15.49
-   },
-   {
     "code": "4958",
     "name": "臻鼎-KY",
     "ratio": 118.0,
@@ -5266,6 +5248,24 @@
     "margin_balance": 3121,
     "today_close": 163.5,
     "estimated_cost": 230.72
+   },
+   {
+    "code": "8042",
+    "name": "金山電",
+    "ratio": 118.7,
+    "risk_level": "margin_call",
+    "margin_balance": 4497,
+    "today_close": 70.7,
+    "estimated_cost": 99.25
+   },
+   {
+    "code": "2368",
+    "name": "金像電",
+    "ratio": 118.8,
+    "risk_level": "margin_call",
+    "margin_balance": 7250,
+    "today_close": 623.0,
+    "estimated_cost": 873.9
    }
   ],
   "thresholds": {

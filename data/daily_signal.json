@@ -1,12 +1,12 @@
 {
   "date": "20261215",
-  "generated_at": "2026-12-16T06:47:55.681962",
+  "generated_at": "2026-12-16T07:24:47.226609",
   "generator": "signal_engine v3.29 MVP (Phase A backtest based)",
-  "headline": "偏多 信心75.6% (高信心) · 3 檔個股關注",
+  "headline": "偏多 信心72.3% (高信心) · 3 檔個股關注",
   "market_direction": {
     "direction": "偏多",
-    "confidence_pct": 75.6,
-    "net_weight": 0.256,
+    "confidence_pct": 72.3,
+    "net_weight": 0.223,
     "contributing": [
       {
         "name": "分點漲停",
@@ -25,18 +25,12 @@
         "level": "extreme-bear",
         "weight": -0.056,
         "sign": "bear"
-      },
-      {
-        "name": "結算日壓力",
-        "level": "extreme-bull",
-        "weight": 0.033,
-        "sign": "bull"
       }
     ],
     "ignored": [
       "外資現貨",
       "外資期貨",
-      "P/C Ratio"
+      "結算日壓力"
     ]
   },
   "top_focus_stocks": [
