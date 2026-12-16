@@ -4,7 +4,7 @@
       "n": 631,
       "hits": 257,
       "hit_rate": 0.40729001584786056,
-      "mean_change": -0.6763391442155307,
+      "mean_change": -0.6778922345483358,
       "median_change": -0.48,
       "days": 59,
       "desc": "全部共識股 (對照)"
@@ -13,7 +13,7 @@
       "n": 623,
       "hits": 257,
       "hit_rate": 0.41252006420545745,
-      "mean_change": -0.5761797752808987,
+      "mean_change": -0.5777528089887639,
       "median_change": -0.47,
       "days": 59,
       "desc": "共識 ∩ ≥1 master 異常 (vol_spike OR new_stocks)"
@@ -31,7 +31,7 @@
       "n": 622,
       "hits": 256,
       "hit_rate": 0.4115755627009646,
-      "mean_change": -0.5931189710610931,
+      "mean_change": -0.5946945337620577,
       "median_change": -0.47,
       "days": 59,
       "desc": "共識 ∩ ≥1 master new_stocks"
@@ -657,7 +657,7 @@
       "e_hits": 1
     }
   ],
-  "updated_at": "2026-12-15T12:30:04.530864",
+  "updated_at": "2026-12-16T06:49:07.376480",
   "window_days": 59,
   "thresholds": {
     "anomaly_sigma": 2.0,
