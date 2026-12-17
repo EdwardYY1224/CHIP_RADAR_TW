@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:27:39.034451+08:00",
+  "generated_at": "2026-12-18T04:11:32.150827+08:00",
   "trade_date": "20261217",
   "pump_suspicion": [
     {
@@ -12,10 +12,10 @@
       "sell_lot": 57,
       "buy_amt_wan": 4248,
       "daytrade_ratio": 0.77,
-      "amt_vs_median_x": 6.0,
+      "amt_vs_median_x": 6.3,
       "rule": "A_pump",
       "severity": "medium",
-      "reasoning": "當沖比 77% (> 70%) + 漲停 + 買金額 4,248 萬 (中位數 705 萬 × 6.0)"
+      "reasoning": "當沖比 77% (> 70%) + 漲停 + 買金額 4,248 萬 (中位數 679 萬 × 6.3)"
     },
     {
       "stock_code": "3037",
@@ -63,6 +63,21 @@
       "reasoning": "當沖比 76% (> 70%) + 漲停 + 買金額 59,380 萬 (中位數 1,348 萬 × 44.0)"
     },
     {
+      "stock_code": "3374",
+      "stock_name": "精材",
+      "branch_code": "9B2a",
+      "branch_name": "台新-松德",
+      "master": "Tradow",
+      "buy_lot": 83,
+      "sell_lot": 72,
+      "buy_amt_wan": 2314,
+      "daytrade_ratio": 0.87,
+      "amt_vs_median_x": 3.4,
+      "rule": "A_pump",
+      "severity": "high",
+      "reasoning": "當沖比 87% (> 70%) + 漲停 + 買金額 2,314 萬 (中位數 683 萬 × 3.4)"
+    },
+    {
       "stock_code": "3081",
       "stock_name": "聯亞",
       "branch_code": "9227",
@@ -72,10 +87,10 @@
       "sell_lot": 232,
       "buy_amt_wan": 51320,
       "daytrade_ratio": 0.71,
-      "amt_vs_median_x": 55.1,
+      "amt_vs_median_x": 46.8,
       "rule": "A_pump",
       "severity": "medium",
-      "reasoning": "當沖比 71% (> 70%) + 漲停 + 買金額 51,320 萬 (中位數 931 萬 × 55.1)"
+      "reasoning": "當沖比 71% (> 70%) + 漲停 + 買金額 51,320 萬 (中位數 1,097 萬 × 46.8)"
     },
     {
       "stock_code": "3037",
@@ -728,10 +743,10 @@
     }
   ],
   "summary": {
-    "pump_count": 13,
+    "pump_count": 14,
     "wash_count": 30,
     "distribution_count": 1,
-    "total": 44
+    "total": 45
   },
   "disclaimer": "本模組僅標嫌疑 flag, 非定罪. 結果不代表實際違法行為 (合法策略也可能觸發). 任何後續行動由用戶自負."
 }
