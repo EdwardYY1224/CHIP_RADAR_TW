@@ -1,6 +1,6 @@
 {
  "trade_date": "20261217",
- "updated_at": "2026-12-18T02:41:00.515966+08:00",
+ "updated_at": "2026-12-18T03:30:20.790617+08:00",
  "margin_rankings": {
   "top_margin_buy": [
    {
@@ -4983,9 +4983,9 @@
   "method": "market_estimate_30d_avg_close",
   "caveat": "市場估算非個人帳戶 — 個人實際維持率需查券商系統 (整戶計算+真實成本)",
   "counts": {
-   "healthy": 1060,
-   "watch": 182,
-   "high_risk": 15,
+   "healthy": 1096,
+   "watch": 154,
+   "high_risk": 7,
    "margin_call": 6,
    "insufficient_data": 989
   },
@@ -4993,191 +4993,119 @@
    {
     "code": "0053",
     "name": "元大科技市值",
-    "ratio": 23.4,
+    "ratio": 24.4,
     "risk_level": "margin_call",
     "margin_balance": 563,
     "today_close": 24.69,
-    "estimated_cost": 175.74
+    "estimated_cost": 168.44
    },
    {
     "code": "00662",
     "name": "富邦NASDAQ",
-    "ratio": 68.6,
+    "ratio": 73.2,
     "risk_level": "margin_call",
     "margin_balance": 11058,
     "today_close": 22.49,
-    "estimated_cost": 54.62
+    "estimated_cost": 51.23
    },
    {
     "code": "8932",
     "name": "智通*",
-    "ratio": 91.9,
+    "ratio": 94.6,
     "risk_level": "margin_call",
     "margin_balance": 31426,
     "today_close": 32.7,
-    "estimated_cost": 59.33
+    "estimated_cost": 57.59
    },
    {
     "code": "6715",
     "name": "嘉基",
-    "ratio": 112.3,
+    "ratio": 114.3,
     "risk_level": "margin_call",
     "margin_balance": 4886,
     "today_close": 218.5,
-    "estimated_cost": 324.17
+    "estimated_cost": 318.55
    },
    {
     "code": "8046",
     "name": "南電",
-    "ratio": 115.4,
+    "ratio": 118.1,
     "risk_level": "margin_call",
     "margin_balance": 6347,
     "today_close": 539.0,
-    "estimated_cost": 778.35
+    "estimated_cost": 760.65
    },
    {
     "code": "3040",
     "name": "遠見",
-    "ratio": 117.5,
+    "ratio": 119.4,
     "risk_level": "margin_call",
     "margin_balance": 3073,
     "today_close": 17.5,
-    "estimated_cost": 24.83
+    "estimated_cost": 24.42
    },
    {
     "code": "5464",
     "name": "霖宏",
-    "ratio": 122.1,
+    "ratio": 125.0,
     "risk_level": "high_risk",
     "margin_balance": 1812,
     "today_close": 27.25,
-    "estimated_cost": 37.2
-   },
-   {
-    "code": "5013",
-    "name": "強新",
-    "ratio": 125.0,
-    "risk_level": "high_risk",
-    "margin_balance": 1035,
-    "today_close": 39.6,
-    "estimated_cost": 52.82
+    "estimated_cost": 36.34
    },
    {
     "code": "3374",
     "name": "精材",
-    "ratio": 125.3,
+    "ratio": 127.1,
     "risk_level": "high_risk",
     "margin_balance": 14135,
     "today_close": 279.0,
-    "estimated_cost": 370.97
+    "estimated_cost": 365.93
+   },
+   {
+    "code": "5013",
+    "name": "強新",
+    "ratio": 127.1,
+    "risk_level": "high_risk",
+    "margin_balance": 1035,
+    "today_close": 39.6,
+    "estimated_cost": 51.91
    },
    {
     "code": "4741",
     "name": "泓瀚",
-    "ratio": 125.7,
+    "ratio": 127.4,
     "risk_level": "high_risk",
     "margin_balance": 1369,
     "today_close": 33.85,
-    "estimated_cost": 44.88
+    "estimated_cost": 44.27
    },
    {
     "code": "2061",
     "name": "風青",
-    "ratio": 126.2,
+    "ratio": 127.5,
     "risk_level": "high_risk",
     "margin_balance": 4789,
     "today_close": 40.7,
-    "estimated_cost": 53.76
-   },
-   {
-    "code": "4764",
-    "name": "雙鍵",
-    "ratio": 127.3,
-    "risk_level": "high_risk",
-    "margin_balance": 2055,
-    "today_close": 79.9,
-    "estimated_cost": 104.6
+    "estimated_cost": 53.2
    },
    {
     "code": "6209",
     "name": "今國光",
-    "ratio": 127.3,
+    "ratio": 129.3,
     "risk_level": "high_risk",
     "margin_balance": 11662,
     "today_close": 48.3,
-    "estimated_cost": 63.21
+    "estimated_cost": 62.27
    },
    {
     "code": "3354",
     "name": "律勝",
-    "ratio": 127.5,
+    "ratio": 129.9,
     "risk_level": "high_risk",
     "margin_balance": 895,
     "today_close": 24.85,
-    "estimated_cost": 32.47
-   },
-   {
-    "code": "3363",
-    "name": "上詮",
-    "ratio": 128.3,
-    "risk_level": "high_risk",
-    "margin_balance": 4654,
-    "today_close": 239.0,
-    "estimated_cost": 310.57
-   },
-   {
-    "code": "8021",
-    "name": "尖點",
-    "ratio": 128.8,
-    "risk_level": "high_risk",
-    "margin_balance": 6595,
-    "today_close": 231.0,
-    "estimated_cost": 298.83
-   },
-   {
-    "code": "5439",
-    "name": "高技",
-    "ratio": 128.9,
-    "risk_level": "high_risk",
-    "margin_balance": 5003,
-    "today_close": 109.5,
-    "estimated_cost": 141.57
-   },
-   {
-    "code": "3189",
-    "name": "景碩",
-    "ratio": 128.9,
-    "risk_level": "high_risk",
-    "margin_balance": 12860,
-    "today_close": 446.5,
-    "estimated_cost": 577.38
-   },
-   {
-    "code": "6693",
-    "name": "廣閎科",
-    "ratio": 129.3,
-    "risk_level": "high_risk",
-    "margin_balance": 2369,
-    "today_close": 86.2,
-    "estimated_cost": 111.13
-   },
-   {
-    "code": "5864",
-    "name": "致和證",
-    "ratio": 129.4,
-    "risk_level": "high_risk",
-    "margin_balance": 4953,
-    "today_close": 20.0,
-    "estimated_cost": 25.76
-   },
-   {
-    "code": "6274",
-    "name": "台燿",
-    "ratio": 129.5,
-    "risk_level": "high_risk",
-    "margin_balance": 11245,
-    "today_close": 627.0,
-    "estimated_cost": 807.03
+    "estimated_cost": 31.88
    }
   ],
   "thresholds": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:38:09.150079+08:00",
+  "generated_at": "2026-12-18T03:27:39.034451+08:00",
   "trade_date": "20261217",
   "pump_suspicion": [
     {
@@ -12,10 +12,10 @@
       "sell_lot": 57,
       "buy_amt_wan": 4248,
       "daytrade_ratio": 0.77,
-      "amt_vs_median_x": 6.3,
+      "amt_vs_median_x": 6.0,
       "rule": "A_pump",
       "severity": "medium",
-      "reasoning": "當沖比 77% (> 70%) + 漲停 + 買金額 4,248 萬 (中位數 679 萬 × 6.3)"
+      "reasoning": "當沖比 77% (> 70%) + 漲停 + 買金額 4,248 萬 (中位數 705 萬 × 6.0)"
     },
     {
       "stock_code": "3037",
@@ -63,21 +63,6 @@
       "reasoning": "當沖比 76% (> 70%) + 漲停 + 買金額 59,380 萬 (中位數 1,348 萬 × 44.0)"
     },
     {
-      "stock_code": "3374",
-      "stock_name": "精材",
-      "branch_code": "9B2a",
-      "branch_name": "台新-松德",
-      "master": "Tradow",
-      "buy_lot": 83,
-      "sell_lot": 72,
-      "buy_amt_wan": 2314,
-      "daytrade_ratio": 0.87,
-      "amt_vs_median_x": 3.4,
-      "rule": "A_pump",
-      "severity": "high",
-      "reasoning": "當沖比 87% (> 70%) + 漲停 + 買金額 2,314 萬 (中位數 683 萬 × 3.4)"
-    },
-    {
       "stock_code": "3081",
       "stock_name": "聯亞",
       "branch_code": "9227",
@@ -87,10 +72,10 @@
       "sell_lot": 232,
       "buy_amt_wan": 51320,
       "daytrade_ratio": 0.71,
-      "amt_vs_median_x": 46.8,
+      "amt_vs_median_x": 55.1,
       "rule": "A_pump",
       "severity": "medium",
-      "reasoning": "當沖比 71% (> 70%) + 漲停 + 買金額 51,320 萬 (中位數 1,097 萬 × 46.8)"
+      "reasoning": "當沖比 71% (> 70%) + 漲停 + 買金額 51,320 萬 (中位數 931 萬 × 55.1)"
     },
     {
       "stock_code": "3037",
@@ -727,36 +712,6 @@
   ],
   "distribution": [
     {
-      "stock_code": "8227",
-      "stock_name": "巨有科技",
-      "branch_code": "920F",
-      "branch_name": "凱基-站前",
-      "master": "張濬安(航海王)",
-      "sell_lot": 383,
-      "sell_amt_wan": 7091,
-      "avg_30d_sell_lot": 75.0,
-      "sell_vs_avg_x": 5.1,
-      "recent_5d_limit_up_count": 2,
-      "rule": "C_distribution",
-      "severity": "medium",
-      "reasoning": "當日賣 383 張 (30 天均 75 張 × 5.1) + 近 5 天漲停 2 次"
-    },
-    {
-      "stock_code": "8299",
-      "stock_name": "群聯",
-      "branch_code": "8880",
-      "branch_name": "國泰證券",
-      "master": "陳族元",
-      "sell_lot": 312,
-      "sell_amt_wan": 48709,
-      "avg_30d_sell_lot": 35.2,
-      "sell_vs_avg_x": 8.9,
-      "recent_5d_limit_up_count": 34,
-      "rule": "C_distribution",
-      "severity": "medium",
-      "reasoning": "當日賣 312 張 (30 天均 35 張 × 8.9) + 近 5 天漲停 34 次"
-    },
-    {
       "stock_code": "3661",
       "stock_name": "世芯-KY",
       "branch_code": "8450",
@@ -764,139 +719,19 @@
       "master": "陳律師",
       "sell_lot": 232,
       "sell_amt_wan": 104736,
-      "avg_30d_sell_lot": 15.1,
-      "sell_vs_avg_x": 15.3,
+      "avg_30d_sell_lot": 39.2,
+      "sell_vs_avg_x": 5.9,
       "recent_5d_limit_up_count": 71,
       "rule": "C_distribution",
-      "severity": "high",
-      "reasoning": "當日賣 232 張 (30 天均 15 張 × 15.3) + 近 5 天漲停 71 次"
-    },
-    {
-      "stock_code": "2344",
-      "stock_name": "華邦電",
-      "branch_code": "9B2D",
-      "branch_name": "台新-大昌",
-      "master": "強森",
-      "sell_lot": 280,
-      "sell_amt_wan": 2981,
-      "avg_30d_sell_lot": 41.9,
-      "sell_vs_avg_x": 6.7,
-      "recent_5d_limit_up_count": 41,
-      "rule": "C_distribution",
       "severity": "medium",
-      "reasoning": "當日賣 280 張 (30 天均 42 張 × 6.7) + 近 5 天漲停 41 次"
-    },
-    {
-      "stock_code": "6672",
-      "stock_name": "騰輝電子-KY",
-      "branch_code": "9227",
-      "branch_name": "凱基-城中",
-      "master": "蔣承翰",
-      "sell_lot": 749,
-      "sell_amt_wan": 27819,
-      "avg_30d_sell_lot": 65.5,
-      "sell_vs_avg_x": 11.4,
-      "recent_5d_limit_up_count": 12,
-      "rule": "C_distribution",
-      "severity": "high",
-      "reasoning": "當日賣 749 張 (30 天均 66 張 × 11.4) + 近 5 天漲停 12 次"
-    },
-    {
-      "stock_code": "2471",
-      "stock_name": "資通",
-      "branch_code": "9227",
-      "branch_name": "凱基-城中",
-      "master": "蔣承翰",
-      "sell_lot": 698,
-      "sell_amt_wan": 7232,
-      "avg_30d_sell_lot": 45.5,
-      "sell_vs_avg_x": 15.3,
-      "recent_5d_limit_up_count": 43,
-      "rule": "C_distribution",
-      "severity": "high",
-      "reasoning": "當日賣 698 張 (30 天均 46 張 × 15.3) + 近 5 天漲停 43 次"
-    },
-    {
-      "stock_code": "4919",
-      "stock_name": "新唐",
-      "branch_code": "9227",
-      "branch_name": "凱基-城中",
-      "master": "蔣承翰",
-      "sell_lot": 451,
-      "sell_amt_wan": 4744,
-      "avg_30d_sell_lot": 43.0,
-      "sell_vs_avg_x": 10.5,
-      "recent_5d_limit_up_count": 12,
-      "rule": "C_distribution",
-      "severity": "high",
-      "reasoning": "當日賣 451 張 (30 天均 43 張 × 10.5) + 近 5 天漲停 12 次"
-    },
-    {
-      "stock_code": "2471",
-      "stock_name": "資通",
-      "branch_code": "779c",
-      "branch_name": "國票-敦北法人",
-      "master": "優式資本",
-      "sell_lot": 1057,
-      "sell_amt_wan": 10984,
-      "avg_30d_sell_lot": 109.0,
-      "sell_vs_avg_x": 9.7,
-      "recent_5d_limit_up_count": 43,
-      "rule": "C_distribution",
-      "severity": "medium",
-      "reasoning": "當日賣 1,057 張 (30 天均 109 張 × 9.7) + 近 5 天漲停 43 次"
-    },
-    {
-      "stock_code": "3264",
-      "stock_name": "欣銓",
-      "branch_code": "779c",
-      "branch_name": "國票-敦北法人",
-      "master": "優式資本",
-      "sell_lot": 405,
-      "sell_amt_wan": 6170,
-      "avg_30d_sell_lot": 29.5,
-      "sell_vs_avg_x": 13.7,
-      "recent_5d_limit_up_count": 5,
-      "rule": "C_distribution",
-      "severity": "high",
-      "reasoning": "當日賣 405 張 (30 天均 30 張 × 13.7) + 近 5 天漲停 5 次"
-    },
-    {
-      "stock_code": "2344",
-      "stock_name": "華邦電",
-      "branch_code": "9307",
-      "branch_name": "華南永昌-大安",
-      "master": "謝明彧大哥(華南永昌)",
-      "sell_lot": 384,
-      "sell_amt_wan": 4276,
-      "avg_30d_sell_lot": 62.0,
-      "sell_vs_avg_x": 6.2,
-      "recent_5d_limit_up_count": 41,
-      "rule": "C_distribution",
-      "severity": "medium",
-      "reasoning": "當日賣 384 張 (30 天均 62 張 × 6.2) + 近 5 天漲停 41 次"
-    },
-    {
-      "stock_code": "7717",
-      "stock_name": "萊德光電-KY",
-      "branch_code": "913Y",
-      "branch_name": "群益金鼎-館前",
-      "master": "江士勳",
-      "sell_lot": 114,
-      "sell_amt_wan": 9275,
-      "avg_30d_sell_lot": 10.0,
-      "sell_vs_avg_x": 11.4,
-      "recent_5d_limit_up_count": 22,
-      "rule": "C_distribution",
-      "severity": "high",
-      "reasoning": "當日賣 114 張 (30 天均 10 張 × 11.4) + 近 5 天漲停 22 次"
+      "reasoning": "當日賣 232 張 (30 天均 39 張 × 5.9) + 近 5 天漲停 71 次"
     }
   ],
   "summary": {
-    "pump_count": 14,
+    "pump_count": 13,
     "wash_count": 30,
-    "distribution_count": 11,
-    "total": 55
+    "distribution_count": 1,
+    "total": 44
   },
   "disclaimer": "本模組僅標嫌疑 flag, 非定罪. 結果不代表實際違法行為 (合法策略也可能觸發). 任何後續行動由用戶自負."
 }
