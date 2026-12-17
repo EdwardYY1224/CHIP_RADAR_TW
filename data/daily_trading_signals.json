@@ -1,78 +1,334 @@
 {
-  "date": "20261216",
-  "generated_at": "2026-12-17T07:00:41.544195+08:00",
+  "date": "20261217",
+  "generated_at": "2026-12-18T02:42:02.514353+08:00",
   "anomalies": [
     {
-      "master": "劉子豪",
+      "master": "陳律師",
+      "type": "volume_spike",
+      "today_buy_amt_wan": 743632,
+      "avg_buy_amt_wan": 343517,
+      "z_score": 3.21,
+      "description": "陳律師 今日買進 743,632 萬 (平均 343,517 萬, 偏離 3.2σ)"
+    },
+    {
+      "master": "蔣承翰",
+      "type": "volume_spike",
+      "today_buy_amt_wan": 713833,
+      "avg_buy_amt_wan": 366817,
+      "z_score": 2.15,
+      "description": "蔣承翰 今日買進 713,833 萬 (平均 366,817 萬, 偏離 2.2σ)"
+    },
+    {
+      "master": "Krenz(再多一位數本人)",
       "type": "new_stocks",
       "count": 4,
       "top_new": [
         {
-          "code": "6215",
-          "buy_amt_wan": 299
+          "code": "6183",
+          "buy_amt_wan": 562
         },
         {
-          "code": "6221",
-          "buy_amt_wan": 271
+          "code": "00675L",
+          "buy_amt_wan": 159
         },
         {
-          "code": "00940",
-          "buy_amt_wan": 54
+          "code": "2617",
+          "buy_amt_wan": 65
         },
         {
-          "code": "4108",
-          "buy_amt_wan": 15
+          "code": "2365",
+          "buy_amt_wan": 51
         }
       ],
-      "description": "劉子豪 今日買進 4 檔新標的 (過去從沒買過)"
+      "description": "Krenz(再多一位數本人) 今日買進 4 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "Tradow",
+      "type": "new_stocks",
+      "count": 4,
+      "top_new": [
+        {
+          "code": "9921",
+          "buy_amt_wan": 1121
+        },
+        {
+          "code": "1795",
+          "buy_amt_wan": 574
+        },
+        {
+          "code": "2374",
+          "buy_amt_wan": 188
+        },
+        {
+          "code": "6282",
+          "buy_amt_wan": 67
+        }
+      ],
+      "description": "Tradow 今日買進 4 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "丁凌全",
+      "type": "new_stocks",
+      "count": 3,
+      "top_new": [
+        {
+          "code": "2471",
+          "buy_amt_wan": 1510
+        },
+        {
+          "code": "3040",
+          "buy_amt_wan": 46
+        },
+        {
+          "code": "00968B",
+          "buy_amt_wan": 32
+        }
+      ],
+      "description": "丁凌全 今日買進 3 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "何莎",
+      "type": "new_stocks",
+      "count": 3,
+      "top_new": [
+        {
+          "code": "6425",
+          "buy_amt_wan": 53
+        },
+        {
+          "code": "6461",
+          "buy_amt_wan": 31
+        },
+        {
+          "code": "2538",
+          "buy_amt_wan": 13
+        }
+      ],
+      "description": "何莎 今日買進 3 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "劉子豪",
+      "type": "new_stocks",
+      "count": 7,
+      "top_new": [
+        {
+          "code": "2015",
+          "buy_amt_wan": 538
+        },
+        {
+          "code": "6416",
+          "buy_amt_wan": 165
+        },
+        {
+          "code": "8070",
+          "buy_amt_wan": 87
+        },
+        {
+          "code": "5306",
+          "buy_amt_wan": 84
+        },
+        {
+          "code": "4749",
+          "buy_amt_wan": 59
+        }
+      ],
+      "description": "劉子豪 今日買進 7 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "呂金發",
+      "type": "new_stocks",
+      "count": 5,
+      "top_new": [
+        {
+          "code": "8016",
+          "buy_amt_wan": 75
+        },
+        {
+          "code": "00670L",
+          "buy_amt_wan": 61
+        },
+        {
+          "code": "3332",
+          "buy_amt_wan": 39
+        },
+        {
+          "code": "6142",
+          "buy_amt_wan": 29
+        },
+        {
+          "code": "5011",
+          "buy_amt_wan": 23
+        }
+      ],
+      "description": "呂金發 今日買進 5 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "嘉義幫",
+      "type": "new_stocks",
+      "count": 6,
+      "top_new": [
+        {
+          "code": "00419A",
+          "buy_amt_wan": 517
+        },
+        {
+          "code": "6590",
+          "buy_amt_wan": 222
+        },
+        {
+          "code": "2328",
+          "buy_amt_wan": 206
+        },
+        {
+          "code": "4540",
+          "buy_amt_wan": 161
+        },
+        {
+          "code": "5864",
+          "buy_amt_wan": 68
+        }
+      ],
+      "description": "嘉義幫 今日買進 6 檔新標的 (過去從沒買過)"
     },
     {
       "master": "大牌分析師",
       "type": "new_stocks",
-      "count": 4,
+      "count": 5,
       "top_new": [
         {
-          "code": "00646",
-          "buy_amt_wan": 752
+          "code": "2374",
+          "buy_amt_wan": 678
         },
         {
-          "code": "4105",
-          "buy_amt_wan": 541
+          "code": "6590",
+          "buy_amt_wan": 258
         },
         {
-          "code": "4577",
-          "buy_amt_wan": 292
+          "code": "6620",
+          "buy_amt_wan": 170
         },
         {
-          "code": "3691",
-          "buy_amt_wan": 266
+          "code": "4533",
+          "buy_amt_wan": 153
+        },
+        {
+          "code": "3285",
+          "buy_amt_wan": 118
         }
       ],
-      "description": "大牌分析師 今日買進 4 檔新標的 (過去從沒買過)"
+      "description": "大牌分析師 今日買進 5 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "宋福祥",
+      "type": "new_stocks",
+      "count": 6,
+      "top_new": [
+        {
+          "code": "2316",
+          "buy_amt_wan": 200
+        },
+        {
+          "code": "6150",
+          "buy_amt_wan": 168
+        },
+        {
+          "code": "1536",
+          "buy_amt_wan": 84
+        },
+        {
+          "code": "3583",
+          "buy_amt_wan": 77
+        },
+        {
+          "code": "4155",
+          "buy_amt_wan": 69
+        }
+      ],
+      "description": "宋福祥 今日買進 6 檔新標的 (過去從沒買過)"
     },
     {
       "master": "巨人傑",
       "type": "new_stocks",
-      "count": 4,
+      "count": 6,
       "top_new": [
         {
-          "code": "6241",
+          "code": "6423",
+          "buy_amt_wan": 201
+        },
+        {
+          "code": "4510",
+          "buy_amt_wan": 135
+        },
+        {
+          "code": "6693",
           "buy_amt_wan": 95
         },
         {
-          "code": "00941",
-          "buy_amt_wan": 73
+          "code": "4105",
+          "buy_amt_wan": 80
         },
         {
-          "code": "00639",
-          "buy_amt_wan": 39
-        },
-        {
-          "code": "8089",
-          "buy_amt_wan": 34
+          "code": "00419A",
+          "buy_amt_wan": 41
         }
       ],
-      "description": "巨人傑 今日買進 4 檔新標的 (過去從沒買過)"
+      "description": "巨人傑 今日買進 6 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "布哥/n_nchang",
+      "type": "new_stocks",
+      "count": 6,
+      "top_new": [
+        {
+          "code": "4743",
+          "buy_amt_wan": 209
+        },
+        {
+          "code": "2845",
+          "buy_amt_wan": 121
+        },
+        {
+          "code": "1102",
+          "buy_amt_wan": 89
+        },
+        {
+          "code": "00752",
+          "buy_amt_wan": 53
+        },
+        {
+          "code": "3516",
+          "buy_amt_wan": 43
+        }
+      ],
+      "description": "布哥/n_nchang 今日買進 6 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "張濬安(航海王)",
+      "type": "new_stocks",
+      "count": 6,
+      "top_new": [
+        {
+          "code": "3088",
+          "buy_amt_wan": 542
+        },
+        {
+          "code": "6412",
+          "buy_amt_wan": 294
+        },
+        {
+          "code": "2851",
+          "buy_amt_wan": 171
+        },
+        {
+          "code": "4585",
+          "buy_amt_wan": 116
+        },
+        {
+          "code": "2939",
+          "buy_amt_wan": 64
+        }
+      ],
+      "description": "張濬安(航海王) 今日買進 6 檔新標的 (過去從沒買過)"
     },
     {
       "master": "強森",
@@ -80,16 +336,16 @@
       "count": 3,
       "top_new": [
         {
-          "code": "6416",
-          "buy_amt_wan": 494
+          "code": "6423",
+          "buy_amt_wan": 201
         },
         {
-          "code": "6241",
-          "buy_amt_wan": 95
+          "code": "6874",
+          "buy_amt_wan": 79
         },
         {
-          "code": "00907",
-          "buy_amt_wan": 38
+          "code": "00419A",
+          "buy_amt_wan": 41
         }
       ],
       "description": "強森 今日買進 3 檔新標的 (過去從沒買過)"
@@ -97,150 +353,158 @@
     {
       "master": "志誠資本",
       "type": "new_stocks",
-      "count": 3,
+      "count": 7,
       "top_new": [
         {
-          "code": "4562",
-          "buy_amt_wan": 82
+          "code": "8058",
+          "buy_amt_wan": 281
         },
         {
-          "code": "3583",
-          "buy_amt_wan": 72
+          "code": "00795B",
+          "buy_amt_wan": 214
         },
         {
-          "code": "8040",
-          "buy_amt_wan": 71
+          "code": "3594",
+          "buy_amt_wan": 157
+        },
+        {
+          "code": "3680",
+          "buy_amt_wan": 75
+        },
+        {
+          "code": "2365",
+          "buy_amt_wan": 74
         }
       ],
-      "description": "志誠資本 今日買進 3 檔新標的 (過去從沒買過)"
+      "description": "志誠資本 今日買進 7 檔新標的 (過去從沒買過)"
     },
     {
       "master": "東億資本",
       "type": "new_stocks",
-      "count": 4,
+      "count": 3,
       "top_new": [
         {
-          "code": "1795",
-          "buy_amt_wan": 726
+          "code": "3704",
+          "buy_amt_wan": 214
         },
         {
-          "code": "6465",
-          "buy_amt_wan": 160
+          "code": "4763",
+          "buy_amt_wan": 80
         },
         {
-          "code": "2495",
-          "buy_amt_wan": 71
-        },
-        {
-          "code": "00988B",
-          "buy_amt_wan": 58
+          "code": "2939",
+          "buy_amt_wan": 55
         }
       ],
-      "description": "東億資本 今日買進 4 檔新標的 (過去從沒買過)"
+      "description": "東億資本 今日買進 3 檔新標的 (過去從沒買過)"
     },
     {
       "master": "林滄海",
       "type": "new_stocks",
-      "count": 3,
+      "count": 6,
       "top_new": [
         {
-          "code": "00652",
-          "buy_amt_wan": 189
+          "code": "6166",
+          "buy_amt_wan": 2082
         },
         {
-          "code": "8071",
-          "buy_amt_wan": 153
+          "code": "8088",
+          "buy_amt_wan": 1497
         },
         {
-          "code": "6142",
-          "buy_amt_wan": 46
+          "code": "6150",
+          "buy_amt_wan": 1319
+        },
+        {
+          "code": "00852L",
+          "buy_amt_wan": 457
+        },
+        {
+          "code": "1734",
+          "buy_amt_wan": 121
         }
       ],
-      "description": "林滄海 今日買進 3 檔新標的 (過去從沒買過)"
-    },
-    {
-      "master": "林適中",
-      "type": "new_stocks",
-      "count": 5,
-      "top_new": [
-        {
-          "code": "3149",
-          "buy_amt_wan": 469
-        },
-        {
-          "code": "4772",
-          "buy_amt_wan": 92
-        },
-        {
-          "code": "2030",
-          "buy_amt_wan": 80
-        },
-        {
-          "code": "2630",
-          "buy_amt_wan": 34
-        },
-        {
-          "code": "2897",
-          "buy_amt_wan": 24
-        }
-      ],
-      "description": "林適中 今日買進 5 檔新標的 (過去從沒買過)"
+      "description": "林滄海 今日買進 6 檔新標的 (過去從沒買過)"
     },
     {
       "master": "民哥",
       "type": "new_stocks",
-      "count": 5,
+      "count": 8,
       "top_new": [
         {
-          "code": "02001L",
-          "buy_amt_wan": 134
+          "code": "3702",
+          "buy_amt_wan": 858
         },
         {
-          "code": "4541",
-          "buy_amt_wan": 72
+          "code": "6613",
+          "buy_amt_wan": 110
         },
         {
-          "code": "6753",
-          "buy_amt_wan": 61
+          "code": "2915",
+          "buy_amt_wan": 100
         },
         {
-          "code": "6477",
-          "buy_amt_wan": 43
+          "code": "6143",
+          "buy_amt_wan": 63
         },
         {
-          "code": "2630",
-          "buy_amt_wan": 15
+          "code": "6183",
+          "buy_amt_wan": 57
         }
       ],
-      "description": "民哥 今日買進 5 檔新標的 (過去從沒買過)"
+      "description": "民哥 今日買進 8 檔新標的 (過去從沒買過)"
     },
     {
       "master": "江士勳",
       "type": "new_stocks",
-      "count": 5,
+      "count": 8,
       "top_new": [
         {
-          "code": "00670L",
-          "buy_amt_wan": 599
+          "code": "6614",
+          "buy_amt_wan": 1047
         },
         {
-          "code": "3047",
-          "buy_amt_wan": 195
+          "code": "1519",
+          "buy_amt_wan": 876
         },
         {
-          "code": "3702",
-          "buy_amt_wan": 175
+          "code": "6811",
+          "buy_amt_wan": 483
         },
         {
-          "code": "00987B",
-          "buy_amt_wan": 155
+          "code": "00859B",
+          "buy_amt_wan": 244
         },
         {
-          "code": "1584",
-          "buy_amt_wan": 52
+          "code": "1319",
+          "buy_amt_wan": 230
         }
       ],
-      "description": "江士勳 今日買進 5 檔新標的 (過去從沒買過)"
+      "description": "江士勳 今日買進 8 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "蔣承翰",
+      "type": "new_stocks",
+      "count": 4,
+      "top_new": [
+        {
+          "code": "7767",
+          "buy_amt_wan": 750
+        },
+        {
+          "code": "4585",
+          "buy_amt_wan": 719
+        },
+        {
+          "code": "6477",
+          "buy_amt_wan": 66
+        },
+        {
+          "code": "6743",
+          "buy_amt_wan": 50
+        }
+      ],
+      "description": "蔣承翰 今日買進 4 檔新標的 (過去從沒買過)"
     },
     {
       "master": "謝孟恭(股癌)",
@@ -248,16 +512,16 @@
       "count": 3,
       "top_new": [
         {
-          "code": "8033",
-          "buy_amt_wan": 1004
+          "code": "6416",
+          "buy_amt_wan": 2937
         },
         {
-          "code": "2465",
-          "buy_amt_wan": 953
+          "code": "7710",
+          "buy_amt_wan": 605
         },
         {
-          "code": "3033",
-          "buy_amt_wan": 192
+          "code": "6205",
+          "buy_amt_wan": 442
         }
       ],
       "description": "謝孟恭(股癌) 今日買進 3 檔新標的 (過去從沒買過)"
@@ -265,74 +529,130 @@
     {
       "master": "謝明彧大哥(華南永昌)",
       "type": "new_stocks",
+      "count": 9,
+      "top_new": [
+        {
+          "code": "3088",
+          "buy_amt_wan": 215
+        },
+        {
+          "code": "6418",
+          "buy_amt_wan": 108
+        },
+        {
+          "code": "6127",
+          "buy_amt_wan": 43
+        },
+        {
+          "code": "2534",
+          "buy_amt_wan": 40
+        },
+        {
+          "code": "9925",
+          "buy_amt_wan": 39
+        }
+      ],
+      "description": "謝明彧大哥(華南永昌) 今日買進 9 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "迷你哥/松山哥",
+      "type": "new_stocks",
       "count": 4,
       "top_new": [
         {
-          "code": "6277",
-          "buy_amt_wan": 303
+          "code": "2211",
+          "buy_amt_wan": 9378
         },
         {
-          "code": "6590",
-          "buy_amt_wan": 236
+          "code": "2851",
+          "buy_amt_wan": 225
         },
         {
-          "code": "3444",
-          "buy_amt_wan": 57
+          "code": "4142",
+          "buy_amt_wan": 22
         },
         {
-          "code": "5009",
-          "buy_amt_wan": 31
+          "code": "1449",
+          "buy_amt_wan": 11
         }
       ],
-      "description": "謝明彧大哥(華南永昌) 今日買進 4 檔新標的 (過去從沒買過)"
+      "description": "迷你哥/松山哥 今日買進 4 檔新標的 (過去從沒買過)"
     },
     {
       "master": "陳光裕",
       "type": "new_stocks",
-      "count": 3,
+      "count": 7,
       "top_new": [
         {
-          "code": "2480",
-          "buy_amt_wan": 132
+          "code": "7765",
+          "buy_amt_wan": 2336
         },
         {
-          "code": "00692",
-          "buy_amt_wan": 105
+          "code": "2221",
+          "buy_amt_wan": 138
         },
         {
-          "code": "00955",
-          "buy_amt_wan": 31
+          "code": "1210",
+          "buy_amt_wan": 104
+        },
+        {
+          "code": "2474",
+          "buy_amt_wan": 102
+        },
+        {
+          "code": "2458",
+          "buy_amt_wan": 54
         }
       ],
-      "description": "陳光裕 今日買進 3 檔新標的 (過去從沒買過)"
+      "description": "陳光裕 今日買進 7 檔新標的 (過去從沒買過)"
     },
     {
       "master": "陳律師",
       "type": "new_stocks",
-      "count": 5,
+      "count": 6,
       "top_new": [
         {
-          "code": "6215",
-          "buy_amt_wan": 3283
+          "code": "3564",
+          "buy_amt_wan": 434
         },
         {
-          "code": "5011",
-          "buy_amt_wan": 152
+          "code": "00646",
+          "buy_amt_wan": 205
         },
         {
-          "code": "6418",
-          "buy_amt_wan": 97
+          "code": "6241",
+          "buy_amt_wan": 185
         },
         {
-          "code": "4743",
-          "buy_amt_wan": 96
+          "code": "6757",
+          "buy_amt_wan": 162
         },
         {
-          "code": "8374",
-          "buy_amt_wan": 49
+          "code": "3066",
+          "buy_amt_wan": 147
         }
       ],
-      "description": "陳律師 今日買進 5 檔新標的 (過去從沒買過)"
+      "description": "陳律師 今日買進 6 檔新標的 (過去從沒買過)"
+    },
+    {
+      "master": "陳族元",
+      "type": "new_stocks",
+      "count": 3,
+      "top_new": [
+        {
+          "code": "2015",
+          "buy_amt_wan": 562
+        },
+        {
+          "code": "00983A",
+          "buy_amt_wan": 187
+        },
+        {
+          "code": "009814",
+          "buy_amt_wan": 53
+        }
+      ],
+      "description": "陳族元 今日買進 3 檔新標的 (過去從沒買過)"
     }
   ],
   "consensus": [
@@ -348,7 +668,7 @@
         "迷你哥/松山哥",
         "陳族元"
       ],
-      "stock_code": "2330",
+      "stock_code": "2313",
       "buyers": [
         "巨人傑",
         "張濬安(航海王)",
@@ -360,8 +680,8 @@
         "陳族元"
       ],
       "buyer_count": 8,
-      "total_buy_amt_wan": 350057,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 2330 (合計 350,057 萬)"
+      "total_buy_amt_wan": 201401,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 2313 (合計 201,401 萬)"
     },
     {
       "faction_id": 1,
@@ -375,7 +695,7 @@
         "迷你哥/松山哥",
         "陳族元"
       ],
-      "stock_code": "0050",
+      "stock_code": "2454",
       "buyers": [
         "巨人傑",
         "張濬安(航海王)",
@@ -387,8 +707,8 @@
         "陳族元"
       ],
       "buyer_count": 8,
-      "total_buy_amt_wan": 142547,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 0050 (合計 142,547 萬)"
+      "total_buy_amt_wan": 97981,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 2454 (合計 97,981 萬)"
     },
     {
       "faction_id": 1,
@@ -402,7 +722,7 @@
         "迷你哥/松山哥",
         "陳族元"
       ],
-      "stock_code": "2368",
+      "stock_code": "2891",
       "buyers": [
         "巨人傑",
         "張濬安(航海王)",
@@ -414,8 +734,8 @@
         "陳族元"
       ],
       "buyer_count": 8,
-      "total_buy_amt_wan": 127836,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 2368 (合計 127,836 萬)"
+      "total_buy_amt_wan": 70832,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 2891 (合計 70,832 萬)"
     },
     {
       "faction_id": 1,
@@ -429,7 +749,7 @@
         "迷你哥/松山哥",
         "陳族元"
       ],
-      "stock_code": "3711",
+      "stock_code": "00632R",
       "buyers": [
         "巨人傑",
         "張濬安(航海王)",
@@ -441,8 +761,8 @@
         "陳族元"
       ],
       "buyer_count": 8,
-      "total_buy_amt_wan": 76513,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 3711 (合計 76,513 萬)"
+      "total_buy_amt_wan": 48732,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00632R (合計 48,732 萬)"
     },
     {
       "faction_id": 1,
@@ -456,7 +776,7 @@
         "迷你哥/松山哥",
         "陳族元"
       ],
-      "stock_code": "00631L",
+      "stock_code": "7717",
       "buyers": [
         "巨人傑",
         "張濬安(航海王)",
@@ -468,170 +788,8 @@
         "陳族元"
       ],
       "buyer_count": 8,
-      "total_buy_amt_wan": 73435,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00631L (合計 73,435 萬)"
-    },
-    {
-      "faction_id": 1,
-      "faction_members": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "stock_code": "00981A",
-      "buyers": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "buyer_count": 8,
-      "total_buy_amt_wan": 55148,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00981A (合計 55,148 萬)"
-    },
-    {
-      "faction_id": 1,
-      "faction_members": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "stock_code": "009816",
-      "buyers": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "buyer_count": 8,
-      "total_buy_amt_wan": 46112,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 009816 (合計 46,112 萬)"
-    },
-    {
-      "faction_id": 1,
-      "faction_members": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "stock_code": "00406A",
-      "buyers": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "buyer_count": 8,
-      "total_buy_amt_wan": 20864,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00406A (合計 20,864 萬)"
-    },
-    {
-      "faction_id": 1,
-      "faction_members": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "stock_code": "00919",
-      "buyers": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "buyer_count": 8,
-      "total_buy_amt_wan": 15498,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00919 (合計 15,498 萬)"
-    },
-    {
-      "faction_id": 1,
-      "faction_members": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "stock_code": "3081",
-      "buyers": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "buyer_count": 8,
-      "total_buy_amt_wan": 12244,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 3081 (合計 12,244 萬)"
-    },
-    {
-      "faction_id": 1,
-      "faction_members": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "stock_code": "0056",
-      "buyers": [
-        "巨人傑",
-        "張濬安(航海王)",
-        "強森",
-        "林滄海",
-        "民哥",
-        "蔣承翰",
-        "迷你哥/松山哥",
-        "陳族元"
-      ],
-      "buyer_count": 8,
-      "total_buy_amt_wan": 10896,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 0056 (合計 10,896 萬)"
+      "total_buy_amt_wan": 20158,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 7717 (合計 20,158 萬)"
     },
     {
       "faction_id": 1,
@@ -657,8 +815,8 @@
         "陳族元"
       ],
       "buyer_count": 8,
-      "total_buy_amt_wan": 7818,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00918 (合計 7,818 萬)"
+      "total_buy_amt_wan": 12723,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00918 (合計 12,723 萬)"
     },
     {
       "faction_id": 1,
@@ -672,19 +830,46 @@
         "迷你哥/松山哥",
         "陳族元"
       ],
-      "stock_code": "2383",
+      "stock_code": "009828",
       "buyers": [
         "巨人傑",
         "張濬安(航海王)",
         "強森",
         "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "buyer_count": 8,
+      "total_buy_amt_wan": 1898,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 009828 (合計 1,898 萬)"
+    },
+    {
+      "faction_id": 1,
+      "faction_members": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "stock_code": "2330",
+      "buyers": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "民哥",
         "蔣承翰",
         "迷你哥/松山哥",
         "陳族元"
       ],
       "buyer_count": 7,
-      "total_buy_amt_wan": 444690,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/蔣承翰/迷你哥/松山哥/陳族元 同買 2383 (合計 444,690 萬)"
+      "total_buy_amt_wan": 343228,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 2330 (合計 343,228 萬)"
     },
     {
       "faction_id": 1,
@@ -700,17 +885,69 @@
       ],
       "stock_code": "3105",
       "buyers": [
-        "巨人傑",
         "張濬安(航海王)",
         "強森",
         "林滄海",
+        "民哥",
         "蔣承翰",
         "迷你哥/松山哥",
         "陳族元"
       ],
       "buyer_count": 7,
-      "total_buy_amt_wan": 183227,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/蔣承翰/迷你哥/松山哥/陳族元 同買 3105 (合計 183,227 萬)"
+      "total_buy_amt_wan": 325223,
+      "description": "派系1 共識: 張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 3105 (合計 325,223 萬)"
+    },
+    {
+      "faction_id": 1,
+      "faction_members": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "stock_code": "5274",
+      "buyers": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "buyer_count": 7,
+      "total_buy_amt_wan": 173977,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/林滄海/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 5274 (合計 173,977 萬)"
+    },
+    {
+      "faction_id": 1,
+      "faction_members": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "stock_code": "6213",
+      "buyers": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "陳族元"
+      ],
+      "buyer_count": 7,
+      "total_buy_amt_wan": 144326,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 6213 (合計 144,326 萬)"
     },
     {
       "faction_id": 1,
@@ -730,121 +967,199 @@
         "張濬安(航海王)",
         "強森",
         "林滄海",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "buyer_count": 7,
+      "total_buy_amt_wan": 84495,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/蔣承翰/迷你哥/松山哥/陳族元 同買 2492 (合計 84,495 萬)"
+    },
+    {
+      "faction_id": 1,
+      "faction_members": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "stock_code": "00981A",
+      "buyers": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "buyer_count": 7,
+      "total_buy_amt_wan": 82069,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/民哥/蔣承翰/迷你哥/松山哥/陳族元 同買 00981A (合計 82,069 萬)"
+    },
+    {
+      "faction_id": 1,
+      "faction_members": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "stock_code": "8299",
+      "buyers": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥"
+      ],
+      "buyer_count": 7,
+      "total_buy_amt_wan": 35691,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/迷你哥/松山哥 同買 8299 (合計 35,691 萬)"
+    },
+    {
+      "faction_id": 1,
+      "faction_members": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
+        "民哥",
+        "蔣承翰",
+        "迷你哥/松山哥",
+        "陳族元"
+      ],
+      "stock_code": "3231",
+      "buyers": [
+        "巨人傑",
+        "張濬安(航海王)",
+        "強森",
+        "林滄海",
         "民哥",
         "迷你哥/松山哥",
         "陳族元"
       ],
       "buyer_count": 7,
-      "total_buy_amt_wan": 22958,
-      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/迷你哥/松山哥/陳族元 同買 2492 (合計 22,958 萬)"
+      "total_buy_amt_wan": 24819,
+      "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/迷你哥/松山哥/陳族元 同買 3231 (合計 24,819 萬)"
     }
   ],
   "accumulations": [
     {
       "master": "陳族元",
       "stock_code": "009816",
-      "consecutive_days": 92,
-      "total_buy_amt_wan": 683451,
-      "description": "陳族元 連續 92 天加碼 009816 (累計 683,451 萬)"
+      "consecutive_days": 93,
+      "total_buy_amt_wan": 684825,
+      "description": "陳族元 連續 93 天加碼 009816 (累計 684,825 萬)"
     },
     {
       "master": "陳族元",
       "stock_code": "00878",
-      "consecutive_days": 92,
-      "total_buy_amt_wan": 546376,
-      "description": "陳族元 連續 92 天加碼 00878 (累計 546,376 萬)"
+      "consecutive_days": 93,
+      "total_buy_amt_wan": 548103,
+      "description": "陳族元 連續 93 天加碼 00878 (累計 548,103 萬)"
     },
     {
       "master": "陳族元",
       "stock_code": "00919",
-      "consecutive_days": 92,
-      "total_buy_amt_wan": 320884,
-      "description": "陳族元 連續 92 天加碼 00919 (累計 320,884 萬)"
+      "consecutive_days": 93,
+      "total_buy_amt_wan": 322779,
+      "description": "陳族元 連續 93 天加碼 00919 (累計 322,779 萬)"
     },
     {
       "master": "強森",
       "stock_code": "00406A",
-      "consecutive_days": 82,
-      "total_buy_amt_wan": 258914,
-      "description": "強森 連續 82 天加碼 00406A (累計 258,914 萬)"
+      "consecutive_days": 83,
+      "total_buy_amt_wan": 259106,
+      "description": "強森 連續 83 天加碼 00406A (累計 259,106 萬)"
     },
     {
       "master": "陳族元",
       "stock_code": "0056",
-      "consecutive_days": 76,
-      "total_buy_amt_wan": 448234,
-      "description": "陳族元 連續 76 天加碼 0056 (累計 448,234 萬)"
+      "consecutive_days": 77,
+      "total_buy_amt_wan": 450449,
+      "description": "陳族元 連續 77 天加碼 0056 (累計 450,449 萬)"
     },
     {
       "master": "張濬安(航海王)",
       "stock_code": "2454",
-      "consecutive_days": 73,
-      "total_buy_amt_wan": 4271461,
-      "description": "張濬安(航海王) 連續 73 天加碼 2454 (累計 4,271,461 萬)"
+      "consecutive_days": 74,
+      "total_buy_amt_wan": 4280533,
+      "description": "張濬安(航海王) 連續 74 天加碼 2454 (累計 4,280,533 萬)"
     },
     {
       "master": "謝明彧大哥(華南永昌)",
       "stock_code": "00406A",
-      "consecutive_days": 72,
-      "total_buy_amt_wan": 47403,
-      "description": "謝明彧大哥(華南永昌) 連續 72 天加碼 00406A (累計 47,403 萬)"
+      "consecutive_days": 73,
+      "total_buy_amt_wan": 47420,
+      "description": "謝明彧大哥(華南永昌) 連續 73 天加碼 00406A (累計 47,420 萬)"
     },
     {
       "master": "強森",
       "stock_code": "009816",
-      "consecutive_days": 71,
-      "total_buy_amt_wan": 110224,
-      "description": "強森 連續 71 天加碼 009816 (累計 110,224 萬)"
+      "consecutive_days": 72,
+      "total_buy_amt_wan": 110410,
+      "description": "強森 連續 72 天加碼 009816 (累計 110,410 萬)"
     },
     {
       "master": "陳族元",
       "stock_code": "2330",
-      "consecutive_days": 69,
-      "total_buy_amt_wan": 6755123,
-      "description": "陳族元 連續 69 天加碼 2330 (累計 6,755,123 萬)"
+      "consecutive_days": 70,
+      "total_buy_amt_wan": 6837273,
+      "description": "陳族元 連續 70 天加碼 2330 (累計 6,837,273 萬)"
     },
     {
       "master": "張濬安(航海王)",
       "stock_code": "009816",
-      "consecutive_days": 64,
-      "total_buy_amt_wan": 737880,
-      "description": "張濬安(航海王) 連續 64 天加碼 009816 (累計 737,880 萬)"
+      "consecutive_days": 65,
+      "total_buy_amt_wan": 757459,
+      "description": "張濬安(航海王) 連續 65 天加碼 009816 (累計 757,459 萬)"
     },
     {
       "master": "陳族元",
       "stock_code": "2454",
-      "consecutive_days": 52,
-      "total_buy_amt_wan": 3966564,
-      "description": "陳族元 連續 52 天加碼 2454 (累計 3,966,564 萬)"
+      "consecutive_days": 53,
+      "total_buy_amt_wan": 3998943,
+      "description": "陳族元 連續 53 天加碼 2454 (累計 3,998,943 萬)"
     },
     {
       "master": "陳族元",
       "stock_code": "2383",
-      "consecutive_days": 47,
-      "total_buy_amt_wan": 1846087,
-      "description": "陳族元 連續 47 天加碼 2383 (累計 1,846,087 萬)"
+      "consecutive_days": 48,
+      "total_buy_amt_wan": 1883692,
+      "description": "陳族元 連續 48 天加碼 2383 (累計 1,883,692 萬)"
     },
     {
       "master": "張濬安(航海王)",
       "stock_code": "0050",
-      "consecutive_days": 47,
-      "total_buy_amt_wan": 722912,
-      "description": "張濬安(航海王) 連續 47 天加碼 0050 (累計 722,912 萬)"
+      "consecutive_days": 48,
+      "total_buy_amt_wan": 727427,
+      "description": "張濬安(航海王) 連續 48 天加碼 0050 (累計 727,427 萬)"
     },
     {
       "master": "強森",
       "stock_code": "3037",
-      "consecutive_days": 45,
-      "total_buy_amt_wan": 302819,
-      "description": "強森 連續 45 天加碼 3037 (累計 302,819 萬)"
+      "consecutive_days": 46,
+      "total_buy_amt_wan": 303103,
+      "description": "強森 連續 46 天加碼 3037 (累計 303,103 萬)"
     },
     {
       "master": "張濬安(航海王)",
       "stock_code": "00631L",
-      "consecutive_days": 41,
-      "total_buy_amt_wan": 1032193,
-      "description": "張濬安(航海王) 連續 41 天加碼 00631L (累計 1,032,193 萬)"
+      "consecutive_days": 42,
+      "total_buy_amt_wan": 1075273,
+      "description": "張濬安(航海王) 連續 42 天加碼 00631L (累計 1,075,273 萬)"
     }
   ],
-  "summary": "20261216 實戰信號: 14 異常行為 / 15 派系共識 / 15 連續加碼"
+  "summary": "20261217 實戰信號: 27 異常行為 / 15 派系共識 / 15 連續加碼"
 }
