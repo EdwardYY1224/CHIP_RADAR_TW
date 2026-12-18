@@ -1,5 +1,5 @@
 {
- "count": 57,
+ "count": 59,
  "by_code": {
   "00404A": {
    "ex_date": "20261216",
@@ -40,7 +40,7 @@
    "ex_date": "20261221",
    "name": "元大台灣高息低波",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 1.25,
    "stock_dividend_pct": 0.0
   },
   "00728": {
@@ -134,13 +134,6 @@
    "cash_dividend": 0.4,
    "stock_dividend_pct": 0.0
   },
-  "00936": {
-   "ex_date": "20261215",
-   "name": "台新永續高息中小",
-   "type": "息",
-   "cash_dividend": 0.12,
-   "stock_dividend_pct": 0.0
-  },
   "00939": {
    "ex_date": "20270104",
    "name": "統一台灣高息動能",
@@ -169,6 +162,13 @@
    "cash_dividend": 0.097,
    "stock_dividend_pct": 0.0
   },
+  "00946": {
+   "ex_date": "20270106",
+   "name": "群益科技高息成長",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
+  },
   "00952": {
    "ex_date": "20261216",
    "name": "凱基台灣AI50",
@@ -181,13 +181,6 @@
    "name": "FT臺灣永續高息",
    "type": "息",
    "cash_dividend": 0.06,
-   "stock_dividend_pct": 0.0
-  },
-  "00962": {
-   "ex_date": "20261215",
-   "name": "台新AI優息動能",
-   "type": "息",
-   "cash_dividend": 0.02,
    "stock_dividend_pct": 0.0
   },
   "00963": {
@@ -323,6 +316,13 @@
    "cash_dividend": 5.0,
    "stock_dividend_pct": 0.0
   },
+  "2454": {
+   "ex_date": "20270105",
+   "name": "聯發科",
+   "type": "息",
+   "cash_dividend": 24.5,
+   "stock_dividend_pct": 0.0
+  },
   "2474": {
    "ex_date": "20261223",
    "name": "可成",
@@ -337,6 +337,13 @@
    "cash_dividend": 4.95238,
    "stock_dividend_pct": 0.0
   },
+  "3026": {
+   "ex_date": "20270105",
+   "name": "禾伸堂",
+   "type": "權",
+   "cash_dividend": 0.0,
+   "stock_dividend_pct": 0.0
+  },
   "3040": {
    "ex_date": "20261217",
    "name": "遠見",
@@ -347,6 +354,13 @@
   "4562": {
    "ex_date": "20261222",
    "name": "穎漢",
+   "type": "權",
+   "cash_dividend": 0.0,
+   "stock_dividend_pct": 0.0
+  },
+  "4919": {
+   "ex_date": "20270105",
+   "name": "新唐",
    "type": "權",
    "cash_dividend": 0.0,
    "stock_dividend_pct": 0.0
@@ -461,9 +475,8 @@
    "2753",
    "5434"
   ],
-  "20261215": [
-   "00936",
-   "00962"
+  "20270106": [
+   "00946"
   ],
   "20261230": [
    "1707",
@@ -476,89 +489,22 @@
    "4562",
    "6924"
   ],
+  "20270105": [
+   "2454",
+   "3026",
+   "4919"
+  ],
   "20261231": [
    "6885"
   ]
  },
  "upcoming_30d": [
   {
-   "code": "00710B",
-   "ex_date": "20261217",
-   "name": "復華彭博非投等債",
-   "type": "息",
-   "cash_dividend": 0.39,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "00711B",
-   "ex_date": "20261217",
-   "name": "復華彭博新興債",
-   "type": "息",
-   "cash_dividend": 0.2,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "00712",
-   "ex_date": "20261217",
-   "name": "復華富時不動產",
-   "type": "息",
-   "cash_dividend": 0.195,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "00929",
-   "ex_date": "20261217",
-   "name": "復華台灣科技優息",
-   "type": "息",
-   "cash_dividend": 0.38,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "01010T",
-   "ex_date": "20261217",
-   "name": "京城樂富R1",
-   "type": "息",
-   "cash_dividend": 0.090146,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "3040",
-   "ex_date": "20261217",
-   "name": "遠見",
-   "type": "息",
-   "cash_dividend": 3.5,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "8070",
-   "ex_date": "20261217",
-   "name": "長華*",
-   "type": "息",
-   "cash_dividend": 0.8,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "00728",
-   "ex_date": "20261218",
-   "name": "第一金工業30",
-   "type": "息",
-   "cash_dividend": 2.706,
-   "stock_dividend_pct": 0.0
-  },
-  {
-   "code": "00918",
-   "ex_date": "20261218",
-   "name": "大華優利高填息30",
-   "type": "息",
-   "cash_dividend": 1.55,
-   "stock_dividend_pct": 0.0
-  },
-  {
    "code": "00713",
    "ex_date": "20261221",
    "name": "元大台灣高息低波",
    "type": "息",
-   "cash_dividend": null,
+   "cash_dividend": 1.25,
    "stock_dividend_pct": 0.0
   },
   {
@@ -696,8 +642,40 @@
    "type": "息",
    "cash_dividend": null,
    "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "2454",
+   "ex_date": "20270105",
+   "name": "聯發科",
+   "type": "息",
+   "cash_dividend": 24.5,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "3026",
+   "ex_date": "20270105",
+   "name": "禾伸堂",
+   "type": "權",
+   "cash_dividend": 0.0,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "4919",
+   "ex_date": "20270105",
+   "name": "新唐",
+   "type": "權",
+   "cash_dividend": 0.0,
+   "stock_dividend_pct": 0.0
+  },
+  {
+   "code": "00946",
+   "ex_date": "20270106",
+   "name": "群益科技高息成長",
+   "type": "息",
+   "cash_dividend": null,
+   "stock_dividend_pct": 0.0
   }
  ],
- "fetched_at": "2026-12-17T05:57:22.667991+08:00",
+ "fetched_at": "2026-12-19T02:22:17.616877+08:00",
  "source": "https://www.twse.com.tw/exchangeReport/TWT48U?response=json"
 }

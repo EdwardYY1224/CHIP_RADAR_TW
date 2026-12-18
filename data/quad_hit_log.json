@@ -1251,26 +1251,98 @@
       "hits": 0,
       "hit_rate": 0.0,
       "mean_change": -7.07
+    },
+    {
+      "date": "20261217",
+      "next_date": "20261218",
+      "q5_direction": "偏多",
+      "q5_confidence": 95,
+      "taifex_change": null,
+      "vol_spike_masters": [
+        "蔣承翰",
+        "陳律師"
+      ],
+      "quad_picks": [
+        {
+          "code": "2891",
+          "name": "中信金",
+          "matched_masters": [
+            "蔣承翰"
+          ],
+          "next_change_pct": -3.3,
+          "hit": false,
+          "leader_pct": 0.512,
+          "excess_return": null,
+          "failure_reasons": [
+            "假共識 (領頭獨佔 ≥50%)"
+          ]
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "matched_masters": [
+            "蔣承翰",
+            "陳律師"
+          ],
+          "next_change_pct": -3.53,
+          "hit": false,
+          "leader_pct": 0.221,
+          "excess_return": null,
+          "failure_reasons": [
+            "TAIEX 資料缺, 歸因不全"
+          ]
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "matched_masters": [
+            "蔣承翰",
+            "陳律師"
+          ],
+          "next_change_pct": 0.55,
+          "hit": true,
+          "leader_pct": 0.397,
+          "excess_return": null,
+          "failure_reasons": []
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "matched_masters": [
+            "蔣承翰",
+            "陳律師"
+          ],
+          "next_change_pct": 1.67,
+          "hit": true,
+          "leader_pct": 0.358,
+          "excess_return": null,
+          "failure_reasons": []
+        }
+      ],
+      "n": 4,
+      "hits": 2,
+      "hit_rate": 0.5,
+      "mean_change": -1.15
     }
   ],
   "rolling_30d": {
-    "trigger_days": 4,
-    "n": 36,
-    "hits": 22,
-    "hit_rate": 0.6111,
-    "mean_change": 2.69
+    "trigger_days": 5,
+    "n": 40,
+    "hits": 24,
+    "hit_rate": 0.6,
+    "mean_change": 2.31
   },
   "rolling_all": {
-    "trigger_days": 9,
-    "n": 82,
-    "hits": 45,
-    "hit_rate": 0.5488,
-    "mean_change": 0.8
+    "trigger_days": 10,
+    "n": 86,
+    "hits": 47,
+    "hit_rate": 0.5465,
+    "mean_change": 0.71
   },
   "vs_expected": {
     "expected_hit_rate": 0.789,
-    "actual_hit_rate": 0.5488,
-    "delta_pp": -24.0
+    "actual_hit_rate": 0.5465,
+    "delta_pp": -24.3
   },
-  "updated_at": "2026-12-17T20:17:28.274760"
+  "updated_at": "2026-12-18T18:23:22.845216"
 }
