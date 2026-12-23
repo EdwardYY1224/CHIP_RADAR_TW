@@ -1,12 +1,12 @@
 {
-  "date": "20261222",
-  "generated_at": "2026-12-22T21:16:51.554648",
+  "date": "20261223",
+  "generated_at": "2026-12-23T19:50:52.840469",
   "generator": "signal_engine v3.29 MVP (Phase A backtest based)",
-  "headline": "中性 信心48.1% (低信心) · 3 檔個股關注",
+  "headline": "偏多 信心78.5% (高信心) · 3 檔個股關注",
   "market_direction": {
-    "direction": "中性",
-    "confidence_pct": 48.1,
-    "net_weight": -0.019,
+    "direction": "偏多",
+    "confidence_pct": 78.5,
+    "net_weight": 0.285,
     "contributing": [
       {
         "name": "外資現貨",
@@ -15,26 +15,16 @@
         "sign": "bull"
       },
       {
-        "name": "P/C Ratio",
-        "level": "bear",
-        "weight": -0.5,
-        "sign": "bear"
-      },
-      {
         "name": "分點漲停",
         "level": "extreme-bull",
         "weight": 0.083,
-        "sign": "bull"
-      },
-      {
-        "name": "融資熱度",
-        "level": "bull",
-        "weight": 0.196,
         "sign": "bull"
       }
     ],
     "ignored": [
       "外資期貨",
+      "P/C Ratio",
+      "融資熱度",
       "法人共識",
       "結算日壓力"
     ]
@@ -42,44 +32,44 @@
   "top_focus_stocks": [
     {
       "rank": 1,
-      "code": "2379",
-      "name": "瑞昱",
-      "change_pct": 9.96,
+      "code": "3596",
+      "name": "智易",
+      "change_pct": 9.76,
       "tier": "consensus",
       "master_count": 0,
       "masters": [],
-      "total_buy_amt_K": 9145716,
-      "total_buy_amt_yi": 91.46,
+      "total_buy_amt_K": 1265967,
+      "total_buy_amt_yi": 12.66,
       "confidence_pct": 52,
-      "reason": "0 位 sniper 共識買 (), 漲幅 9.96%, 共淨買 91.46 億",
+      "reason": "0 位 sniper 共識買 (), 漲幅 9.76%, 共淨買 12.66 億",
       "action": "明早開盤關注強勢續攻,若沒開高可分批進場"
     },
     {
       "rank": 2,
-      "code": "3704",
-      "name": "合勤控",
-      "change_pct": 9.84,
+      "code": "7765",
+      "name": "中華資安",
+      "change_pct": 9.93,
       "tier": "consensus",
       "master_count": 0,
       "masters": [],
-      "total_buy_amt_K": 1028560,
-      "total_buy_amt_yi": 10.29,
+      "total_buy_amt_K": 484388,
+      "total_buy_amt_yi": 4.84,
       "confidence_pct": 52,
-      "reason": "0 位 sniper 共識買 (), 漲幅 9.84%, 共淨買 10.29 億",
+      "reason": "0 位 sniper 共識買 (), 漲幅 9.93%, 共淨買 4.84 億",
       "action": "明早開盤關注強勢續攻,若沒開高可分批進場"
     },
     {
       "rank": 3,
-      "code": "6526",
-      "name": "達發",
-      "change_pct": 9.99,
+      "code": "6214",
+      "name": "精誠",
+      "change_pct": 9.81,
       "tier": "consensus",
       "master_count": 0,
       "masters": [],
-      "total_buy_amt_K": 2369268,
-      "total_buy_amt_yi": 23.69,
+      "total_buy_amt_K": 48456,
+      "total_buy_amt_yi": 0.48,
       "confidence_pct": 52,
-      "reason": "0 位 sniper 共識買 (), 漲幅 9.99%, 共淨買 23.69 億",
+      "reason": "0 位 sniper 共識買 (), 漲幅 9.81%, 共淨買 0.48 億",
       "action": "明早開盤關注強勢續攻,若沒開高可分批進場"
     }
   ],
