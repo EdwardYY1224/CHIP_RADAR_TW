@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:23:43.184742+08:00",
+  "generated_at": "2026-12-25T05:04:20.077139+08:00",
   "trade_date": "20261224",
   "pump_suspicion": [
     {
@@ -326,23 +326,6 @@
     {
       "stock_code": "00406A",
       "stock_name": "主動中信台灣收益",
-      "buy_branch_code": "1260",
-      "buy_master": "林滄海",
-      "sell_branch_code": "9A9G",
-      "sell_master": "永豐天母(老錢)",
-      "buy_lot": 161,
-      "sell_lot": 217,
-      "buy_amt_wan": 97,
-      "sell_amt_wan": 131,
-      "lot_match_ratio": 0.74,
-      "same_master": false,
-      "rule": "B_wash",
-      "severity": "medium",
-      "reasoning": "1260 買 161 張 vs 9A9G 賣 217 張 (匹配 74%)"
-    },
-    {
-      "stock_code": "00406A",
-      "stock_name": "主動中信台灣收益",
       "buy_branch_code": "9216",
       "buy_master": "林滄海",
       "sell_branch_code": "9658",
@@ -543,6 +526,23 @@
       "rule": "B_wash",
       "severity": "medium",
       "reasoning": "920F 買 516 張 vs 9215 賣 488 張 (匹配 95%)"
+    },
+    {
+      "stock_code": "00406A",
+      "stock_name": "主動中信台灣收益",
+      "buy_branch_code": "920F",
+      "buy_master": "張濬安(航海王)",
+      "sell_branch_code": "779c",
+      "sell_master": "優式資本",
+      "buy_lot": 516,
+      "sell_lot": 511,
+      "buy_amt_wan": 308,
+      "sell_amt_wan": 308,
+      "lot_match_ratio": 0.99,
+      "same_master": false,
+      "rule": "B_wash",
+      "severity": "medium",
+      "reasoning": "920F 買 516 張 vs 779c 賣 511 張 (匹配 99%)"
     }
   ],
   "distribution": [],
