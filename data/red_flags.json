@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:13:17.706375+08:00",
+  "generated_at": "2026-12-26T05:02:33.297550+08:00",
   "trade_date": "20261224",
   "pump_suspicion": [
     {
@@ -545,12 +545,58 @@
       "reasoning": "6167 買 234 張 vs 700c 賣 241 張 (匹配 97%)"
     }
   ],
-  "distribution": [],
+  "distribution": [
+    {
+      "stock_code": "2049",
+      "stock_name": "上銀",
+      "branch_code": "9A9g",
+      "branch_name": "永豐金-內湖",
+      "master": "陳族元",
+      "sell_lot": 62,
+      "sell_amt_wan": 2444,
+      "avg_30d_sell_lot": 11.0,
+      "sell_vs_avg_x": 5.6,
+      "recent_5d_limit_up_count": 48,
+      "rule": "C_distribution",
+      "severity": "medium",
+      "reasoning": "當日賣 62 張 (30 天均 11 張 × 5.6) + 近 5 天漲停 48 次"
+    },
+    {
+      "stock_code": "2049",
+      "stock_name": "上銀",
+      "branch_code": "9A9G",
+      "branch_name": "永豐金-天母",
+      "master": "永豐天母(老錢)",
+      "sell_lot": 62,
+      "sell_amt_wan": 2444,
+      "avg_30d_sell_lot": 9.7,
+      "sell_vs_avg_x": 6.4,
+      "recent_5d_limit_up_count": 48,
+      "rule": "C_distribution",
+      "severity": "medium",
+      "reasoning": "當日賣 62 張 (30 天均 10 張 × 6.4) + 近 5 天漲停 48 次"
+    },
+    {
+      "stock_code": "6245",
+      "stock_name": "立端",
+      "branch_code": "9A9G",
+      "branch_name": "永豐金-天母",
+      "master": "永豐天母(老錢)",
+      "sell_lot": 172,
+      "sell_amt_wan": 2569,
+      "avg_30d_sell_lot": 32.2,
+      "sell_vs_avg_x": 5.3,
+      "recent_5d_limit_up_count": 2,
+      "rule": "C_distribution",
+      "severity": "medium",
+      "reasoning": "當日賣 172 張 (30 天均 32 張 × 5.3) + 近 5 天漲停 2 次"
+    }
+  ],
   "summary": {
     "pump_count": 2,
     "wash_count": 30,
-    "distribution_count": 0,
-    "total": 32
+    "distribution_count": 3,
+    "total": 35
   },
   "disclaimer": "本模組僅標嫌疑 flag, 非定罪. 結果不代表實際違法行為 (合法策略也可能觸發). 任何後續行動由用戶自負."
 }
