@@ -1,6 +1,6 @@
 {
  "trade_date": "20261224",
- "updated_at": "2026-12-26T03:33:50.442034+08:00",
+ "updated_at": "2026-12-26T04:17:47.828921+08:00",
  "margin_rankings": {
   "top_margin_buy": [
    {
@@ -5005,10 +5005,10 @@
   "method": "market_estimate_30d_avg_close",
   "caveat": "市場估算非個人帳戶 — 個人實際維持率需查券商系統 (整戶計算+真實成本)",
   "counts": {
-   "healthy": 1521,
-   "watch": 232,
-   "high_risk": 24,
-   "margin_call": 10,
+   "healthy": 1530,
+   "watch": 225,
+   "high_risk": 23,
+   "margin_call": 9,
    "insufficient_data": 465
   },
   "high_risk_stocks": [
@@ -5058,15 +5058,6 @@
     "estimated_cost": 679.23
    },
    {
-    "code": "2243",
-    "name": "宏旭-KY",
-    "ratio": 114.2,
-    "risk_level": "margin_call",
-    "margin_balance": 1833,
-    "today_close": 26.05,
-    "estimated_cost": 38.02
-   },
-   {
     "code": "6510",
     "name": "精測",
     "ratio": 115.2,
@@ -5085,6 +5076,15 @@
     "estimated_cost": 22.13
    },
    {
+    "code": "2243",
+    "name": "宏旭-KY",
+    "ratio": 117.3,
+    "risk_level": "margin_call",
+    "margin_balance": 1833,
+    "today_close": 26.05,
+    "estimated_cost": 37.0
+   },
+   {
     "code": "3189",
     "name": "景碩",
     "ratio": 117.4,
@@ -5094,15 +5094,6 @@
     "estimated_cost": 507.62
    },
    {
-    "code": "3535",
-    "name": "晶彩科",
-    "ratio": 117.9,
-    "risk_level": "margin_call",
-    "margin_balance": 3079,
-    "today_close": 44.7,
-    "estimated_cost": 63.22
-   },
-   {
     "code": "6274",
     "name": "台燿",
     "ratio": 120.7,
@@ -5110,6 +5101,15 @@
     "margin_balance": 11314,
     "today_close": 520.0,
     "estimated_cost": 717.9
+   },
+   {
+    "code": "3535",
+    "name": "晶彩科",
+    "ratio": 120.8,
+    "risk_level": "high_risk",
+    "margin_balance": 3079,
+    "today_close": 44.7,
+    "estimated_cost": 61.67
    },
    {
     "code": "8021",
@@ -5175,15 +5175,6 @@
     "estimated_cost": 29.14
    },
    {
-    "code": "6756",
-    "name": "威鋒電子",
-    "ratio": 123.8,
-    "risk_level": "high_risk",
-    "margin_balance": 774,
-    "today_close": 72.6,
-    "estimated_cost": 97.77
-   },
-   {
     "code": "7795",
     "name": "長廣",
     "ratio": 124.1,
@@ -5209,6 +5200,15 @@
     "margin_balance": 23064,
     "today_close": 262.5,
     "estimated_cost": 348.02
+   },
+   {
+    "code": "6756",
+    "name": "威鋒電子",
+    "ratio": 125.8,
+    "risk_level": "high_risk",
+    "margin_balance": 774,
+    "today_close": 72.6,
+    "estimated_cost": 96.19
    },
    {
     "code": "6805",
@@ -5238,15 +5238,6 @@
     "estimated_cost": 28.55
    },
    {
-    "code": "6831",
-    "name": "邁科",
-    "ratio": 127.2,
-    "risk_level": "high_risk",
-    "margin_balance": 3210,
-    "today_close": 202.0,
-    "estimated_cost": 264.75
-   },
-   {
     "code": "4989",
     "name": "榮科",
     "ratio": 127.3,
@@ -5274,13 +5265,22 @@
     "estimated_cost": 1424.5
    },
    {
-    "code": "3016",
-    "name": "嘉晶",
-    "ratio": 129.3,
+    "code": "6831",
+    "name": "邁科",
+    "ratio": 129.2,
     "risk_level": "high_risk",
-    "margin_balance": 6566,
-    "today_close": 72.6,
-    "estimated_cost": 93.57
+    "margin_balance": 3210,
+    "today_close": 202.0,
+    "estimated_cost": 260.57
+   },
+   {
+    "code": "1303",
+    "name": "南亞",
+    "ratio": 129.6,
+    "risk_level": "high_risk",
+    "margin_balance": 36377,
+    "today_close": 183.5,
+    "estimated_cost": 235.98
    }
   ],
   "thresholds": {
