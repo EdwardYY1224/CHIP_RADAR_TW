@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:02:27.491589+08:00",
+  "generated_at": "2026-12-30T05:44:14.801913+08:00",
   "window_days": 100,
   "trade_date_range": [
     "20260731",
@@ -20,10 +20,10 @@
         "daytrade_ratio": 0.088,
         "partial_ratio": 0.228,
         "overnight_ratio": 0.684,
-        "limit_up_hit_ratio": 0.074,
+        "limit_up_hit_ratio": 0.075,
         "concentration_top5_pct": 24.7,
         "consistency": 0.684,
-        "total_buy_amt_wan": 12991082,
+        "total_buy_amt_wan": 12991088,
         "limit_up_locked_trades_count": 664,
         "limit_up_locked_ratio_amt": 0.17,
         "limit_up_locked_ratio_lot": 0.146,
@@ -1047,7 +1047,7 @@
         "level2_strategy": "漲停追擊策略",
         "level3_dna": {
           "locked_pct": 0.17,
-          "limit_up_pct": 0.074,
+          "limit_up_pct": 0.075,
           "concentration_pct": 24.7,
           "top_industry": "半導體業",
           "top_industry_pct": 37.6,
@@ -1055,7 +1055,7 @@
           "consistency": 0.684
         }
       },
-      "narrative": "民哥 近 100/100 交易日出手 13570 次 (1094 檔), 風格分布: 隔日沖近似 23% / 留倉 68%, 漲停命中 7% (其中 🔒鎖漲停 17%), 前 5 大集中 25%, 長線部位 88% (200 檔), ⚠️ 處置股部位 3% (17 檔), 📦 連續囤貨 135 檔 (最長 33 天 00981A, 皆已停止)。 主軸: 🔒 鎖漲停/📈 長線持有/混合進出/風格純粹。",
+      "narrative": "民哥 近 100/100 交易日出手 13570 次 (1094 檔), 風格分布: 隔日沖近似 23% / 留倉 68%, 漲停命中 8% (其中 🔒鎖漲停 17%), 前 5 大集中 25%, 長線部位 88% (200 檔), ⚠️ 處置股部位 3% (17 檔), 📦 連續囤貨 135 檔 (最長 33 天 00981A, 皆已停止)。 主軸: 🔒 鎖漲停/📈 長線持有/混合進出/風格純粹。",
       "data_sufficiency": {
         "level": "full",
         "label": "充足",
@@ -1174,7 +1174,7 @@
         },
         {
           "month": "2026-12",
-          "total_amt_wan": 1679279,
+          "total_amt_wan": 1679285,
           "trades_count": 2365,
           "top": [
             {
@@ -2212,10 +2212,10 @@
             "daytrade_ratio": 0.064,
             "partial_ratio": 0.183,
             "overnight_ratio": 0.753,
-            "limit_up_hit_ratio": 0.096,
+            "limit_up_hit_ratio": 0.097,
             "concentration_top5_pct": 21.2,
             "consistency": 0.753,
-            "total_buy_amt_wan": 995480,
+            "total_buy_amt_wan": 995485,
             "limit_up_locked_trades_count": 257,
             "limit_up_locked_ratio_amt": 0.142,
             "limit_up_locked_ratio_lot": 0.088,
@@ -2507,7 +2507,7 @@
             "level2_strategy": "一般操作",
             "level3_dna": {
               "locked_pct": 0.142,
-              "limit_up_pct": 0.096,
+              "limit_up_pct": 0.097,
               "concentration_pct": 21.2,
               "top_industry": "半導體業",
               "top_industry_pct": 29.0,
@@ -2596,11 +2596,11 @@
         "daytrade_ratio": 0.066,
         "partial_ratio": 0.238,
         "overnight_ratio": 0.696,
-        "limit_up_hit_ratio": 0.064,
+        "limit_up_hit_ratio": 0.065,
         "concentration_top5_pct": 27.9,
         "consistency": 0.696,
-        "total_buy_amt_wan": 38804981,
-        "limit_up_locked_trades_count": 469,
+        "total_buy_amt_wan": 38805205,
+        "limit_up_locked_trades_count": 470,
         "limit_up_locked_ratio_amt": 0.184,
         "limit_up_locked_ratio_lot": 0.118,
         "long_term_stocks_count": 210,
@@ -2939,8 +2939,8 @@
             {
               "stock_code": "7867",
               "max_consecutive_days": 11,
-              "latest_date": "20261208",
-              "total_buy_amt": 109679.0,
+              "latest_date": "20261229",
+              "total_buy_amt": 111388.0,
               "is_active": false
             },
             {
@@ -3756,7 +3756,7 @@
         "level2_strategy": "漲停追擊策略",
         "level3_dna": {
           "locked_pct": 0.184,
-          "limit_up_pct": 0.064,
+          "limit_up_pct": 0.065,
           "concentration_pct": 27.9,
           "top_industry": "半導體業",
           "top_industry_pct": 40.6,
@@ -3883,7 +3883,7 @@
         },
         {
           "month": "2026-12",
-          "total_amt_wan": 4957433,
+          "total_amt_wan": 4957656,
           "trades_count": 2315,
           "top": [
             {
@@ -3964,10 +3964,10 @@
             "daytrade_ratio": 0.077,
             "partial_ratio": 0.351,
             "overnight_ratio": 0.572,
-            "limit_up_hit_ratio": 0.026,
+            "limit_up_hit_ratio": 0.028,
             "concentration_top5_pct": 30.1,
             "consistency": 0.572,
-            "total_buy_amt_wan": 11163004,
+            "total_buy_amt_wan": 11163175,
             "limit_up_locked_trades_count": 96,
             "limit_up_locked_ratio_amt": 0.033,
             "limit_up_locked_ratio_lot": 0.041,
@@ -4034,8 +4034,8 @@
                 {
                   "stock_code": "7867",
                   "max_consecutive_days": 11,
-                  "latest_date": "20261208",
-                  "total_buy_amt": 109679.0,
+                  "latest_date": "20261229",
+                  "total_buy_amt": 111388.0,
                   "is_active": false
                 },
                 {
@@ -4497,7 +4497,7 @@
             "level2_strategy": "長線分散持股",
             "level3_dna": {
               "locked_pct": 0.033,
-              "limit_up_pct": 0.026,
+              "limit_up_pct": 0.028,
               "concentration_pct": 30.1,
               "top_industry": "半導體業",
               "top_industry_pct": 36.0,
@@ -4531,11 +4531,11 @@
             "daytrade_ratio": 0.046,
             "partial_ratio": 0.176,
             "overnight_ratio": 0.778,
-            "limit_up_hit_ratio": 0.06,
+            "limit_up_hit_ratio": 0.061,
             "concentration_top5_pct": 35.1,
             "consistency": 0.778,
-            "total_buy_amt_wan": 11482684,
-            "limit_up_locked_trades_count": 132,
+            "total_buy_amt_wan": 11482737,
+            "limit_up_locked_trades_count": 133,
             "limit_up_locked_ratio_amt": 0.049,
             "limit_up_locked_ratio_lot": 0.046,
             "long_term_stocks_count": 90,
@@ -4879,7 +4879,7 @@
             "level2_strategy": "長線集中持股",
             "level3_dna": {
               "locked_pct": 0.049,
-              "limit_up_pct": 0.06,
+              "limit_up_pct": 0.061,
               "concentration_pct": 35.1,
               "top_industry": "半導體業",
               "top_industry_pct": 41.0,
@@ -5377,10 +5377,10 @@
       },
       "per_branch_count": 3,
       "cross_day": {
-        "total_buy_events": 13144,
+        "total_buy_events": 13145,
         "confirmed_flips": 4854,
         "confirmed_holds": 7238,
-        "unknown": 1052,
+        "unknown": 1053,
         "actual_flip_ratio": 0.401,
         "actual_hold_ratio": 0.599,
         "top_flip_stocks": [
@@ -10814,7 +10814,7 @@
         "limit_up_hit_ratio": 0.075,
         "concentration_top5_pct": 21.2,
         "consistency": 0.707,
-        "total_buy_amt_wan": 122445456,
+        "total_buy_amt_wan": 122446302,
         "limit_up_locked_trades_count": 993,
         "limit_up_locked_ratio_amt": 0.143,
         "limit_up_locked_ratio_lot": 0.124,
@@ -12551,12 +12551,12 @@
         },
         {
           "month": "2026-12",
-          "total_amt_wan": 17883595,
+          "total_amt_wan": 17884441,
           "trades_count": 3954,
           "top": [
             {
               "name": "半導體業",
-              "pct": 33.7
+              "pct": 33.6
             },
             {
               "name": "電子零組件業",
@@ -13132,7 +13132,7 @@
             "limit_up_hit_ratio": 0.059,
             "concentration_top5_pct": 23.3,
             "consistency": 0.851,
-            "total_buy_amt_wan": 58128416,
+            "total_buy_amt_wan": 58129262,
             "limit_up_locked_trades_count": 131,
             "limit_up_locked_ratio_amt": 0.069,
             "limit_up_locked_ratio_lot": 0.032,
@@ -18490,8 +18490,8 @@
       "per_branch_count": 4,
       "cross_day": {
         "total_buy_events": 17103,
-        "confirmed_flips": 7818,
-        "confirmed_holds": 7921,
+        "confirmed_flips": 7819,
+        "confirmed_holds": 7920,
         "unknown": 1364,
         "actual_flip_ratio": 0.497,
         "actual_hold_ratio": 0.503,
@@ -22349,11 +22349,11 @@
             "count": 17
           },
           {
-            "code": "6274",
+            "code": "2454",
             "count": 16
           },
           {
-            "code": "2454",
+            "code": "6274",
             "count": 16
           },
           {
@@ -27614,7 +27614,7 @@
             "daytrade_ratio": 0.086,
             "partial_ratio": 0.277,
             "overnight_ratio": 0.637,
-            "limit_up_hit_ratio": 0.04,
+            "limit_up_hit_ratio": 0.042,
             "concentration_top5_pct": 22.5,
             "consistency": 0.637,
             "total_buy_amt_wan": 2717392,
@@ -28021,7 +28021,7 @@
             "level2_strategy": "長線分散持股",
             "level3_dna": {
               "locked_pct": 0.052,
-              "limit_up_pct": 0.04,
+              "limit_up_pct": 0.042,
               "concentration_pct": 22.5,
               "top_industry": "半導體業",
               "top_industry_pct": 36.1,
@@ -35362,11 +35362,11 @@
         "actual_hold_ratio": 0.74,
         "top_flip_stocks": [
           {
-            "code": "2327",
+            "code": "3037",
             "count": 21
           },
           {
-            "code": "3037",
+            "code": "2327",
             "count": 21
           },
           {
@@ -37940,11 +37940,11 @@
             "count": 16
           },
           {
-            "code": "00919",
+            "code": "3105",
             "count": 14
           },
           {
-            "code": "3105",
+            "code": "00919",
             "count": 14
           }
         ],
@@ -49006,7 +49006,7 @@
         "daytrade_ratio": 0.07,
         "partial_ratio": 0.215,
         "overnight_ratio": 0.715,
-        "limit_up_hit_ratio": 0.035,
+        "limit_up_hit_ratio": 0.038,
         "concentration_top5_pct": 29.0,
         "consistency": 0.715,
         "total_buy_amt_wan": 3341578,
@@ -49455,7 +49455,7 @@
         "level2_strategy": "長線分散持股",
         "level3_dna": {
           "locked_pct": 0.056,
-          "limit_up_pct": 0.035,
+          "limit_up_pct": 0.038,
           "concentration_pct": 29.0,
           "top_industry": "半導體業",
           "top_industry_pct": 34.0,
@@ -49603,10 +49603,10 @@
         }
       ],
       "cross_day": {
-        "total_buy_events": 4521,
+        "total_buy_events": 4523,
         "confirmed_flips": 945,
         "confirmed_holds": 3209,
-        "unknown": 367,
+        "unknown": 369,
         "actual_flip_ratio": 0.227,
         "actual_hold_ratio": 0.773,
         "top_flip_stocks": [
@@ -49666,11 +49666,11 @@
         "daytrade_ratio": 0.115,
         "partial_ratio": 0.265,
         "overnight_ratio": 0.62,
-        "limit_up_hit_ratio": 0.029,
+        "limit_up_hit_ratio": 0.03,
         "concentration_top5_pct": 38.1,
         "consistency": 0.62,
         "total_buy_amt_wan": 3713069,
-        "limit_up_locked_trades_count": 129,
+        "limit_up_locked_trades_count": 130,
         "limit_up_locked_ratio_amt": 0.042,
         "limit_up_locked_ratio_lot": 0.033,
         "long_term_stocks_count": 85,
@@ -50094,7 +50094,7 @@
         "level2_strategy": "長線集中持股",
         "level3_dna": {
           "locked_pct": 0.042,
-          "limit_up_pct": 0.029,
+          "limit_up_pct": 0.03,
           "concentration_pct": 38.1,
           "top_industry": "半導體業",
           "top_industry_pct": 45.0,
@@ -50242,10 +50242,10 @@
         }
       ],
       "cross_day": {
-        "total_buy_events": 4665,
+        "total_buy_events": 4666,
         "confirmed_flips": 891,
         "confirmed_holds": 3397,
-        "unknown": 377,
+        "unknown": 378,
         "actual_flip_ratio": 0.208,
         "actual_hold_ratio": 0.792,
         "top_flip_stocks": [
@@ -51206,7 +51206,7 @@
       },
       {
         "month": "2026-12",
-        "total_amt_wan": 114149347,
+        "total_amt_wan": 114150421,
         "trades_count": 49197,
         "top": [
           {
@@ -52134,11 +52134,11 @@
       "actual_hold_ratio": 0.74,
       "top_flip_stocks": [
         {
-          "code": "2327",
+          "code": "3037",
           "count": 21
         },
         {
-          "code": "3037",
+          "code": "2327",
           "count": 21
         },
         {
@@ -52178,10 +52178,10 @@
       ]
     },
     "劉子豪": {
-      "total_buy_events": 4521,
+      "total_buy_events": 4523,
       "confirmed_flips": 945,
       "confirmed_holds": 3209,
-      "unknown": 367,
+      "unknown": 369,
       "actual_flip_ratio": 0.227,
       "actual_hold_ratio": 0.773,
       "top_flip_stocks": [
@@ -52506,11 +52506,11 @@
           "count": 17
         },
         {
-          "code": "6274",
+          "code": "2454",
           "count": 16
         },
         {
-          "code": "2454",
+          "code": "6274",
           "count": 16
         },
         {
@@ -52750,10 +52750,10 @@
       ]
     },
     "林滄海": {
-      "total_buy_events": 13144,
+      "total_buy_events": 13145,
       "confirmed_flips": 4854,
       "confirmed_holds": 7238,
-      "unknown": 1052,
+      "unknown": 1053,
       "actual_flip_ratio": 0.401,
       "actual_hold_ratio": 0.599,
       "top_flip_stocks": [
@@ -52822,11 +52822,11 @@
           "count": 16
         },
         {
-          "code": "00919",
+          "code": "3105",
           "count": 14
         },
         {
-          "code": "3105",
+          "code": "00919",
           "count": 14
         }
       ],
@@ -53271,8 +53271,8 @@
     },
     "陳律師": {
       "total_buy_events": 17103,
-      "confirmed_flips": 7818,
-      "confirmed_holds": 7921,
+      "confirmed_flips": 7819,
+      "confirmed_holds": 7920,
       "unknown": 1364,
       "actual_flip_ratio": 0.497,
       "actual_hold_ratio": 0.503,
@@ -53374,10 +53374,10 @@
       ]
     },
     "陳泊澔": {
-      "total_buy_events": 4665,
+      "total_buy_events": 4666,
       "confirmed_flips": 891,
       "confirmed_holds": 3397,
-      "unknown": 377,
+      "unknown": 378,
       "actual_flip_ratio": 0.208,
       "actual_hold_ratio": 0.792,
       "top_flip_stocks": [
