@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:14:23.254869+08:00",
+  "generated_at": "2026-12-29T08:38:00.604417+08:00",
   "window_days": 99,
   "trade_date_range": [
     "20260731",
@@ -10806,19 +10806,19 @@
         "swing"
       ],
       "operation_metrics": {
-        "trades_count": 22376,
+        "trades_count": 22373,
         "unique_stocks": 1064,
         "daytrade_ratio": 0.068,
         "partial_ratio": 0.227,
         "overnight_ratio": 0.705,
         "limit_up_hit_ratio": 0.071,
-        "concentration_top5_pct": 21.3,
+        "concentration_top5_pct": 21.2,
         "consistency": 0.705,
-        "total_buy_amt_wan": 121979605,
-        "limit_up_locked_trades_count": 979,
+        "total_buy_amt_wan": 121989219,
+        "limit_up_locked_trades_count": 980,
         "limit_up_locked_ratio_amt": 0.143,
         "limit_up_locked_ratio_lot": 0.126,
-        "long_term_stocks_count": 285,
+        "long_term_stocks_count": 286,
         "long_term_amt_ratio": 0.951,
         "decay_applied": true,
         "decay_half_life": 20,
@@ -10836,10 +10836,10 @@
           },
           {
             "name": "未分類",
-            "pct": 10.4
+            "pct": 10.3
           }
         ],
-        "disposal_stocks_count": 16,
+        "disposal_stocks_count": 14,
         "disposal_amt_ratio": 0.006,
         "consecutive_accumulation": {
           "accumulation_stocks": [
@@ -10847,7 +10847,7 @@
               "stock_code": "0050",
               "max_consecutive_days": 40,
               "latest_date": "20261228",
-              "total_buy_amt": 32698134.0,
+              "total_buy_amt": 32675557.0,
               "is_active": false
             },
             {
@@ -10861,14 +10861,14 @@
               "stock_code": "00878",
               "max_consecutive_days": 40,
               "latest_date": "20261228",
-              "total_buy_amt": 5732369.0,
+              "total_buy_amt": 5731540.0,
               "is_active": false
             },
             {
               "stock_code": "00919",
               "max_consecutive_days": 40,
               "latest_date": "20261228",
-              "total_buy_amt": 3362035.0,
+              "total_buy_amt": 3361282.0,
               "is_active": false
             },
             {
@@ -10882,7 +10882,7 @@
               "stock_code": "3443",
               "max_consecutive_days": 37,
               "latest_date": "20261228",
-              "total_buy_amt": 26637239.0,
+              "total_buy_amt": 26630809.0,
               "is_active": false
             },
             {
@@ -10902,8 +10902,8 @@
             {
               "stock_code": "2454",
               "max_consecutive_days": 33,
-              "latest_date": "20261228",
-              "total_buy_amt": 56229700.0,
+              "latest_date": "20261224",
+              "total_buy_amt": 56227837.0,
               "is_active": false
             },
             {
@@ -10917,14 +10917,14 @@
               "stock_code": "3105",
               "max_consecutive_days": 33,
               "latest_date": "20261228",
-              "total_buy_amt": 22754714.0,
+              "total_buy_amt": 22749863.0,
               "is_active": false
             },
             {
               "stock_code": "0056",
               "max_consecutive_days": 33,
               "latest_date": "20261228",
-              "total_buy_amt": 5446487.0,
+              "total_buy_amt": 5444549.0,
               "is_active": false
             },
             {
@@ -10938,14 +10938,14 @@
               "stock_code": "00631L",
               "max_consecutive_days": 32,
               "latest_date": "20261228",
-              "total_buy_amt": 5073709.0,
+              "total_buy_amt": 5057343.0,
               "is_active": false
             },
             {
               "stock_code": "00406A",
               "max_consecutive_days": 32,
               "latest_date": "20261228",
-              "total_buy_amt": 2538467.0,
+              "total_buy_amt": 2538144.0,
               "is_active": false
             },
             {
@@ -10959,7 +10959,7 @@
               "stock_code": "8996",
               "max_consecutive_days": 30,
               "latest_date": "20261228",
-              "total_buy_amt": 10694535.0,
+              "total_buy_amt": 10706101.0,
               "is_active": false
             },
             {
@@ -10973,14 +10973,14 @@
               "stock_code": "00953B",
               "max_consecutive_days": 29,
               "latest_date": "20261228",
-              "total_buy_amt": 1509717.0,
+              "total_buy_amt": 1509611.0,
               "is_active": false
             },
             {
               "stock_code": "00988A",
               "max_consecutive_days": 29,
               "latest_date": "20261228",
-              "total_buy_amt": 305342.0,
+              "total_buy_amt": 304939.0,
               "is_active": false
             },
             {
@@ -11015,14 +11015,14 @@
               "stock_code": "00991A",
               "max_consecutive_days": 25,
               "latest_date": "20261228",
-              "total_buy_amt": 4433717.0,
+              "total_buy_amt": 4433210.0,
               "is_active": false
             },
             {
               "stock_code": "3665",
               "max_consecutive_days": 23,
-              "latest_date": "20261223",
-              "total_buy_amt": 10014575.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 10022371.0,
               "is_active": false
             },
             {
@@ -11050,7 +11050,7 @@
               "stock_code": "8046",
               "max_consecutive_days": 22,
               "latest_date": "20261228",
-              "total_buy_amt": 16543212.0,
+              "total_buy_amt": 16548103.0,
               "is_active": false
             },
             {
@@ -11064,7 +11064,7 @@
               "stock_code": "6446",
               "max_consecutive_days": 21,
               "latest_date": "20261228",
-              "total_buy_amt": 5265905.0,
+              "total_buy_amt": 5257290.0,
               "is_active": false
             },
             {
@@ -11077,15 +11077,15 @@
             {
               "stock_code": "4958",
               "max_consecutive_days": 19,
-              "latest_date": "20261228",
-              "total_buy_amt": 14795308.0,
+              "latest_date": "20261224",
+              "total_buy_amt": 14786067.0,
               "is_active": false
             },
             {
               "stock_code": "3324",
               "max_consecutive_days": 19,
               "latest_date": "20261228",
-              "total_buy_amt": 10250314.0,
+              "total_buy_amt": 10248064.0,
               "is_active": false
             },
             {
@@ -11120,14 +11120,14 @@
               "stock_code": "1303",
               "max_consecutive_days": 18,
               "latest_date": "20261228",
-              "total_buy_amt": 25660086.0,
+              "total_buy_amt": 25649910.0,
               "is_active": false
             },
             {
               "stock_code": "2059",
               "max_consecutive_days": 18,
               "latest_date": "20261228",
-              "total_buy_amt": 11299904.0,
+              "total_buy_amt": 11316933.0,
               "is_active": false
             },
             {
@@ -11147,36 +11147,36 @@
             {
               "stock_code": "00632R",
               "max_consecutive_days": 18,
-              "latest_date": "20261224",
-              "total_buy_amt": 1523275.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 1525732.0,
               "is_active": false
             },
             {
               "stock_code": "00685L",
               "max_consecutive_days": 18,
               "latest_date": "20261228",
-              "total_buy_amt": 1482586.0,
+              "total_buy_amt": 1475562.0,
               "is_active": false
             },
             {
               "stock_code": "00929",
               "max_consecutive_days": 18,
               "latest_date": "20261228",
-              "total_buy_amt": 999371.0,
+              "total_buy_amt": 998981.0,
               "is_active": false
             },
             {
               "stock_code": "3481",
               "max_consecutive_days": 17,
-              "latest_date": "20261228",
-              "total_buy_amt": 2882938.0,
+              "latest_date": "20261211",
+              "total_buy_amt": 2882549.0,
               "is_active": false
             },
             {
               "stock_code": "2345",
               "max_consecutive_days": 16,
               "latest_date": "20261228",
-              "total_buy_amt": 13749764.0,
+              "total_buy_amt": 13782743.0,
               "is_active": false
             },
             {
@@ -11197,7 +11197,7 @@
               "stock_code": "2368",
               "max_consecutive_days": 15,
               "latest_date": "20261228",
-              "total_buy_amt": 19677357.0,
+              "total_buy_amt": 19686191.0,
               "is_active": false
             },
             {
@@ -11224,8 +11224,8 @@
             {
               "stock_code": "009828",
               "max_consecutive_days": 15,
-              "latest_date": "20261224",
-              "total_buy_amt": 197755.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 197874.0,
               "is_active": false
             },
             {
@@ -11238,8 +11238,8 @@
             {
               "stock_code": "6213",
               "max_consecutive_days": 14,
-              "latest_date": "20261224",
-              "total_buy_amt": 10847022.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 10864431.0,
               "is_active": false
             },
             {
@@ -11266,8 +11266,8 @@
             {
               "stock_code": "2344",
               "max_consecutive_days": 14,
-              "latest_date": "20261228",
-              "total_buy_amt": 7941353.0,
+              "latest_date": "20261224",
+              "total_buy_amt": 7937247.0,
               "is_active": false
             },
             {
@@ -11316,7 +11316,7 @@
               "stock_code": "3661",
               "max_consecutive_days": 13,
               "latest_date": "20261228",
-              "total_buy_amt": 14323365.0,
+              "total_buy_amt": 14311003.0,
               "is_active": false
             },
             {
@@ -11350,8 +11350,8 @@
             {
               "stock_code": "3026",
               "max_consecutive_days": 12,
-              "latest_date": "20261221",
-              "total_buy_amt": 9938472.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 9942409.0,
               "is_active": false
             },
             {
@@ -11406,8 +11406,8 @@
             {
               "stock_code": "6805",
               "max_consecutive_days": 11,
-              "latest_date": "20261224",
-              "total_buy_amt": 5537941.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 5543771.0,
               "is_active": false
             },
             {
@@ -11469,8 +11469,8 @@
             {
               "stock_code": "3167",
               "max_consecutive_days": 10,
-              "latest_date": "20261218",
-              "total_buy_amt": 3540921.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 3545103.0,
               "is_active": false
             },
             {
@@ -11533,7 +11533,7 @@
               "stock_code": "7769",
               "max_consecutive_days": 9,
               "latest_date": "20261228",
-              "total_buy_amt": 5671077.0,
+              "total_buy_amt": 5673753.0,
               "is_active": false
             },
             {
@@ -11553,8 +11553,8 @@
             {
               "stock_code": "2455",
               "max_consecutive_days": 9,
-              "latest_date": "20261223",
-              "total_buy_amt": 2630031.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 2632768.0,
               "is_active": false
             },
             {
@@ -11582,7 +11582,7 @@
               "stock_code": "2610",
               "max_consecutive_days": 9,
               "latest_date": "20261228",
-              "total_buy_amt": 491892.0,
+              "total_buy_amt": 491560.0,
               "is_active": false
             },
             {
@@ -11743,14 +11743,14 @@
               "stock_code": "6285",
               "max_consecutive_days": 7,
               "latest_date": "20261228",
-              "total_buy_amt": 3664189.0,
+              "total_buy_amt": 3650447.0,
               "is_active": false
             },
             {
               "stock_code": "4979",
               "max_consecutive_days": 7,
               "latest_date": "20261228",
-              "total_buy_amt": 3146225.0,
+              "total_buy_amt": 3141890.0,
               "is_active": false
             },
             {
@@ -11764,7 +11764,7 @@
               "stock_code": "3491",
               "max_consecutive_days": 7,
               "latest_date": "20261228",
-              "total_buy_amt": 2747575.0,
+              "total_buy_amt": 2744526.0,
               "is_active": false
             },
             {
@@ -11868,8 +11868,8 @@
             {
               "stock_code": "00663L",
               "max_consecutive_days": 7,
-              "latest_date": "20261228",
-              "total_buy_amt": 242632.0,
+              "latest_date": "20261224",
+              "total_buy_amt": 239429.0,
               "is_active": false
             },
             {
@@ -11910,8 +11910,8 @@
             {
               "stock_code": "00415A",
               "max_consecutive_days": 7,
-              "latest_date": "20261228",
-              "total_buy_amt": 45904.0,
+              "latest_date": "20261223",
+              "total_buy_amt": 45562.0,
               "is_active": false
             },
             {
@@ -11981,7 +11981,7 @@
               "stock_code": "7750",
               "max_consecutive_days": 6,
               "latest_date": "20261228",
-              "total_buy_amt": 1704822.0,
+              "total_buy_amt": 1703272.0,
               "is_active": false
             },
             {
@@ -12057,8 +12057,8 @@
             {
               "stock_code": "5439",
               "max_consecutive_days": 6,
-              "latest_date": "20261228",
-              "total_buy_amt": 265671.0,
+              "latest_date": "20261211",
+              "total_buy_amt": 264676.0,
               "is_active": false
             },
             {
@@ -12183,15 +12183,15 @@
             {
               "stock_code": "8069",
               "max_consecutive_days": 5,
-              "latest_date": "20261228",
-              "total_buy_amt": 821745.0,
+              "latest_date": "20261224",
+              "total_buy_amt": 813349.0,
               "is_active": false
             },
             {
               "stock_code": "6526",
               "max_consecutive_days": 5,
               "latest_date": "20261228",
-              "total_buy_amt": 695121.0,
+              "total_buy_amt": 733690.0,
               "is_active": false
             },
             {
@@ -12302,8 +12302,8 @@
             {
               "stock_code": "3029",
               "max_consecutive_days": 5,
-              "latest_date": "20261224",
-              "total_buy_amt": 162403.0,
+              "latest_date": "20261228",
+              "total_buy_amt": 169039.0,
               "is_active": false
             },
             {
@@ -12425,14 +12425,14 @@
         "level3_dna": {
           "locked_pct": 0.143,
           "limit_up_pct": 0.071,
-          "concentration_pct": 21.3,
+          "concentration_pct": 21.2,
           "top_industry": "半導體業",
           "top_industry_pct": 35.8,
           "disposal_pct": 0.006,
           "consistency": 0.705
         }
       },
-      "narrative": "陳族元 近 99/99 交易日出手 22376 次 (1064 檔), 風格分布: 隔日沖近似 23% / 留倉 70%, 漲停命中 7% (其中 🔒鎖漲停 14%), 前 5 大集中 21%, 長線部位 95% (285 檔), ⚠️ 處置股部位 1% (16 檔), 📦 連續囤貨 219 檔 (最長 40 天 0050, 皆已停止)。 主軸: 📈 長線持有/隔日沖(verified)/風格純粹/高頻交易。",
+      "narrative": "陳族元 近 99/99 交易日出手 22373 次 (1064 檔), 風格分布: 隔日沖近似 23% / 留倉 70%, 漲停命中 7% (其中 🔒鎖漲停 14%), 前 5 大集中 21%, 長線部位 95% (286 檔), ⚠️ 處置股部位 1% (14 檔), 📦 連續囤貨 219 檔 (最長 40 天 0050, 皆已停止)。 主軸: 📈 長線持有/隔日沖(verified)/風格純粹/高頻交易。",
       "data_sufficiency": {
         "level": "full",
         "label": "充足",
@@ -12551,12 +12551,12 @@
         },
         {
           "month": "2026-12",
-          "total_amt_wan": 17417744,
-          "trades_count": 3736,
+          "total_amt_wan": 17427358,
+          "trades_count": 3733,
           "top": [
             {
               "name": "半導體業",
-              "pct": 33.7
+              "pct": 33.6
             },
             {
               "name": "電子零組件業",
@@ -12576,7 +12576,7 @@
         "high_count": 4,
         "watch_count": 2,
         "bought_during_disposal_count": 3,
-        "total_exposure_wan": 44420,
+        "total_exposure_wan": 44888,
         "positions": [
           {
             "stock_code": "7717",
@@ -12609,10 +12609,10 @@
             "stock_name": "中磊",
             "status": "imminent_1",
             "risk": "high",
-            "net_lots": 1263,
-            "net_amt_wan": 12736,
-            "buy_lot": 2743,
-            "sell_lot": 1480,
+            "net_lots": 1303,
+            "net_amt_wan": 13229,
+            "buy_lot": 2948,
+            "sell_lot": 1645,
             "buy_days": 10,
             "last_buy_date": "20261228",
             "bought_during_disposal": false
@@ -12622,10 +12622,10 @@
             "stock_name": "中華資安",
             "status": "imminent_1",
             "risk": "high",
-            "net_lots": 15,
-            "net_amt_wan": 4057,
-            "buy_lot": 1354,
-            "sell_lot": 1339,
+            "net_lots": 18,
+            "net_amt_wan": 4206,
+            "buy_lot": 1337,
+            "sell_lot": 1319,
             "buy_days": 21,
             "last_buy_date": "20261228",
             "bought_during_disposal": false
@@ -12648,10 +12648,10 @@
             "stock_name": "智易",
             "status": "imminent_2",
             "risk": "watch",
-            "net_lots": 199,
-            "net_amt_wan": 2730,
-            "buy_lot": 1108,
-            "sell_lot": 909,
+            "net_lots": 191,
+            "net_amt_wan": 2556,
+            "buy_lot": 1099,
+            "sell_lot": 908,
             "buy_days": 11,
             "last_buy_date": "20261228",
             "bought_during_disposal": false
@@ -14644,55 +14644,55 @@
             "swing"
           ],
           "operation_metrics": {
-            "trades_count": 4886,
-            "unique_stocks": 697,
-            "daytrade_ratio": 0.081,
-            "partial_ratio": 0.23,
-            "overnight_ratio": 0.688,
-            "limit_up_hit_ratio": 0.056,
-            "concentration_top5_pct": 33.7,
-            "consistency": 0.688,
-            "total_buy_amt_wan": 6713856,
-            "limit_up_locked_trades_count": 206,
+            "trades_count": 4883,
+            "unique_stocks": 695,
+            "daytrade_ratio": 0.077,
+            "partial_ratio": 0.231,
+            "overnight_ratio": 0.692,
+            "limit_up_hit_ratio": 0.054,
+            "concentration_top5_pct": 33.1,
+            "consistency": 0.692,
+            "total_buy_amt_wan": 6723470,
+            "limit_up_locked_trades_count": 207,
             "limit_up_locked_ratio_amt": 0.094,
-            "limit_up_locked_ratio_lot": 0.187,
-            "long_term_stocks_count": 89,
-            "long_term_amt_ratio": 0.784,
+            "limit_up_locked_ratio_lot": 0.189,
+            "long_term_stocks_count": 88,
+            "long_term_amt_ratio": 0.772,
             "decay_applied": true,
             "decay_half_life": 20,
             "top_industry": "半導體業",
-            "top_industry_pct": 42.8,
+            "top_industry_pct": 42.4,
             "industry_count": 33,
             "top3_industries": [
               {
                 "name": "半導體業",
-                "pct": 42.8
+                "pct": 42.4
               },
               {
                 "name": "電子零組件業",
-                "pct": 17.7
+                "pct": 18.1
               },
               {
                 "name": "未分類",
-                "pct": 14.1
+                "pct": 13.5
               }
             ],
-            "disposal_stocks_count": 10,
-            "disposal_amt_ratio": 0.013,
+            "disposal_stocks_count": 8,
+            "disposal_amt_ratio": 0.015,
             "consecutive_accumulation": {
               "accumulation_stocks": [
                 {
                   "stock_code": "00406A",
                   "max_consecutive_days": 21,
                   "latest_date": "20261228",
-                  "total_buy_amt": 371276.0,
+                  "total_buy_amt": 370953.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "00631L",
                   "max_consecutive_days": 16,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 643447.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 627081.0,
                   "is_active": false
                 },
                 {
@@ -14712,8 +14712,8 @@
                 {
                   "stock_code": "0050",
                   "max_consecutive_days": 10,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 1209707.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 1187130.0,
                   "is_active": false
                 },
                 {
@@ -14733,8 +14733,8 @@
                 {
                   "stock_code": "00878",
                   "max_consecutive_days": 9,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 88228.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 87399.0,
                   "is_active": false
                 },
                 {
@@ -14754,8 +14754,8 @@
                 {
                   "stock_code": "00685L",
                   "max_consecutive_days": 8,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 343129.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 336105.0,
                   "is_active": false
                 },
                 {
@@ -14775,15 +14775,15 @@
                 {
                   "stock_code": "2454",
                   "max_consecutive_days": 7,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 5748015.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 5746152.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "2368",
                   "max_consecutive_days": 7,
-                  "latest_date": "20261221",
-                  "total_buy_amt": 1073663.0,
+                  "latest_date": "20261228",
+                  "total_buy_amt": 1082497.0,
                   "is_active": false
                 },
                 {
@@ -14796,22 +14796,22 @@
                 {
                   "stock_code": "3661",
                   "max_consecutive_days": 6,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 3419331.0,
+                  "latest_date": "20261223",
+                  "total_buy_amt": 3406969.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "3443",
                   "max_consecutive_days": 6,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 1730032.0,
+                  "latest_date": "20261209",
+                  "total_buy_amt": 1723602.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "1303",
                   "max_consecutive_days": 6,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 1118165.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 1107989.0,
                   "is_active": false
                 },
                 {
@@ -14824,8 +14824,8 @@
                 {
                   "stock_code": "4958",
                   "max_consecutive_days": 6,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 797686.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 788445.0,
                   "is_active": false
                 },
                 {
@@ -14846,7 +14846,7 @@
                   "stock_code": "8046",
                   "max_consecutive_days": 6,
                   "latest_date": "20261228",
-                  "total_buy_amt": 584867.0,
+                  "total_buy_amt": 589758.0,
                   "is_active": false
                 },
                 {
@@ -14860,7 +14860,7 @@
                   "stock_code": "00929",
                   "max_consecutive_days": 6,
                   "latest_date": "20261228",
-                  "total_buy_amt": 231252.0,
+                  "total_buy_amt": 230862.0,
                   "is_active": false
                 },
                 {
@@ -14873,15 +14873,15 @@
                 {
                   "stock_code": "00919",
                   "max_consecutive_days": 6,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 193726.0,
+                  "latest_date": "20261223",
+                  "total_buy_amt": 192973.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "00953B",
                   "max_consecutive_days": 6,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 122595.0,
+                  "latest_date": "20261217",
+                  "total_buy_amt": 122489.0,
                   "is_active": false
                 },
                 {
@@ -14922,29 +14922,29 @@
                 {
                   "stock_code": "6213",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261221",
-                  "total_buy_amt": 871465.0,
+                  "latest_date": "20261228",
+                  "total_buy_amt": 888874.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "6446",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 713417.0,
+                  "latest_date": "20261210",
+                  "total_buy_amt": 704802.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "2344",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 568725.0,
+                  "latest_date": "20261218",
+                  "total_buy_amt": 564619.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "00991A",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 504135.0,
+                  "latest_date": "20261223",
+                  "total_buy_amt": 503628.0,
                   "is_active": false
                 },
                 {
@@ -14957,22 +14957,22 @@
                 {
                   "stock_code": "8069",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 214033.0,
+                  "latest_date": "20261224",
+                  "total_buy_amt": 205637.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "00632R",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261222",
-                  "total_buy_amt": 201284.0,
+                  "latest_date": "20261228",
+                  "total_buy_amt": 203741.0,
                   "is_active": false
                 },
                 {
                   "stock_code": "00663L",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261228",
-                  "total_buy_amt": 178952.0,
+                  "latest_date": "20261210",
+                  "total_buy_amt": 175749.0,
                   "is_active": false
                 },
                 {
@@ -15006,8 +15006,8 @@
                 {
                   "stock_code": "009828",
                   "max_consecutive_days": 5,
-                  "latest_date": "20261224",
-                  "total_buy_amt": 29517.0,
+                  "latest_date": "20261228",
+                  "total_buy_amt": 29636.0,
                   "is_active": false
                 },
                 {
@@ -15027,7 +15027,7 @@
             "active_days": 99,
             "total_window_days": 99,
             "active_days_ratio": 1.0,
-            "avg_trades_per_active_day": 49.4,
+            "avg_trades_per_active_day": 49.3,
             "weekday_distribution": {
               "週一": 19,
               "週二": 20,
@@ -15065,15 +15065,15 @@
             "level2_strategy": "長線分散持股",
             "level3_dna": {
               "locked_pct": 0.094,
-              "limit_up_pct": 0.056,
-              "concentration_pct": 33.7,
+              "limit_up_pct": 0.054,
+              "concentration_pct": 33.1,
               "top_industry": "半導體業",
-              "top_industry_pct": 42.8,
-              "disposal_pct": 0.013,
-              "consistency": 0.688
+              "top_industry_pct": 42.4,
+              "disposal_pct": 0.015,
+              "consistency": 0.692
             }
           },
-          "narrative": "陳族元 近 99/99 交易日出手 4886 次 (697 檔), 風格分布: 隔日沖近似 23% / 留倉 69%, 漲停命中 6% (其中 🔒鎖漲停 9%), 前 5 大集中 34%, 長線部位 78% (89 檔), ⚠️ 處置股部位 1% (10 檔), 📦 連續囤貨 48 檔 (最長 21 天 00406A, 皆已停止)。 主軸: 📈 長線持有/隔日沖(verified)/風格純粹/高頻交易。",
+          "narrative": "陳族元 近 99/99 交易日出手 4883 次 (695 檔), 風格分布: 隔日沖近似 23% / 留倉 69%, 漲停命中 5% (其中 🔒鎖漲停 9%), 前 5 大集中 33%, 長線部位 77% (88 檔), ⚠️ 處置股部位 2% (8 檔), 📦 連續囤貨 48 檔 (最長 21 天 00406A, 皆已停止)。 主軸: 📈 長線持有/隔日沖(verified)/風格純粹/高頻交易。",
           "data_sufficiency": {
             "level": "full",
             "label": "充足",
@@ -15090,10 +15090,10 @@
       },
       "per_branch_count": 5,
       "cross_day": {
-        "total_buy_events": 22365,
-        "confirmed_flips": 10735,
-        "confirmed_holds": 9821,
-        "unknown": 1809,
+        "total_buy_events": 22362,
+        "confirmed_flips": 10724,
+        "confirmed_holds": 9832,
+        "unknown": 1806,
         "actual_flip_ratio": 0.522,
         "actual_hold_ratio": 0.478,
         "top_flip_stocks": [
@@ -22402,11 +22402,11 @@
             "count": 17
           },
           {
-            "code": "2454",
+            "code": "6274",
             "count": 16
           },
           {
-            "code": "6274",
+            "code": "2454",
             "count": 16
           },
           {
@@ -34802,11 +34802,11 @@
         "actual_hold_ratio": 0.779,
         "top_flip_stocks": [
           {
-            "code": "2454",
+            "code": "2330",
             "count": 19
           },
           {
-            "code": "2330",
+            "code": "2454",
             "count": 19
           },
           {
@@ -44045,11 +44045,11 @@
             "count": 20
           },
           {
-            "code": "2454",
+            "code": "3711",
             "count": 16
           },
           {
-            "code": "3711",
+            "code": "2454",
             "count": 16
           },
           {
@@ -46173,11 +46173,11 @@
             "count": 52
           },
           {
-            "code": "009816",
+            "code": "00919",
             "count": 45
           },
           {
-            "code": "00919",
+            "code": "009816",
             "count": 45
           },
           {
@@ -51038,11 +51038,11 @@
             "count": 18
           },
           {
-            "code": "1303",
+            "code": "00632R",
             "count": 17
           },
           {
-            "code": "00632R",
+            "code": "1303",
             "count": 17
           },
           {
@@ -51050,7 +51050,7 @@
             "count": 14
           },
           {
-            "code": "009816",
+            "code": "2330",
             "count": 13
           }
         ],
@@ -51288,8 +51288,8 @@
       },
       {
         "month": "2026-12",
-        "total_amt_wan": 108152279,
-        "trades_count": 46526,
+        "total_amt_wan": 108161893,
+        "trades_count": 46523,
         "top": [
           {
             "name": "半導體業",
@@ -51354,15 +51354,15 @@
         "delta_pp": -2.9
       },
       {
-        "industry": "電機機械",
-        "prev_pct": 0.0,
-        "curr_pct": 2.7,
-        "delta_pp": 2.7
-      },
-      {
         "industry": "通信網路業",
         "prev_pct": 4.1,
         "curr_pct": 6.8,
+        "delta_pp": 2.7
+      },
+      {
+        "industry": "電機機械",
+        "prev_pct": 0.0,
+        "curr_pct": 2.7,
         "delta_pp": 2.7
       }
     ],
@@ -51696,6 +51696,20 @@
         "bought_during_disposal": true
       },
       {
+        "master": "陳族元",
+        "stock_code": "5388",
+        "stock_name": "中磊",
+        "status": "imminent_1",
+        "risk": "high",
+        "net_lots": 1303,
+        "net_amt_wan": 13229,
+        "buy_lot": 2948,
+        "sell_lot": 1645,
+        "buy_days": 10,
+        "last_buy_date": "20261228",
+        "bought_during_disposal": false
+      },
+      {
         "master": "強森",
         "stock_code": "7765",
         "stock_name": "中華資安",
@@ -51706,20 +51720,6 @@
         "buy_lot": 1657,
         "sell_lot": 1280,
         "buy_days": 25,
-        "last_buy_date": "20261228",
-        "bought_during_disposal": false
-      },
-      {
-        "master": "陳族元",
-        "stock_code": "5388",
-        "stock_name": "中磊",
-        "status": "imminent_1",
-        "risk": "high",
-        "net_lots": 1263,
-        "net_amt_wan": 12736,
-        "buy_lot": 2743,
-        "sell_lot": 1480,
-        "buy_days": 10,
         "last_buy_date": "20261228",
         "bought_during_disposal": false
       },
@@ -51771,10 +51771,10 @@
         "stock_name": "中華資安",
         "status": "imminent_1",
         "risk": "high",
-        "net_lots": 15,
-        "net_amt_wan": 4057,
-        "buy_lot": 1354,
-        "sell_lot": 1339,
+        "net_lots": 18,
+        "net_amt_wan": 4206,
+        "buy_lot": 1337,
+        "sell_lot": 1319,
         "buy_days": 21,
         "last_buy_date": "20261228",
         "bought_during_disposal": false
@@ -52142,11 +52142,11 @@
           "count": 52
         },
         {
-          "code": "009816",
+          "code": "00919",
           "count": 45
         },
         {
-          "code": "00919",
+          "code": "009816",
           "count": 45
         },
         {
@@ -52324,11 +52324,11 @@
           "count": 20
         },
         {
-          "code": "2454",
+          "code": "3711",
           "count": 16
         },
         {
-          "code": "3711",
+          "code": "2454",
           "count": 16
         },
         {
@@ -52376,11 +52376,11 @@
           "count": 18
         },
         {
-          "code": "1303",
+          "code": "00632R",
           "count": 17
         },
         {
-          "code": "00632R",
+          "code": "1303",
           "count": 17
         },
         {
@@ -52388,7 +52388,7 @@
           "count": 14
         },
         {
-          "code": "009816",
+          "code": "2330",
           "count": 13
         }
       ],
@@ -52424,11 +52424,11 @@
       "actual_hold_ratio": 0.779,
       "top_flip_stocks": [
         {
-          "code": "2454",
+          "code": "2330",
           "count": 19
         },
         {
-          "code": "2330",
+          "code": "2454",
           "count": 19
         },
         {
@@ -52584,11 +52584,11 @@
           "count": 17
         },
         {
-          "code": "2454",
+          "code": "6274",
           "count": 16
         },
         {
-          "code": "6274",
+          "code": "2454",
           "count": 16
         },
         {
@@ -53404,10 +53404,10 @@
       ]
     },
     "陳族元": {
-      "total_buy_events": 22365,
-      "confirmed_flips": 10735,
-      "confirmed_holds": 9821,
-      "unknown": 1809,
+      "total_buy_events": 22362,
+      "confirmed_flips": 10724,
+      "confirmed_holds": 9832,
+      "unknown": 1806,
       "actual_flip_ratio": 0.522,
       "actual_hold_ratio": 0.478,
       "top_flip_stocks": [
@@ -53792,8 +53792,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 23690,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 2105 (合計 23,690 萬)"
+        "total_buy_amt_wan": 23577,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 2105 (合計 23,577 萬)"
       },
       {
         "faction_id": 1,
@@ -53817,8 +53817,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 23361,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 3105 (合計 23,361 萬)"
+        "total_buy_amt_wan": 22876,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 3105 (合計 22,876 萬)"
       },
       {
         "faction_id": 1,
@@ -53842,8 +53842,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 19636,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 6285 (合計 19,636 萬)"
+        "total_buy_amt_wan": 18262,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 6285 (合計 18,262 萬)"
       },
       {
         "faction_id": 1,
@@ -53892,8 +53892,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 13876,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 8996 (合計 13,876 萬)"
+        "total_buy_amt_wan": 15033,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 8996 (合計 15,033 萬)"
       },
       {
         "faction_id": 1,
@@ -53917,8 +53917,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 11562,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 0056 (合計 11,562 萬)"
+        "total_buy_amt_wan": 11369,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 0056 (合計 11,369 萬)"
       },
       {
         "faction_id": 1,
@@ -53942,8 +53942,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 11234,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 00406A (合計 11,234 萬)"
+        "total_buy_amt_wan": 11202,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 00406A (合計 11,202 萬)"
       },
       {
         "faction_id": 1,
@@ -53967,8 +53967,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 11188,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 00878 (合計 11,188 萬)"
+        "total_buy_amt_wan": 11105,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 00878 (合計 11,105 萬)"
       },
       {
         "faction_id": 1,
@@ -54017,8 +54017,8 @@
           "陳族元"
         ],
         "buyer_count": 7,
-        "total_buy_amt_wan": 4486,
-        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 00685L (合計 4,486 萬)"
+        "total_buy_amt_wan": 3784,
+        "description": "派系1 共識: 巨人傑/張濬安(航海王)/強森/林滄海/民哥/蔣承翰/陳族元 同買 00685L (合計 3,784 萬)"
       }
     ],
     "accumulations": [
@@ -54033,15 +54033,15 @@
         "master": "陳族元",
         "stock_code": "00878",
         "consecutive_days": 99,
-        "total_buy_amt_wan": 573237,
-        "description": "陳族元 連續 99 天加碼 00878 (累計 573,237 萬)"
+        "total_buy_amt_wan": 573154,
+        "description": "陳族元 連續 99 天加碼 00878 (累計 573,154 萬)"
       },
       {
         "master": "陳族元",
         "stock_code": "00919",
         "consecutive_days": 99,
-        "total_buy_amt_wan": 336204,
-        "description": "陳族元 連續 99 天加碼 00919 (累計 336,204 萬)"
+        "total_buy_amt_wan": 336128,
+        "description": "陳族元 連續 99 天加碼 00919 (累計 336,128 萬)"
       },
       {
         "master": "強森",
@@ -54054,8 +54054,8 @@
         "master": "陳族元",
         "stock_code": "0056",
         "consecutive_days": 83,
-        "total_buy_amt_wan": 476159,
-        "description": "陳族元 連續 83 天加碼 0056 (累計 476,159 萬)"
+        "total_buy_amt_wan": 475966,
+        "description": "陳族元 連續 83 天加碼 0056 (累計 475,966 萬)"
       },
       {
         "master": "謝明彧大哥(華南永昌)",
@@ -54086,11 +54086,11 @@
         "description": "張濬安(航海王) 連續 71 天加碼 009816 (累計 860,565 萬)"
       },
       {
-        "master": "陳族元",
-        "stock_code": "2454",
-        "consecutive_days": 59,
-        "total_buy_amt_wan": 4127580,
-        "description": "陳族元 連續 59 天加碼 2454 (累計 4,127,580 萬)"
+        "master": "張濬安(航海王)",
+        "stock_code": "0050",
+        "consecutive_days": 54,
+        "total_buy_amt_wan": 844610,
+        "description": "張濬安(航海王) 連續 54 天加碼 0050 (累計 844,610 萬)"
       }
     ]
   }

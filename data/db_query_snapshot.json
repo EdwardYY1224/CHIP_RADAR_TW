@@ -282,6 +282,11 @@
      "cum_net_wan": 6537
     },
     {
+     "name": "陳族元",
+     "cum_net_lots": 23,
+     "cum_net_wan": 517
+    },
+    {
      "name": "林滄海",
      "cum_net_lots": 13,
      "cum_net_wan": 291
@@ -347,11 +352,6 @@
      "cum_net_wan": -413
     },
     {
-     "name": "陳族元",
-     "cum_net_lots": -20,
-     "cum_net_wan": -442
-    },
-    {
      "name": "大牌分析師",
      "cum_net_lots": -38,
      "cum_net_wan": -851
@@ -395,14 +395,14 @@
      "lu_buy_wan": 39307
     },
     {
-     "name": "陳族元",
-     "limit_up_hits": 14,
-     "lu_buy_wan": 28037
-    },
-    {
      "name": "陳律師",
      "limit_up_hits": 13,
      "lu_buy_wan": 3141
+    },
+    {
+     "name": "陳族元",
+     "limit_up_hits": 12,
+     "lu_buy_wan": 27137
     },
     {
      "name": "蔣承翰",
@@ -451,19 +451,19 @@
     {
      "code": "2379",
      "name": "瑞昱",
-     "cum_net_wan": 360436,
+     "cum_net_wan": 360607,
      "distinct_traders": 35
     },
     {
      "code": "2330",
      "name": "台積電",
-     "cum_net_wan": 350649,
+     "cum_net_wan": 344034,
      "distinct_traders": 44
     },
     {
      "code": "3036",
      "name": "文曄",
-     "cum_net_wan": 161322,
+     "cum_net_wan": 161166,
      "distinct_traders": 42
     },
     {
@@ -493,8 +493,8 @@
     {
      "code": "3231",
      "name": "緯創",
-     "cum_net_wan": 113115,
-     "distinct_traders": 15
+     "cum_net_wan": 113232,
+     "distinct_traders": 14
     },
     {
      "code": "6223",
@@ -505,7 +505,7 @@
     {
      "code": "2382",
      "name": "廣達",
-     "cum_net_wan": 97168,
+     "cum_net_wan": 97362,
      "distinct_traders": 25
     }
    ],
@@ -524,7 +524,7 @@
    "rows": [
     {
      "date": "20261228",
-     "row_count": 7312,
+     "row_count": 7307,
      "traders_active": 51,
      "branches_active": 77
     }
@@ -566,14 +566,14 @@
     {
      "master_a": "強森",
      "master_b": "陳族元",
-     "co_buy_count": 920,
-     "distinct_stocks": 150
+     "co_buy_count": 882,
+     "distinct_stocks": 141
     },
     {
      "master_a": "陳族元",
      "master_b": "張濬安(航海王)",
-     "co_buy_count": 748,
-     "distinct_stocks": 136
+     "co_buy_count": 733,
+     "distinct_stocks": 134
     },
     {
      "master_a": "強森",
@@ -594,12 +594,6 @@
      "distinct_stocks": 136
     },
     {
-     "master_a": "林滄海",
-     "master_b": "陳族元",
-     "co_buy_count": 564,
-     "distinct_stocks": 124
-    },
-    {
      "master_a": "強森",
      "master_b": "陳律師",
      "co_buy_count": 556,
@@ -610,6 +604,12 @@
      "master_b": "張濬安(航海王)",
      "co_buy_count": 554,
      "distinct_stocks": 111
+    },
+    {
+     "master_a": "林滄海",
+     "master_b": "陳族元",
+     "co_buy_count": 547,
+     "distinct_stocks": 122
     },
     {
      "master_a": "強森",
@@ -643,15 +643,9 @@
     },
     {
      "master_a": "陳族元",
-     "master_b": "迷你哥/松山哥",
-     "co_buy_count": 437,
-     "distinct_stocks": 101
-    },
-    {
-     "master_a": "陳族元",
      "master_b": "蔣承翰",
-     "co_buy_count": 426,
-     "distinct_stocks": 106
+     "co_buy_count": 422,
+     "distinct_stocks": 104
     },
     {
      "master_a": "張濬安(航海王)",
@@ -661,9 +655,15 @@
     },
     {
      "master_a": "陳族元",
+     "master_b": "迷你哥/松山哥",
+     "co_buy_count": 414,
+     "distinct_stocks": 100
+    },
+    {
+     "master_a": "陳族元",
      "master_b": "陳律師",
-     "co_buy_count": 412,
-     "distinct_stocks": 106
+     "co_buy_count": 405,
+     "distinct_stocks": 103
     },
     {
      "master_a": "強森",
@@ -730,8 +730,8 @@
      "master": "陳族元",
      "code": "6416",
      "stock_name": "瑞祺電通",
-     "buy_wan": 12454,
-     "buy_lot": 645,
+     "buy_wan": 12470,
+     "buy_lot": 646,
      "days": 1
     },
     {
@@ -983,8 +983,8 @@
     {
      "date": "20261228",
      "top_master": "陳族元",
-     "day_buy_wan": 727141,
-     "row_count": 392
+     "day_buy_wan": 736157,
+     "row_count": 385
     },
     {
      "date": "20261228",
@@ -1241,54 +1241,54 @@
      "code": "2330",
      "stock_name": "台積電",
      "distinct_masters": 44,
-     "buy_wan": 2768464,
-     "sell_wan": 2417815,
-     "net_wan": 350649,
+     "buy_wan": 2768541,
+     "sell_wan": 2424506,
+     "net_wan": 344034,
      "days_active": 1
     },
     {
      "code": "00406A",
      "stock_name": "主動中信台灣收益",
      "distinct_masters": 44,
-     "buy_wan": 85650,
-     "sell_wan": 229872,
-     "net_wan": -144222,
+     "buy_wan": 85617,
+     "sell_wan": 229828,
+     "net_wan": -144210,
      "days_active": 1
     },
     {
      "code": "2454",
      "stock_name": "聯發科",
      "distinct_masters": 43,
-     "buy_wan": 823472,
-     "sell_wan": 1035800,
-     "net_wan": -212328,
+     "buy_wan": 823286,
+     "sell_wan": 1035777,
+     "net_wan": -212491,
      "days_active": 1
     },
     {
      "code": "3036",
      "stock_name": "文曄",
      "distinct_masters": 42,
-     "buy_wan": 463355,
-     "sell_wan": 302033,
-     "net_wan": 161322,
+     "buy_wan": 463089,
+     "sell_wan": 301922,
+     "net_wan": 161166,
      "days_active": 1
     },
     {
      "code": "0050",
      "stock_name": "元大台灣50",
      "distinct_masters": 39,
-     "buy_wan": 292117,
-     "sell_wan": 292981,
-     "net_wan": -863,
+     "buy_wan": 289859,
+     "sell_wan": 290854,
+     "net_wan": -995,
      "days_active": 1
     },
     {
      "code": "2464",
      "stock_name": "盟立",
      "distinct_masters": 38,
-     "buy_wan": 414582,
-     "sell_wan": 396865,
-     "net_wan": 17716,
+     "buy_wan": 414503,
+     "sell_wan": 395669,
+     "net_wan": 18833,
      "days_active": 1
     },
     {
@@ -1304,63 +1304,63 @@
      "code": "8299",
      "stock_name": "群聯",
      "distinct_masters": 36,
-     "buy_wan": 147318,
-     "sell_wan": 180889,
-     "net_wan": -33571,
+     "buy_wan": 146981,
+     "sell_wan": 180610,
+     "net_wan": -33628,
      "days_active": 1
     },
     {
      "code": "6669",
      "stock_name": "緯穎",
      "distinct_masters": 36,
-     "buy_wan": 216441,
-     "sell_wan": 236249,
-     "net_wan": -19807,
+     "buy_wan": 216137,
+     "sell_wan": 236231,
+     "net_wan": -20094,
      "days_active": 1
     },
     {
      "code": "6285",
      "stock_name": "啟��",
      "distinct_masters": 36,
-     "buy_wan": 210487,
-     "sell_wan": 165851,
-     "net_wan": 44635,
+     "buy_wan": 209113,
+     "sell_wan": 165375,
+     "net_wan": 43738,
      "days_active": 1
     },
     {
      "code": "3661",
      "stock_name": "世芯-KY",
      "distinct_masters": 36,
-     "buy_wan": 446975,
-     "sell_wan": 470350,
-     "net_wan": -23374,
+     "buy_wan": 446962,
+     "sell_wan": 471661,
+     "net_wan": -24699,
      "days_active": 1
     },
     {
      "code": "2308",
      "stock_name": "台達電",
      "distinct_masters": 36,
-     "buy_wan": 361722,
-     "sell_wan": 442680,
-     "net_wan": -80957,
+     "buy_wan": 361617,
+     "sell_wan": 442407,
+     "net_wan": -80789,
      "days_active": 1
     },
     {
      "code": "00981A",
      "stock_name": "主動統一台股增長",
      "distinct_masters": 36,
-     "buy_wan": 102106,
-     "sell_wan": 85281,
-     "net_wan": 16824,
+     "buy_wan": 102467,
+     "sell_wan": 85924,
+     "net_wan": 16543,
      "days_active": 1
     },
     {
      "code": "00631L",
      "stock_name": "元大台灣50正2",
      "distinct_masters": 36,
-     "buy_wan": 164828,
-     "sell_wan": 214050,
-     "net_wan": -49221,
+     "buy_wan": 163313,
+     "sell_wan": 213082,
+     "net_wan": -49768,
      "days_active": 1
     },
     {
@@ -1376,9 +1376,9 @@
      "code": "3529",
      "stock_name": "力旺",
      "distinct_masters": 35,
-     "buy_wan": 377681,
-     "sell_wan": 460824,
-     "net_wan": -83142,
+     "buy_wan": 377183,
+     "sell_wan": 460450,
+     "net_wan": -83267,
      "days_active": 1
     },
     {
@@ -1394,27 +1394,27 @@
      "code": "2379",
      "stock_name": "瑞昱",
      "distinct_masters": 35,
-     "buy_wan": 692967,
-     "sell_wan": 332531,
-     "net_wan": 360436,
+     "buy_wan": 692690,
+     "sell_wan": 332083,
+     "net_wan": 360607,
      "days_active": 1
     },
     {
      "code": "00919",
      "stock_name": "群益台灣精選高息",
      "distinct_masters": 35,
-     "buy_wan": 24434,
-     "sell_wan": 56142,
-     "net_wan": -31707,
+     "buy_wan": 24359,
+     "sell_wan": 56106,
+     "net_wan": -31746,
      "days_active": 1
     },
     {
      "code": "00878",
      "stock_name": "國泰永續高股息",
      "distinct_masters": 35,
-     "buy_wan": 31052,
-     "sell_wan": 76173,
-     "net_wan": -45121,
+     "buy_wan": 30969,
+     "sell_wan": 76165,
+     "net_wan": -45196,
      "days_active": 1
     }
    ],
@@ -1452,8 +1452,8 @@
     {
      "master": "陳族元",
      "active_days": 1,
-     "avg_day_wan": 727142.0,
-     "total_wan": 727141
+     "avg_day_wan": 736158.0,
+     "total_wan": 736157
     },
     {
      "master": "陳律師",
