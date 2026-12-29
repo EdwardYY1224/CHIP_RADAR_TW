@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:39:38.262374+08:00",
+  "generated_at": "2026-12-30T06:05:04.379982+08:00",
   "trade_date": "20261229",
   "pump_suspicion": [
     {
@@ -174,23 +174,6 @@
       "rule": "B_wash",
       "severity": "medium",
       "reasoning": "9B25 買 58 張 vs 8563 賣 59 張 (匹配 98%)"
-    },
-    {
-      "stock_code": "2408",
-      "stock_name": "南亞科",
-      "buy_branch_code": "9B25",
-      "buy_master": "民哥",
-      "sell_branch_code": "9A9G",
-      "sell_master": "永豐天母(老錢)",
-      "buy_lot": 58,
-      "sell_lot": 65,
-      "buy_amt_wan": 1595,
-      "sell_amt_wan": 1866,
-      "lot_match_ratio": 0.89,
-      "same_master": false,
-      "rule": "B_wash",
-      "severity": "medium",
-      "reasoning": "9B25 買 58 張 vs 9A9G 賣 65 張 (匹配 89%)"
     },
     {
       "stock_code": "2408",
@@ -633,6 +616,23 @@
       "rule": "B_wash",
       "severity": "medium",
       "reasoning": "779u 買 160 張 vs 9216 賣 129 張 (匹配 81%)"
+    },
+    {
+      "stock_code": "2374",
+      "stock_name": "佳能",
+      "buy_branch_code": "779u",
+      "buy_master": "宋福祥",
+      "sell_branch_code": "9B2E",
+      "sell_master": "張濬安(航海王)",
+      "buy_lot": 160,
+      "sell_lot": 144,
+      "buy_amt_wan": 1036,
+      "sell_amt_wan": 927,
+      "lot_match_ratio": 0.9,
+      "same_master": false,
+      "rule": "B_wash",
+      "severity": "medium",
+      "reasoning": "779u 買 160 張 vs 9B2E 賣 144 張 (匹配 90%)"
     }
   ],
   "distribution": [],

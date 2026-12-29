@@ -1,6 +1,6 @@
 {
  "trade_date": "20261229",
- "updated_at": "2026-12-30T05:43:09.516126+08:00",
+ "updated_at": "2026-12-30T06:08:48.152763+08:00",
  "margin_rankings": {
   "top_margin_buy": [
    {
@@ -4997,10 +4997,10 @@
   "method": "market_estimate_30d_avg_close",
   "caveat": "市場估算非個人帳戶 — 個人實際維持率需查券商系統 (整戶計算+真實成本)",
   "counts": {
-   "healthy": 1631,
-   "watch": 141,
-   "high_risk": 6,
-   "margin_call": 5,
+   "healthy": 1635,
+   "watch": 139,
+   "high_risk": 5,
+   "margin_call": 4,
    "insufficient_data": 469
   },
   "high_risk_stocks": [
@@ -5043,20 +5043,11 @@
    {
     "code": "3040",
     "name": "遠見",
-    "ratio": 118.3,
-    "risk_level": "margin_call",
+    "ratio": 120.7,
+    "risk_level": "high_risk",
     "margin_balance": 1062,
     "today_close": 15.4,
-    "estimated_cost": 21.69
-   },
-   {
-    "code": "2243",
-    "name": "宏旭-KY",
-    "ratio": 123.2,
-    "risk_level": "high_risk",
-    "margin_balance": 1847,
-    "today_close": 26.65,
-    "estimated_cost": 36.04
+    "estimated_cost": 21.27
    },
    {
     "code": "6510",
@@ -5068,31 +5059,13 @@
     "estimated_cost": 2327.83
    },
    {
-    "code": "4764",
-    "name": "雙鍵",
-    "ratio": 127.4,
+    "code": "2243",
+    "name": "宏旭-KY",
+    "ratio": 125.7,
     "risk_level": "high_risk",
-    "margin_balance": 2051,
-    "today_close": 72.4,
-    "estimated_cost": 94.72
-   },
-   {
-    "code": "3535",
-    "name": "晶彩科",
-    "ratio": 128.2,
-    "risk_level": "high_risk",
-    "margin_balance": 3078,
-    "today_close": 46.25,
-    "estimated_cost": 60.11
-   },
-   {
-    "code": "6756",
-    "name": "威鋒電子",
-    "ratio": 128.6,
-    "risk_level": "high_risk",
-    "margin_balance": 806,
-    "today_close": 72.6,
-    "estimated_cost": 94.12
+    "margin_balance": 1847,
+    "today_close": 26.65,
+    "estimated_cost": 35.33
    },
    {
     "code": "8046",
@@ -5102,6 +5075,15 @@
     "margin_balance": 6364,
     "today_close": 498.5,
     "estimated_cost": 642.57
+   },
+   {
+    "code": "4764",
+    "name": "雙鍵",
+    "ratio": 129.7,
+    "risk_level": "high_risk",
+    "margin_balance": 2051,
+    "today_close": 72.4,
+    "estimated_cost": 93.0
    }
   ],
   "thresholds": {
